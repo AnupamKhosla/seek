@@ -1,8 +1,9 @@
 # Verified applicant-count workflow and completed sample
 
-Verified on 1 November 2026 using the user's existing Chrome session. The
-200-job target is complete: `data/seek_collection.json` contains 223 unique
-Australian SEEK job IDs with numeric counts, including 15 supplementary
+Verified on 1 November 2026 using the user's existing Chrome session.
+`data/seek_collection.json` contains 273 unique Australian SEEK job IDs with
+numeric counts: the original 223 plus 50 active hands-on installation,
+field-service, testing and equipment-assembly roles. This includes 15 earlier
 nursing/labour comparisons and the five initial observations. Do not count
 refreshes as new listings.
 
@@ -126,7 +127,7 @@ applicants. Counts may change after these timestamps. Old seed values are dated
 
 ## Dashboard integration boundary
 
-`data/seek_collection.json` holds the 223-record collection and
+`data/seek_collection.json` holds the 273-record collection and
 `seek-job-shortlist.md` is its human-readable view. The Flutter dashboard now
 loads the collection from that JSON asset at startup. To include new records,
 add valid batch JSON files and run `python3 scripts/build_seek_collection.py`.

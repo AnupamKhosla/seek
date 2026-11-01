@@ -1,30 +1,38 @@
-# SEEK 200-job collection progress
+# SEEK job collection progress
 
-**Target status:** reached — 223 unique jobs with validated numeric applicant counts (target 200).
-**Capture date:** 1 November 2026 (UTC timestamps retained per record).
+**Collection status:** 273 unique jobs with validated numeric applicant counts. The original 200-job target was exceeded; the dataset now includes 50 additional hands-on installation, field-service, testing and equipment-assembly listings.
+**Latest capture date:** 2026-11-01 (UTC timestamps retained per record).
 **Refreshes:** 4 of the initial 5 IDs were rechecked; refreshes are not counted as new jobs. The original capture file is preserved.
-**Unresolved attempted pages without a valid count/band:** 72 failure records. The original batches preserve retry history; these are not included in the accepted total.
-**Distinct discovered leads still without a verified count:** 164 IDs; search-card leads are not count successes.
-**Advert status:** {'True': 223} (string keys: true/false/None). Median reported applicant count: 84.
-**SEEK volume bands:** {'Medium application volume': 118, 'High application volume': 76, 'Low application volume': 29}.
+**Unresolved attempted pages without a valid count/band:** 79 failure records. The original batches preserve retry history; these are not included in the accepted total.
+**Distinct discovered leads still without a verified count:** 161 IDs; search-card leads are not count successes.
+**Advert status:** {'True': 273} (string keys: true/false/None). Median reported applicant count: 78.
+**SEEK volume bands:** {'Medium application volume': 145, 'High application volume': 82, 'Low application volume': 46}.
 
 ## Family coverage
 
-- `engineeringEce`: 35
+- `engineeringEce`: 34
 - `healthNursing`: 5
-- `productionLabour`: 18
+- `productionLabour`: 21
 - `softwareIt`: 130
-- `tradesFieldService`: 35
+- `tradesFieldService`: 83
+
+## Hands-on installation and field-service supplement
+
+- `audio-visual-technician-jobs` search sample: 7 validated active listings
+- `cctv-technician-jobs` search sample: 6 validated active listings
+- `data-cabling-technician-jobs` search sample: 7 validated active listings
+- `fire-alarm-technician-jobs` search sample: 20 validated active listings
+- `instrumentation-technician-jobs` search sample: 10 validated active listings
 
 ## State coverage
 
-- `ACT`: 11
-- `NSW`: 46
-- `QLD`: 35
-- `SA`: 9
-- `TAS`: 1
-- `VIC`: 99
-- `WA`: 22
+- `ACT`: 13
+- `NSW`: 53
+- `QLD`: 47
+- `SA`: 10
+- `TAS`: 2
+- `VIC`: 115
+- `WA`: 33
 
 ## API finding
 
@@ -39,4 +47,4 @@ Inspected search-page GraphQL traffic included `GetSalaryNudge` and `GetBanner`;
 - Family tags are inferred from title/classification keywords and should be reviewed for ambiguous roles.
 - This is a convenience sample from selected SEEK queries, not a representative count of Australian vacancies.
 - Counts are time-sensitive, may not represent distinct or qualified applicants, and are not interview or offer probabilities.
-- Existing dashboard import updates known IDs only. This dataset is separate and is not yet integrated into dashboard state.
+- The Flutter dashboard loads this canonical JSON dataset. Batch files are the auditable source observations; run the builder to add new unique IDs.

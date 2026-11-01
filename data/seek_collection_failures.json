@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 72,
+  "count": 79,
   "items": [
     {
       "id": "seek-95580165",
@@ -361,6 +361,48 @@
       "reason": "No valid numeric applicant count and corroborating visible band",
       "sourceFile": "seek_flutter_verified_batch19_2026-11-01.json",
       "failureIndex": 4
+    },
+    {
+      "id": "seek-95399237",
+      "reason": "No valid count/band match",
+      "sourceFile": "seek_installation_verified_batch31_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95419109",
+      "reason": "No valid count/band match",
+      "sourceFile": "seek_installation_verified_batch32_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95513119",
+      "reason": "No valid count/band match",
+      "sourceFile": "seek_installation_verified_batch32_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95514072",
+      "reason": "No valid count/band match",
+      "sourceFile": "seek_installation_verified_batch32_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95600842",
+      "reason": "No valid count/band match",
+      "sourceFile": "seek_installation_verified_batch35_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95600736",
+      "reason": "No valid count/band match",
+      "sourceFile": "seek_installation_verified_batch35_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95511352",
+      "reason": "No valid count/band match",
+      "sourceFile": "seek_installation_verified_batch35_2026-11-01.json",
+      "failureIndex": 3
     },
     {
       "id": "seek-95418414",

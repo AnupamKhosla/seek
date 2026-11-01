@@ -1,8 +1,9 @@
 # SEEK collection handoff for Luna Max
 
-**Collection complete:** 223 unique Australian job records with validated
-numeric applicant counts are in `../data/seek_collection.json`; collection
-coverage and limits are in `../data/seek_collection_progress.md`.
+**Collection complete:** 273 unique Australian job records with validated
+numeric applicant counts are in `../data/seek_collection.json`, including 50
+new hands-on installation, field-service, testing and assembly jobs; coverage
+and limitations are in `../data/seek_collection_progress.md`.
 
 **Current next task entry point: [LUNA_TASK.md](LUNA_TASK.md)** (dashboard
 integration, skill/eligibility review, and metric design remain).

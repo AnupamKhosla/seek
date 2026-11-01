@@ -30,6 +30,11 @@ SKILLS = [
     "nursing", "registered nurse", "enrolled nurse", "construction",
     "warehousing", "civil works", "assembly", "field service",
     "electronic security", "security technician", "clinical facilitation",
+    "instrumentation", "fire alarm", "fire detection", "smoke alarm",
+    "telecommunications", "fibre optic", "fiber optic", "structured cabling",
+    "data cabling", "fibre splicing", "audio visual", "AV installation",
+    "rack installation", "commissioning", "equipment maintenance",
+    "testing and tagging",
 ]
 
 REQUIREMENTS = {
@@ -59,7 +64,7 @@ def family_for(title: str, classifications: list[str]) -> tuple[str, str]:
         return "healthNursing", "explicit title wording"
     if re.search(r"\b(production|assembly|assembler|labourers?|laborers?|warehouse)\b", t):
         return "productionLabour", "explicit title wording"
-    if re.search(r"\b(technician|field service|installer|security officer|security guard|maintenance)\b", t):
+    if re.search(r"\b(technicians?|field service|installers?|security officer|security guard|maintenance)\b", t):
         return "tradesFieldService", "explicit title wording"
     if re.search(r"\b(electronic|electronics|embedded|firmware|hardware|robotics|controls|fpga|dsp|plc|asic|electrical)\b", t) or re.search(r"engineering - hardware|electrical/electronic engineering", cls):
         return "engineeringEce", "title or SEEK classification"
@@ -75,6 +80,9 @@ def main() -> None:
     chosen: dict[str, dict] = {}
     failures: list[dict] = []
     lead_ids: set[str] = set()
+    installation_sample_ids: set[str] = set()
+    installation_categories: Counter[str] = Counter()
+    capture_dates: set[str] = set()
 
     for path in sorted(DATA.glob("seek_*.json")):
         if path.name in {CANONICAL.name, FAILURE_FILE.name}:
@@ -98,6 +106,13 @@ def main() -> None:
                     previous = chosen.get(job_id)
                     if previous is None or (record.get("checkedAt") or "") > (previous.get("checkedAt") or ""):
                         chosen[job_id] = record
+                    if path.name.startswith("seek_installation_verified_batch"):
+                        installation_sample_ids.add(job_id)
+                        discovery_url = record.get("discoveryUrl") or document.get("searchUrl", "")
+                        match = re.search(r"seek\.com/([^/?]+)", discovery_url)
+                        installation_categories[match.group(1) if match else "other"] += 1
+                    if record.get("checkedAt"):
+                        capture_dates.add(str(record["checkedAt"])[:10])
                 elif job_id and item.get("count") is None:
                     lead_ids.add(job_id)
 
@@ -134,7 +149,10 @@ def main() -> None:
 
         mentions = []
         for skill in SKILLS:
-            match = re.search(re.escape(skill), haystack, re.IGNORECASE)
+            pattern = re.escape(skill)
+            if skill.upper() == skill and len(re.sub(r"\W", "", skill)) <= 4:
+                pattern = rf"(?<!\w){pattern}(?!\w)"
+            match = re.search(pattern, haystack, re.IGNORECASE)
             if match:
                 mentions.append({
                     "skill": skill,
@@ -154,10 +172,11 @@ def main() -> None:
                 })
         item["eligibilityMentions"] = eligibility
 
+    collection_date = max(capture_dates, default="2026-11-01")
     canonical = {
         "schemaVersion": 1,
         "source": "SEEK AU rendered job pages; each count parsed from page bootstrap and validated against visible volume band",
-        "collectionDate": "2026-11-01",
+        "collectionDate": collection_date,
         "uniqueJobCount": len(records),
         "countDefinition": "SEEK-reported applicant count at checkedAt; unique applicants across jobs are unknown",
         "items": records,
@@ -176,9 +195,9 @@ def main() -> None:
     active_counts = Counter(str(item.get("active")) for item in records)
 
     report = [
-        "# SEEK 200-job collection progress", "",
-        f"**Target status:** reached — {len(records)} unique jobs with validated numeric applicant counts (target 200).",
-        "**Capture date:** 1 November 2026 (UTC timestamps retained per record).",
+        "# SEEK job collection progress", "",
+        f"**Collection status:** {len(records)} unique jobs with validated numeric applicant counts. The original 200-job target was exceeded; the dataset now includes {len(installation_sample_ids)} additional hands-on installation, field-service, testing and equipment-assembly listings.",
+        f"**Latest capture date:** {collection_date} (UTC timestamps retained per record).",
         f"**Refreshes:** 4 of the initial 5 IDs were rechecked; refreshes are not counted as new jobs. The original capture file is preserved.",
         f"**Unresolved attempted pages without a valid count/band:** {len(unresolved)} failure records. The original batches preserve retry history; these are not included in the accepted total.",
         f"**Distinct discovered leads still without a verified count:** {len(uncounted_leads)} IDs; search-card leads are not count successes.",
@@ -186,6 +205,12 @@ def main() -> None:
         f"**SEEK volume bands:** {dict(band_counts)}.", "", "## Family coverage", "",
     ]
     report.extend(f"- `{key}`: {value}" for key, value in sorted(family_counts.items()))
+    if installation_sample_ids:
+        report += ["", "## Hands-on installation and field-service supplement", ""]
+        report.extend(
+            f"- `{key}` search sample: {value} validated active listings"
+            for key, value in sorted(installation_categories.items())
+        )
     report += ["", "## State coverage", ""]
     report.extend(f"- `{key}`: {value}" for key, value in sorted(state_counts.items()))
     report += [
@@ -199,7 +224,7 @@ def main() -> None:
         "- Family tags are inferred from title/classification keywords and should be reviewed for ambiguous roles.",
         "- This is a convenience sample from selected SEEK queries, not a representative count of Australian vacancies.",
         "- Counts are time-sensitive, may not represent distinct or qualified applicants, and are not interview or offer probabilities.",
-        "- Existing dashboard import updates known IDs only. This dataset is separate and is not yet integrated into dashboard state.",
+        "- The Flutter dashboard loads this canonical JSON dataset. Batch files are the auditable source observations; run the builder to add new unique IDs.",
     ]
     PROGRESS_FILE.write_text("\n".join(report) + "\n")
 
@@ -208,7 +233,7 @@ def main() -> None:
 
     shortlist = [
         "# SEEK Australia job shortlist", "",
-        f"**{len(records)} unique adverts with validated numeric applicant counts. Captured 1 November 2026 (UTC capture timestamps are in the JSON).**", "",
+        f"**{len(records)} unique adverts with validated numeric applicant counts. Latest capture date: {collection_date} (UTC capture timestamps are in the JSON).**", "",
         "Sorted by SEEK-reported applicant count, lowest first. Counts are a dated snapshot, not unique/qualified applicant counts or hiring odds. Check the active status and advert requirements before applying.", "",
         "Canonical data: [`data/seek_collection.json`](data/seek_collection.json) · [Coverage and caveats](data/seek_collection_progress.md) · [Skill/overlap metric design](docs/skill_market_metric_design.md)", "",
         "| Count | Band | Job | Employer | Location | Status | Family | Posted age | Captured (UTC) |",
