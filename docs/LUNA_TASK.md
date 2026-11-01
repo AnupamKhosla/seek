@@ -1,4 +1,11 @@
-# Luna task: finish 200 SEEK job observations
+# SEEK 200-job collection: completed handoff
+
+**Collection status: complete.** `data/seek_collection.json` contains 208
+unique SEEK job IDs with validated numeric applicant counts. The user requested
+at least 200, so the capture finished eight records over target. Do not restart
+collection. The auditable source batches and search-page leads remain alongside
+the canonical file. See `data/seek_collection_progress.md` for coverage and
+limitations.
 
 ## Start here
 
@@ -7,10 +14,10 @@ continued work without repeated confirmation. Read this file, then
 `seek_applicant_count_exact_workflow.md`. The private GitHub repository is
 `AnupamKhosla/seek`. Keep checkpoints locally and commit research progress.
 
-Five successful observations are in `data/seek_five_verified_2026-11-01.json`.
-Collect **195 additional unique job IDs with observed numeric applicant counts**.
-Do not count search cards or a repeat capture as an additional completed job.
-Keep missing counts and blocked pages in a separate failure/pending ledger.
+The original five checks are in `data/seek_five_verified_2026-11-01.json`.
+All accepted records are consolidated in `data/seek_collection.json`; missing
+or invalid counts are listed separately in `data/seek_collection_failures.json`.
+Do not count search cards or repeat captures as completed jobs.
 
 ## Verified faster workflow — no API query discovery needed
 
@@ -36,8 +43,9 @@ Keep missing counts and blocked pages in a separate failure/pending ledger.
    Add discovery URL and classifications derived from the advert with evidence.
 9. Save after every job; update `data/seek_collection_progress.md` after each
    batch of 10: unique successes, family/state totals, failures, next queue item.
-10. Continue until the deduplicated accepted total is 200. Stop collection if
-    access remains blocked, and preserve the exact progress and reason.
+10. This collection is complete at 208 unique accepted jobs. If the user later
+    requests a refresh or a larger sample, start a new dated observation and
+    preserve these original snapshots.
 
 Current additional samples:
 
@@ -88,13 +96,23 @@ request that works without the page. A same-origin fetch of a job page returned
 403 while ordinary top-level navigation worked. `GetMatchedQualities` is about
 personal skills matching. It is unrelated to the desired count request.
 
+The inspected Australia-wide search page made GraphQL calls for `GetSalaryNudge`
+and `GetBanner`; neither returned search listings or applicant counts. No
+standalone job-search/count GraphQL operation was verified. Search IDs came
+from rendered result cards, and counts/details from normally navigated job
+pages. A same-origin fetch of a job page returned 403. This does not establish
+that no private endpoint exists; it means an API-only collection path was not
+verified in this browser session.
+
 Use the proven page-data method. Do not export cookies, bearer tokens or
 Cloudflare clearance tokens into files, shell commands, or the repository.
 Their expiry is not established here; do not assume a 30-minute lifetime.
-This workflow does not need those credentials. Work sequentially, respect
-rate-limit responses, and do not automate challenges or rotate identities.
+This workflow does not need those credentials. The user requested a one-second
+pause between sequential page visits. Respect any 403/429 or persistent
+challenge; do not automate challenges, rotate identities, or issue bulk API
+calls.
 
-## Integrate the data after collection
+## Dashboard integration still outstanding
 
 The current `SampleJobRepository` has 35 static seed jobs. The existing refresh
 dialog/importer updates known IDs only; it does not add new jobs. Implement a

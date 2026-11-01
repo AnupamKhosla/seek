@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "searchUrl": "https://au.seek.com/react-native-jobs",
+  "batch": 18,
+  "items": [
+    {
+      "schemaVersion": 1,
+      "employer": "EDGE ARK PTY LTD",
+      "location": "Sydney NSW",
+      "salary": null,
+      "listedAt": "2026-10-14T06:36:02.578Z",
+      "expiresAt": "2026-11-13T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Developers/Programmers (Information & Communication Technology)"
+      ],
+      "descriptionText": "We are looking for a talented Full Stack Developer to join our growing team at our Sydney Town Hall office. This is a full-time, on-site role. Candidates must hold a valid Australian working visa. Mandarin-speaking skills are a bonus but not mandatory.Key ResponsibilitiesMobile Development: Design, build, and maintain cross-platform mobile applications (iOS/Android) using modern frameworks (e.g., React Native, Flutter).Backend Development: Develop and manage scalable APIs and backend services (.NET, Node.js, or similar).Frontend Integration: Create responsive and user-friendly web interfaces to complement mobile products when required.Database Management: Work with relational and NoSQL databases (MySQL, MongoDB, etc.) for efficient data handling.Performance & Security: Optimize apps for maximum speed, scalability, and security.Collaboration: Work closely with designers, product managers, and QA to deliver high-quality digital solutions.Team Engagement: Participate in sprint planning, code reviews, and agile development processes.Required Skills & QualificationsBachelor’s degree in Computer Science, IT, or related field, or equivalent practical experience.Valid Australian working visa (no PR required).2–3 years of proven experience as a Full Stack Developer or Mobile Developer.Strong knowledge of mobile frameworks (React Native, Flutter) and core web technologies (HTML, CSS, JavaScript).Solid backend experience with .NET, Node.js, or equivalent frameworks.Familiarity with relational and NoSQL databases.Strong understanding of RESTful APIs and mobile-web service integration.Experience using Git version control.Good problem-solving skills with the ability to work independently or in a team.Good communication skills (English essential; Mandarin is a bonus).Preferred SkillsFamiliarity with cloud platforms (AWS, Azure, or GCP).Experience with Docker, Kubernetes, or CI/CD pipelines for mobile app delivery.Knowledge of authentication systems (OAuth, JWT, Firebase Auth).Experience with app deployment pipelines (App Store, Google Play).What We OfferFull-time role based in a convenient Sydney CBD location (Town Hall area).A multicultural, collaborative, and dynamic working environment.Opportunities for career advancement and skill development in both web and mobile stacks.Friendly team and supportive leadership.",
+      "id": "seek-95262556",
+      "seekUrl": "https://au.seek.com/job/95262556",
+      "title": "Full Stack Developer",
+      "bootstrapJobId": "95262556",
+      "bootstrapTitle": "Full Stack Developer",
+      "postedAge": "18d ago",
+      "count": 354,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T14:59:46.535Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 354
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Cover-More Group",
+      "location": "North Sydney, Sydney NSW",
+      "salary": null,
+      "listedAt": "2026-10-15T00:08:55.583Z",
+      "expiresAt": "2026-11-12T12:59:59.000Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Developers/Programmers (Information & Communication Technology)"
+      ],
+      "descriptionText": "Where will your career take you next? Let’s find out together. \n\n \n\nAt Zurich Cover-More, we’re proud to be one of the world’s leading travel insurance and assistance providers. Each year, we protect more than 20 million travellers worldwide, making sure we’re there every step of their journey with proactive care, personalised cover and specialist support. Zurich Cover-More partners with many of the world’s best-known brands – think major airlines, travel giants, top banks, credit card providers, and large retailers – to deliver more care, more cover, for all. \n\n \n\nLaunched in December 2024, Zurich Cover-More is the global travel brand of Zurich Insurance Group, one of the world’s leading multi-line insurers. Our family of customer-facing brands includes trusted names like Travel Guard, Cover-More Travel Insurance, Travelex Insurance, Universal Assistance, World Travel Protection, Freely, and Blue Insurance. Together, we’re redefining what it means to travel safely and with confidence. Whether it’s a long-awaited holiday, a last-minute business trip, or an unexpected detour, we deliver in the moments that matter.  \n\n \n\nAbout Cover-More Travel Insurance in Australia \n\nThis role is part of our Cover-More Travel Insurance team in Australia. Cover-More Travel Insurance is Australia’s leading travel insurance and assistance provider and has protected Aussie travellers since 1986. Cover-More provides travel insurance through many well-known travel, airline, banking and retail brands and also direct to customers via covermore.com.au. We help safeguard travellers from the unexpected, and support them when medical, travel or security emergencies arise. We are here for our customers before, during and after they travel away from home, helping them feel safe, protected, and cared for every step of their journey. \n\n \n\nWhat you’ll be doing:  \n\nStep into an instrumental role, collaborating closely with cross-functional teams, driving the success of our projects to enable us to deliver high-quality software solutions. \n\n\n\t\n\tExecute full lifecycle software development \n\t\n\n\n\n\t\n\tWrite well designed, testable, efficient code \n\t\n\n\n\n\t\n\tIntegrate software components into a fully functional software system \n\t\n\n\n\n\t\n\tDevelop software verification plans and quality assurance procedures \n\t\n\n\n\n\t\n\tTesting the product in controlled, real situations before going live \n\t\n\n\n\n\t\n\tComply with project plans and industry standards \n\t\n\n\n \n\nWhat skills and experience you’ll bring on this journey:  \n\n\n\t\n\t8+ years of experience in front-end software development, with a focus on scalable web applications \n\t\n\n\n\n\t\n\tComputer Science or related degree, with a significant programming component \n\t\n\n\n\n\t\n\tAdvanced proficiency in React.js and its ecosystem \n\t\n\n\n\n\t\n\tStrong experience with Tailwind CSS and modern styling techniques \n\t\n\n\n\n\t\n\tDeep understanding of JavaScript (ES6+), HTML5, and CSS3 \n\t\n\n\n\n\t\n\tFamiliarity with software design principles and architectural patterns (e.g., MVC, MVVM, component-based architecture) \n\t\n\n\n\n\t\n\tExtensive experience in defining and implementing robust testing strategies that uphold code quality, system reliability, and long‑term maintainability \n\t\n\n\n\n\t\n\tCollaborates effectively with designers, product owners, and backend engineers to deliver complete end‑to‑end features \n\t\n\n\n\n\t\n\tDemonstrated ability to own complex technical challenges, make sound architectural decisions, and drive solutions through to successful delivery \n\t\n\n\n \n\nWhy you’ll love working with us! \n\nWe value optimism, caring, togetherness, reliability, results-orientation, and forward-thinking.   \n\nWe have more than 3000 employees worldwide. We are a global group of digital specialists, actuaries, marketers, doctors, nurses, case managers, claims specialists, finance experts, customer service and corporate services professionals. We share a global purpose to look after travellers, at every step of their journey.  \n\nJob flexibility. We understand the importance of making sure that work fits into your life, not the other way around. Our hybrid approach ensures you can maintain work-life balance with the flexibility of 3 days in the office and 2 days working from home.  \n\nCareer growth. This is an extremely exciting time for us at Zurich Cover-More, as we rapidly expand our business across the globe. We’re committed to helping our people thrive through a comprehensive onboarding experience, continuous professional development, and a supportive work environment that empowers growth at every stage of your career. \n\nTake the time you need, for you and your community. We encourage you to take the time you need when you need it. We offer regular annual and personal leave benefits along with anniversary leave, volunteer leave and a comprehensive paid parental leave scheme.  \n\nTravel and work with us. We believe your career should take you places – literally. At Zurich Cover-More, we support your professional journey and your passion for travel with complimentary travel insurance. So go ahead, start planning your next adventure today! \n\nDiversity and inclusion. We respect who you are and thoroughly embrace diversity. Wherever life has taken you, we welcome you to bring your whole self to work. Just be you – because that’s exactly who we’re looking for. \n\n  \n\nAppy today and let’s go to great places together! \n\n#LI-Hybrid\n\n#LI-NC1",
+      "id": "seek-95275422",
+      "seekUrl": "https://au.seek.com/job/95275422",
+      "title": "Senior Developer (React)",
+      "bootstrapJobId": "95275422",
+      "bootstrapTitle": "Senior Developer (React)",
+      "postedAge": "17d ago",
+      "count": 162,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T14:59:48.109Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 162
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "KIND ADVISORY PTY LTD",
+      "location": "Sydney NSW",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "Up to $500k: Base + super, huge bonuses, 5% equity"
+      },
+      "listedAt": "2026-10-26T01:25:52.915Z",
+      "expiresAt": "2026-11-25T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Engineering - Software (Information & Communication Technology)"
+      ],
+      "descriptionText": "This is one of the most interesting companies we have ever seen and THE biggest VCs in the US think so too.This venture-backed startup is building a new kind of marketplace for collectables. It combines the thrill of opening a pack with full transparency: published odds, live market pricing and results nobody can change after purchase.It launched to an invite-only community a month ago and has already processed thousands of sales and six-figure transaction volume, with some of the worlds biggest trading card sellers already on board. The longer-term goal is trusted infrastructure for pricing, storing and trading collectables (art, watches, cars) as a genuine asset class.The roleYou'll be the first and sole Frontend engineering hire, owning everything users see and touch. The goal is a marketplace that never lags, a reveal that feels instant and numbers users understand at a glance. You'll work directly with the technical co-founder (quant background, product, backend and pricing), alongside a motion designer and a design agency. You'll set the frontend architecture, ship every week and kick-start the mobile app.What you'll work onThe reveal: making a server-decided outcome feel instant, with motion, suspense and soundThe catalogue: thousands of high-resolution card images that load fast on a mid-range phoneLive pricing: market prices and odds updating in real time, plus portfolio chartsMoney flows: checkout, buyback and payouts that never show a wrong numberSeller tools: a pack builder that power users live inMobile: a design system that carries through to a cross-platform appAI: tooling and agents built into how the team buildsAbout youYou live frontend: deep TypeScript and React, and you go deep rather than wideYou have an eye for design and notice a dropped frame or an off colour before anyone elseYou've built consumer products, marketplaces or live commerce where the details matterYou measure performance: profiling, testing and load testing, with numbers before and afterYou have a portfolio or work you can showYou ship fast without dropping quality, and you think about what could go wrong for the customerYou use AI heavily and thoughtfully. It does your typing, not your thinking.*Trajectory matters more than years of experience. If you learn fast, set ambitious targets and hold strong opinions loosely, we want to hear from you.What's on offerBase salary of <$200k plus superMilestone bonuses of up to $100k, in cash or equity, paid each time the company hits a milestone (which is already frequent) rather than annuallyUp to 5% equity (four-year vesting, one-year cliff), for a total initial package of up to $500k a yearA founding role with no layers above you, and a path to the board by invitationIn person in Sydney or Melbourne, with domestic and international relocation and visa sponsorship availableThe option to move when the company expands to the US (New York)Fully catered food, 2–3 team offsites a yearThis type of opportunity is incredibly rare. Do not miss out - Apply now !",
+      "id": "seek-95485422",
+      "seekUrl": "https://au.seek.com/job/95485422",
+      "title": "Founding Frontend Engineer",
+      "bootstrapJobId": "95485422",
+      "bootstrapTitle": "Founding Frontend Engineer",
+      "postedAge": "6d ago",
+      "count": 193,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T14:59:49.243Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 193
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    }
+  ],
+  "failures": [
+    {
+      "schemaVersion": 1,
+      "employer": "Auto & General",
+      "location": "Toowong, Brisbane QLD",
+      "salary": null,
+      "listedAt": "2026-10-13T05:58:45.891Z",
+      "expiresAt": "2026-11-12T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Developers/Programmers (Information & Communication Technology)"
+      ],
+      "descriptionText": "Join our team and safeguard a brighter future\nAt Auto & General, we're passionate about delivering outstanding digital experiences. Our technology team sits at the very heart of this mission. We build and maintain the smart, reliable, and secure online platforms that allow our customers to easily purchase and manage their insurance policies when they need us most.\nWe're on the lookout for talented front-end developers to join our high-performing, cross-functional Agile teams. Whether you're just starting your journey as an associate, or you're an experienced team lead ready to guide and inspire others, we have a space for you to grow, create, and make a real difference.\nThe A&G Way: how we work together\nWe believe in high performance with high integrity. When you join us, you'll be part of an environment built on trust, respect, and continuous improvement. Our work is guided by three core values:\nOwnership and integrity: we treat the business as our own, hold ourselves accountable, and work with openness and honesty\nCare and passion: we support each other, bring energy to our work, and show courage in the face of challenges\nVision and creativity: we look to the future, constantly look for ways to improve, and embrace innovative ideas.\n\nChoosing your path: our front-end levels\nInstead of putting people into rigid boxes, we view front-end engineering as a continuous journey of growth. Whether you're an associate just starting out, a mid-level developer refining your craft, a senior guiding architecture, or a team lead empowering others, you're part of a single, collaborative community.\nWhen you submit your expression of interest, we'll work with you to match your current skills, experience, and career aspirations to the right level. As you progress through our front-end community, your focus will naturally expand from learning and hands-on delivery to strategic design and team leadership.\nHere is how your influence and focus scale across our team:\nScope of ownership: our associates start by taking ownership of individual tasks and learning our codebases under the wing of a mentor. Mid-level developers take ownership of entire features from design to deployment. Seniors drive engineering standards and architecture across our products, while our team leads take holistic ownership of the team's overall delivery and health.\nTechnical mastery and architecture: you'll work with Angular 2+, TypeScript, and modern front-end tooling. Associates focus on building solid coding habits. Mid-levels design clean, maintainable components. Seniors architect scalable, modern front-end systems and maintain CI/CD pipelines, while team leads set the technical vision and remove architectural blockers for their team.\nAgile collaboration: you'll work within active, cross-functional Agile teams alongside testers, scrum masters, and product owners. While associates focus on learning agile practices, mid-levels and seniors actively drive solution designs and sprint goals. Team leads collaborate closely with delivery managers and product owners to shape roadmaps and team strategies.\nMentorship and people leadership: learning and teaching are part of our DNA. Senior developers act as technical mentors, guiding design reviews and pairing with peers to elevate skills. Team leads take this to the next level, providing formal coaching, career development support, and empowering their team members to succeed.\nRisk and compliance: as a financial services organisation, keeping our systems secure and compliant is everyone's job. This starts with learning APRA standards as an associate, moves to implementing secure coding standards (like OWASP) and identifying operational risks at the mid and senior levels, and scales to driving a strong risk-aware culture across the whole team as a team lead.\n\nOur technology stack\nWhile we don't expect you to know everything on day one, we're looking for individuals who have experience with, or a strong interest in, the following tools and technologies:\nOur core stack: Angular 2+ (this is our primary framework), TypeScript, and JavaScript (ES 2015+)\nTesting and quality: unit testing, integration testing, and end-to-end testing frameworks\nCollaboration tools: the Atlassian suite (Jira, Confluence, Bitbucket, and Bamboo)\nAdvantageous extras: familiarity with React or Vue, Docker, Amazon Web Services (AWS), and the GitLab DevOps platform.\n\nRisk, safety, and compliance\nWe operate in a highly regulated financial services environment. Because we're committed to doing the right thing for our customers, risk management is a shared responsibility. Across all of our front-end roles, we expect our team members to:\nadhere to the Auto & General code of conduct at all times\nunderstand and respect the regulatory standards set by APRA\nspeak up and raise any potential risks, safety concerns, or compliance issues promptly and openly.\n\nLocation\nClose to a variety of public transport and easy parking options, the Toowong office has excellent end of trip facilities (including secure bike storage and showers), outdoor spaces and plenty of modern collaborative areas to work and connect with colleagues. \nConveniently based at Toowong Village tower with views of the mountains and the Brisbane River, our location is only 4 km from the city and provides access to retail, restaurants and other amenities.\nThe benefits of working at A&G\nBe rewarded - we recognise high performance and reward our people for their hard work through bonuses and other perks.\nWork flexibility - with options to work from home two days per week.\nOptions for leave - life happens, so we’ve got volunteer days, an additional paid ‘ME’ day, paid parental leave and the opportunity to purchase additional leave to cover all of the big stuff.\nGrow with us - we’ve got learning and professional development opportunities to suit everyone. \nGive back - our A&G Difference program gives you the power to change our community for the better through volunteering, fundraising and donation opportunities for causes that you’re passionate about.\nTake care of yourself - your wellbeing is important to us and our healthy mind and body hub, mental-health support and fitness discounts will help you be your best self.\nCelebrate the wins - we love sharing our successes and celebrating together - join us and you’ve got a ticket to our many on-site events throughout the year, family fun days and annual celebrations.\nSave money - as well as discounts on insurance products, we’ve teamed up with some incredible retailers, hospitality providers and others to bring you discounts on your purchases, no matter where you are in Australia.\n\nAbout us\nAuto & General (A&G) is the fastest-growing major Motor and Home insurer in Australia, providing insurance products and solutions to safeguard a brighter future for our customers and community.  \nOur range of general insurance products including Car, Motorcycle, Home, Contents Pet and Travel products are delivered through our multi-award-winning brand Budget Direct and partnerships with leading brands - ING, Qantas, and Coles Insurance.\nWe’re excited about the future and we’re always on the lookout for talented, passionate individuals who can help us achieve our goal of being Australia’s best insurer! If this sounds like you, apply today.\nAuto & General values individual differences and believes in fostering an inclusive culture that creates a great place to work for all. \n*A note from Auto & General to recruitment agencies: We politely ask that you avoid making any approaches or sending any unsolicited resumes to our Recruitment Team or Hiring Leaders across our business. \nAuto & General is not responsible for any fees related to unsolicited resumes.",
+      "id": "seek-95234347",
+      "seekUrl": "https://au.seek.com/job/95234347",
+      "title": "Front End Developer",
+      "bootstrapJobId": "95234347",
+      "bootstrapTitle": "Front End Developer",
+      "postedAge": "19d ago",
+      "count": null,
+      "volumeLabel": null,
+      "visibleVolume": null,
+      "checkedAt": "2026-11-01T14:59:45.418Z",
+      "evidence": null,
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": false,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    }
+  ]
+}

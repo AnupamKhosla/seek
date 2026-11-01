@@ -5,7 +5,9 @@
 
 A local Flutter dashboard for exploring an Australia-wide sample of SEEK jobs by job family, region, seniority, skills, applicant-count snapshot, and eligibility requirements. It includes light and dark themes, a visible web scrollbar, an age-aware activity signal, and a local SEEK snapshot import workflow.
 
-The current data is a dated local sample. Fifteen Melbourne listings have captured applicant-count snapshots; the added Australia-wide sample leaves counts blank until refreshed. Applicant numbers are labelled as counts SEEK reported on individual listings; they are not qualified-applicant counts or a measure of hiring probability. The app does not call SEEK directly because its private page endpoint is not a supported public API and cross-origin browser requests are blocked.
+The local research dataset contains **208 unique Australian SEEK listings with numeric applicant counts**, collected on 1 November 2026. It is saved in [`data/seek_collection.json`](data/seek_collection.json), with a human-readable shortlist in [`seek-job-shortlist.md`](seek-job-shortlist.md) and coverage caveats in [`data/seek_collection_progress.md`](data/seek_collection_progress.md). The dashboard still uses its existing seed data; this research dataset has not yet been imported into dashboard state. SEEK's numbers are counts reported for individual adverts, not counts of unique or qualified applicants and not hiring probabilities.
+
+Rebuild the consolidated files from the saved batch observations with `python3 scripts/build_seek_collection.py`.
 
 See [`docs/job_market_dashboard_research.md`](docs/job_market_dashboard_research.md) for the research, data caveats, taxonomy, architecture, and jobs-per-applicant metric boundary. The captured ad links and counts are in [`seek-job-shortlist.md`](seek-job-shortlist.md).
 
@@ -47,6 +49,9 @@ The light and dark palettes were checked against WCAG 2.2 contrast thresholds fo
 
 ## Verified count collection
 
-See [the exact Luna workflow](docs/seek_applicant_count_exact_workflow.md) for the
-loaded-page extraction method and five successful captures on 1 November 2026.
-The previous fetch bookmarklet returned 403 in that session.
+See [the exact collection workflow](docs/seek_applicant_count_exact_workflow.md)
+for the loaded-page extraction method, verified API findings, and capture
+limitations. Search-page GraphQL traffic did not expose a verified listing or
+applicant-count query, so the sample was collected from rendered cards and
+normally navigated job pages. The previous same-origin fetch/bookmarklet path
+returned 403 in that session.

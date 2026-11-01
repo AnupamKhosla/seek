@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "searchUrl": "https://au.seek.com/electronics-technician-jobs",
+  "batch": 25,
+  "items": [
+    {
+      "schemaVersion": 1,
+      "employer": "Orbital Australia Pty Ltd",
+      "location": "Balcatta, Perth WA",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$80,000 – $100,000 per year"
+      },
+      "listedAt": "2026-10-12T08:02:07.680Z",
+      "expiresAt": "2026-11-11T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Assembly & Process Work (Manufacturing, Transport & Logistics)"
+      ],
+      "descriptionText": "Rare opportunity to join an ASX listed UAV businessCompetitive remuneration and benefits9 day fortnightFull time, permanent positionAt Orbital UAV, we're redefining what's possible in unmanned aviation. As one of Australia's leading sovereign aerospace technology companies, we design and manufacture world-class heavy fuel propulsion systems that power the next generation of military and commercial unmanned aircraft.Our engines are trusted by defence organisations around the world, enabling UAVs to fly further, carry more, and operate in the world's most demanding environments. From advanced fixed-wing aircraft to emerging hybrid heavy-lift drone platforms, our technology is helping transform autonomous logistics, surveillance, and defence capability. As we continue to set the standard in the rapidly evolving unmanned aerial vehicle (UAV) market, we are looking for individuals who have the passion, courage, and creativity to help move our business and industry forward.We currently have a full-time permanent opportunity for an Electronics Technician to join us in our Production Team in Balcatta to support the manufacture of new and existing electronics products and cable harnesses.Key responsibilities As the Electronics Technician, you will be responsible for:Manufacture, inspection and testing of electronic modules and harness assemblies to support production requirements.Manufacture of prototype assemblies to support development projects.Support the development of new electronic products, including test processes, manufacturing instructions and performing verification / validation work.Working primarily within the production team with engineering support.About youAs the successful candidate, you should have:Relevant certificate or diploma in an electronic and/or light electrical subject area (e.g. Automotive Electrician/Electronics and Communications/Instrumentation).Relative industry experience of the assembly of electronic modules into enclosures.Experience in cable stripping, crimping and testing of electrical harness assemblies.The capability to read and understand Electrical and Mechanical drawings and assembly documentation.Experience of using precision measuring equipment.Electronic circuit and equipment fault-finding.Elementary programming, soldering, light electrical fabrication.Knowledge of / working towards or certified to IPC-A-610 Acceptability of Electronic assemblies an advantage.Knowledge of / working towards or certified to IPC/WHMA-A-620 Requirements and acceptance for cable and wire harness assemblies an advantage.Reasonable Microsoft Office familiarity.A high level of integrity and dependability with a strong sense of urgency and results-orientation.Thoroughness and excellent attention to detail.What we need from you:Along with your resume, please provide a cover letter explaining why you are interested in joining the Orbital UAV Team.",
+      "id": "seek-95209917",
+      "seekUrl": "https://au.seek.com/job/95209917",
+      "title": "Production Technician - Electronics",
+      "bootstrapJobId": "95209917",
+      "bootstrapTitle": "Production Technician - Electronics",
+      "postedAge": "20d ago",
+      "count": 166,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T15:03:11.785Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 166
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "cell fixx",
+      "location": "Camberwell, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$30 – $35 per hour"
+      },
+      "listedAt": "2026-10-30T04:25:32.532Z",
+      "expiresAt": "2026-11-29T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Telecommunications (Information & Communication Technology)"
+      ],
+      "descriptionText": "About the roleWe are looking for an experienced Mobile Phone Repair Technician to join our growing mobile phone repair and retail business in Camberwell. We are looking for someone with genuine hands-on repair experience who can confidently diagnose and repair mobile phones, provide excellent customer service, and assist with sales and daily store operations. This is a great opportunity for someone who enjoys both the technical and customer-facing sides of the mobile phone industry and wants to grow with a business.Key responsibilitiesDiagnose and repair mobile phones, particularly iPhones and Samsung devicesPerform screen, battery, charging port, camera, speaker and other component replacementsTroubleshoot hardware and software issues and identify faults accuratelyConduct post-repair testing to ensure devices are functioning properlyMaintain high repair standards and attention to detailHandle customer devices carefully and follow proper repair proceduresWelcome customers and understand their repair needsExplain repair options, pricing and turnaround times clearlyRecommend suitable accessories, mobile phones and repair servicesAssist customers with purchasing new and pre-owned devicesAbout youPrevious hands-on experience in mobile phone repairs is essentialGood practical knowledge of iPhone and Samsung repairsAbility to diagnose faults and complete common repairs independentlyStrong troubleshooting and problem-solving skillsGood communication and customer service skillsConfidence in recommending products and services to customersReliable, punctual, honest and professionalGood attention to detail and commitment to quality workAbility to work independently and as part of a teamWillingness to learn and take on additional responsibilities",
+      "id": "seek-95584829",
+      "seekUrl": "https://au.seek.com/job/95584829",
+      "title": "Mobile Phone Repair Technician",
+      "bootstrapJobId": "95584829",
+      "bootstrapTitle": "Mobile Phone Repair Technician",
+      "postedAge": "2d ago",
+      "count": 11,
+      "volumeLabel": "Low application volume",
+      "visibleVolume": "Low application volume",
+      "checkedAt": "2026-11-01T15:03:13.992Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Low application volume",
+        "count": 11
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Space Machines Company Pty Ltd",
+      "location": "Botany, Sydney NSW",
+      "salary": null,
+      "listedAt": "2026-10-09T00:24:52.274Z",
+      "expiresAt": "2026-11-08T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Other (Engineering)"
+      ],
+      "descriptionText": "About UsOur mission is to safeguard critical space infrastructure by providing the first integrated security platform to see threats, decide fast and respond at scale. Where spacecraft have traditionally been costly, slow to produce and require extensive effort to coordinate, SMC is developing systems that are produced at scale and operated with human-on-the-loop autonomy to drastically reduce the cost and complexity of orbital operations.As space becomes more congested and contested, the satellites that underpin modern life, including communications, navigation, financial systems, are increasingly exposed. We are developing the vehicles and software to protect them, working with commercial operators and government agencies across allied nations.Our approach is grounded in economics as much as engineering. The Optimus Viper Rapid Response Vehicle delivers genuine mission capability at a fraction of conventional spacecraft cost, designed for high-volume production and rapid deployment across all orbital regimes. Solstice OS, our AI-driven command and control platform, fuses space domain awareness data and automates mission planning and vehicle coordination, allowing smaller teams to manage larger constellations and respond to emerging situations in seconds rather than hours.The future of space depends on assets that can be inspected, monitored and protected in orbit. We are building the technology to make that possible.Why Join UsWe’re a start up. Things move fast, resources are lean, and we’re building as we go.What we offer is opportunity: to learn at speed, grow with the company, and leave your fingerprints on something that’s never been done before. At Space Machines Company, engineers, innovators, and problem solvers join forces to push the limits of what’s possible.If you want to build technology designed to protect and power humanity’s future in space  and see your work make a visible impact. This is where you’ll do it.How We WorkWe are builders first.We approach every challenge through a cycle of design, build, test, and refine. Making ideas real, learning from results, and improving with each iteration.We challenge assumptions to make sure we’re solving the right problems, and we strengthen our solutions through collaboration and feedback.We use process where it adds value and set it aside where it slows us down. There are a lot of firsts here, and we meet them with curiosity and courage.We win as one team.RequirementsAs our Electronics Technician, you live on the bench and in the cleanroom, keeping the flight and ground support electronics of our Rendezvous and Proximity Operations (RPO) capable spacecraft alive through assembly, integration and test.You will spend your time reworking and repairing populated assemblies, manufacturing and testing flight and EGSE harnesses, running unit and subsystem test campaigns, and keeping the electronics lab in a state where anyone can walk up to a bench and trust what is on it. You will work alongside our electronics designers bringing up boards, standing up test setups and fault-finding to component level and feed manufacturability and testability input back before designs are committed. This is an in-office role at our Sydney (Botany) facility.In this role, you own outcomes from end to end, including:Rework & Repair – Repair, rework and modify populated electronic assemblies to flight standard, including fine-pitch surface mount and through-hole work, conformal coating, staking and cleaning. This is the heart of the role.Harness Manufacture – Manufacture, modify and test flight and EGSE wiring harnesses — cut, crimp, connector assembly, lacing, backshells and potting, through to continuity and insulation resistance verification.Electronics Lab Ownership – Own the electronics lab end to end: tooling, consumables, calibration status, ESD compliance and bench discipline. The lab works because you make it work.Test Execution – Run subsystem and unit level test campaigns. Set up and operate test equipment, work to written procedures, capture data and record results with full traceability.Bring-Up & Fault-Finding – Support in-house electronics development through prototype board bring-up, debugging of test setups, and methodical fault-finding to component level alongside the design team.Flight Hardware Integration – As part of the AIT team, perform assembly and integration on flight hardware under ESD, FOD and cleanroom controlled conditions, and support environmental test campaigns including vibration, thermal vacuum and EMC including instrumenting the test article and standing up ground support equipment.Documentation & Nonconformance – Write and red-line work instructions, test procedures and as-built records to a standard presentable to external partners and regulators. Raise and help close non-conformances.Design Feedback – Provide practical feedback on manufacturability, testability, maintainability and serviceability, early enough to change the outcome.There is room to grow. If you have the interest, you will be supported on the design of support electronics in house such as break-out boards, test jigs, interface adapters and harness test boxes from requirement through schematic capture, layout and fabrication, with guidance and mentoring from the electronics design team. That is an opportunity in this role, not a prerequisite for it.About YouYou'll thrive in this role if you bring:A technician's hands — precise, repeatable workmanship on hardware that has to survive launch and then work for years with nobody able to reach it.Methodical fault-finding — following the evidence to the failing component rather than swapping parts and hoping.Ownership of the space around you — a lab that is calibrated, stocked, ESD-safe and ready, because you keep it that way.The judgement to stop — speaking up when something doesn't look right, before it becomes a non-conformance on flight hardware.Proven experience:Trade qualification, diploma, or strong exhibited experience in electronics, avionics, mechatronics or a related technical discipline3+ years hands-on experience building, testing or maintaining electronic hardware in aerospace, defence, medical, motorsport or another high-reliability fieldDemonstrated soldering and rework skill on fine-pitch surface mount and through-hole assembliesDirect experience manufacturing and testing wiring harnesses and cable assembliesConfident with lab instrumentation — oscilloscopes, multimeters, bench supplies, logic analysers — and able to read schematics and wiring diagrams to fault-find independentlyDisciplined approach to documentation and traceability, including working to written procedures in a controlled environmentExperience maintaining a lab, workshop or bench environment — tooling, consumables, calibration status and ESD controlWorking effectively both independently and in teamsBonus experience:IPC J-STD-001 and/or IPC-A-610 certification, or an ECSS/NASA equivalent space soldering qualificationDesigning simple PCBs and assemblies in KiCad, Altium or similar — test jigs, break-out boards, interface adapters — even at a non-professional levelExperience with spacecraft or other flight hardware assembly, integration and testExperience supporting environmental test campaigns — vibration, thermal vacuum, EMCFamiliarity with embedded interfaces such as CAN, RS-422/485, I2C and SPIBasic scripting for test automation and data captureInspection techniques such as microscopy or X-ray of PCB assembliesExperience within start up, scale up or small companiesBenefitsWhat You Actually GetYou won't get rich quickly. But you'll get:Competitive salary – Fair pay for hard work. Commensurate with experience and the impact you'll have.Meaningful equity (ESOP) – Real ownership stake. Stock options that matter because you're joining early enough for them to matter. If we win, you win.Actual leave – Annual leave plus personal/sick days. Because even warriors need to recover.Public holidays – All of them.And freedom. Real freedom to build, decide, and move without waiting for permission. That's not a benefit you'll find in a package description, but it's worth more than most perks on this list.",
+      "id": "seek-95155787",
+      "seekUrl": "https://au.seek.com/job/95155787",
+      "title": "Electronics Technician - Satellite Assembly, Integration & Test",
+      "bootstrapJobId": "95155787",
+      "bootstrapTitle": "Electronics Technician - Satellite Assembly, Integration & Test",
+      "postedAge": "23d ago",
+      "count": 86,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:03:16.295Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 86
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "HRU - HR Unfiltered",
+      "location": "Yarraville, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$90,000 – $130,000 per year"
+      },
+      "listedAt": "2026-10-29T05:20:07.130Z",
+      "expiresAt": "2026-11-28T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Security Services (Trades & Services)"
+      ],
+      "descriptionText": "We know Service and Project Install Techs are in high demand, so why work for us? This is your opportunity to work with a mid sized, privately owned dynamic & innovative company.We are an industry leader within the electronic security sector and due to our incredible success, we are expanding both our service teams and our projects/install teams. We are seeking to employ:Experienced Electronic Security Service TechniciansExperienced Electronic Security Install and Project TechniciansSalto Experts Gallagher Specialist Electronic Security Technician: Service Service based roles will predominately focus on fault call outs and maintenance / preventative maintenance service duties, however may, on occasion, assist the projects team when they have a major install project to complete that is time critical. That will be an every now and then requirement and service will be your main focus. Project & Install Techs will predominately focus on projects ranging from small – large scale commercial install or upgrade jobs with the job sites being both existing structures and new build construction sites.   We understand and appreciate that you are interviewing us, as much as we are interviewing you! Sometimes the chance comes up to be a part of something really special. We want to ensure our employees feel valued, are part of our success, and are learning and growing every day with a world class team. With a purpose built, state of the art facility located in Yarraville, just off the Westgate Bridge, we know it is our people who make us who we are today! These exciting roles will join our already established service and projects teams and  will involve working at various client sites (commercial) working with a range commercial electronic security technologies including Access Control, CCTV and Intercom systems. We are investing in the newest state of the art technologies to make sure we remain one step ahead of our competitors. We are preferred suppliers of Salto and we are one of only a handful of accredited and approved Gallagher suppliers, so anyone with experience working with either of these brands will be highly sought after. We have in house and on the road, technical (I.T based) techs, engineering specialists and project co-ordinators (technical) available to assist you while you are onsite and provide you with expert guidance. To be considered for these opportunities you have been looking for, you will ideally possess the following skills and attributes;Service: Sound fault finding capabilities in electronic and IP based security systemsInstall / Projects: Demonstrated experience working with the end to end installation of electronic securityDemonstrated experience working with IP based Security, Access Control, CCTV and Intercom SystemsThe ability to live and breathe our core values; integrity, respect, teamwork, fun & friendly, strong & driven and prideGreat customer service skills, because service is everything to usExceptional communication skillsThe desire to work both within a fantastic team environment as well as autonomouslyA valid driver’s Licence, Security Licence, Federal Police Check & Working with Children Check , white card, EWP (yellow card) or the ability to work with us to get themA proactive and flexible approach to work If you can demonstrate these, then you should expect to be rewarded and we know that! We believe this is more than a job, it is a career move and hopefully for us….. a long term partnership! On offer for the successful candidates will be:A great remuneration package including regular salary reviewsFully maintained company vehicle (with reasonable personal use)Mobile phoneAll tools of the tradeRegular team lunches, team / company events, paid training and development & uniform suppliedExposure to new and emerging technologies and product training and accreditationA supportive leadership teamAn awesome culture and the opportunity to work with like minded people! To apply, simply use the apply now button and make sure you let us know which of the above roles is your preferred role! Due to the overwhelming response we are expecting, only shortlisted candidates will be contacted, we thank you in advance for your application!",
+      "id": "seek-95563294",
+      "seekUrl": "https://au.seek.com/job/95563294",
+      "title": "Electronic Security Technicians",
+      "bootstrapJobId": "95563294",
+      "bootstrapTitle": "Electronic Security Technicians",
+      "postedAge": "3d ago",
+      "count": 16,
+      "volumeLabel": "Low application volume",
+      "visibleVolume": "Low application volume",
+      "checkedAt": "2026-11-01T15:03:19.033Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Low application volume",
+        "count": 16
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    }
+  ],
+  "failures": [
+    {
+      "error": "Bootstrap JSON unavailable",
+      "url": "https://au.seek.com/job/95302998"
+    },
+    {
+      "error": "Bootstrap JSON unavailable",
+      "url": "https://au.seek.com/job/95569799"
+    },
+    {
+      "error": "Bootstrap JSON unavailable",
+      "url": "https://au.seek.com/job/95532731"
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "count": 67,
+  "items": [
+    {
+      "id": "seek-95580165",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_drupal_verified_batch22_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95567071",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_drupal_verified_batch22_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95521118",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_drupal_verified_batch22_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95480143",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_electronics_technician_verified_batch23_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95523540",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_electronics_technician_verified_batch24_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95519692",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_electronics_technician_verified_batch24_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95523849",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_electronics_technician_verified_batch24_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": null,
+      "reason": "Bootstrap JSON unavailable",
+      "sourceFile": "seek_electronics_technician_verified_batch25_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": null,
+      "reason": "Bootstrap JSON unavailable",
+      "sourceFile": "seek_electronics_technician_verified_batch25_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": null,
+      "reason": "Bootstrap JSON unavailable",
+      "sourceFile": "seek_electronics_technician_verified_batch25_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95539782",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_electronics_technician_verified_batch26_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95520298",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_electronics_technician_verified_batch27_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95587897",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_electronics_technician_verified_batch27_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95456458",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch10_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95377496",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch10_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95546885",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch10_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95519137",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch10_2026-11-01.json",
+      "failureIndex": 4
+    },
+    {
+      "id": "seek-95336045",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch11_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95542535",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch11_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95569329",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch12_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-94490590",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch12_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95565896",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch12_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95079531",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch13_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95601650",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch13_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95423267",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch13_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95456918",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch13_2026-11-01.json",
+      "failureIndex": 4
+    },
+    {
+      "id": "seek-95600594",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch13_2026-11-01.json",
+      "failureIndex": 5
+    },
+    {
+      "id": "seek-95453549",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch13_2026-11-01.json",
+      "failureIndex": 6
+    },
+    {
+      "id": "seek-95602488",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch13_2026-11-01.json",
+      "failureIndex": 7
+    },
+    {
+      "id": "seek-95567763",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch14_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95561484",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch14_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95486230",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch14_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95423273",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch15_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95423271",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch15_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95139130",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch15_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95325295",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch15_2026-11-01.json",
+      "failureIndex": 4
+    },
+    {
+      "id": "seek-95450688",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch15_2026-11-01.json",
+      "failureIndex": 5
+    },
+    {
+      "id": "seek-95575461",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch1_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95397618",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch1_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95536339",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch1_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95366841",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch1_2026-11-01.json",
+      "failureIndex": 4
+    },
+    {
+      "id": "seek-95568951",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch2_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95521309",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch3_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95453710",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch3_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95153839",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch3_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95304162",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch4_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95049289",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch4_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95349004",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch5_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95229260",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch5_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95397305",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch6_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95079529",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch6_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95363058",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch7_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95108293",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch7_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95594367",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch7_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95112854",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch8_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95337080",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_embedded_verified_batch8_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95468539",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_flutter_verified_batch19_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95197424",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_flutter_verified_batch19_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95527287",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_flutter_verified_batch19_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95088263",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_flutter_verified_batch19_2026-11-01.json",
+      "failureIndex": 4
+    },
+    {
+      "id": "seek-95418414",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_laravel_verified_batch20_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95141874",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_laravel_verified_batch21_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95397618",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_react_native_verified_batch16_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95082866",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_react_native_verified_batch16_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95568235",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_react_native_verified_batch17_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95446804",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_react_native_verified_batch17_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95234347",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_react_native_verified_batch18_2026-11-01.json",
+      "failureIndex": 1
+    }
+  ]
+}

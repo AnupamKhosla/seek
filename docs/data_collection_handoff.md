@@ -1,11 +1,17 @@
 # SEEK collection handoff for Luna Max
 
-**Current task entry point: [LUNA_TASK.md](LUNA_TASK.md)** (includes enriched job fields and search-card discovery).
+**Collection complete:** 208 unique Australian job records with validated
+numeric applicant counts are in `../data/seek_collection.json`; collection
+coverage and limits are in `../data/seek_collection_progress.md`.
+
+**Current next task entry point: [LUNA_TASK.md](LUNA_TASK.md)** (dashboard
+integration, skill/eligibility review, and metric design remain).
 
 **Start with [the verified exact applicant-count workflow](seek_applicant_count_exact_workflow.md).**
-Five successful live captures and a reusable loaded-page extractor are saved.
-The older fetch bookmarklet returned 403 in this session; use the verified
-loaded-page method. Continue with 195 additional unique jobs.
+The original five successful live captures and reusable loaded-page extractor
+are saved. The older fetch bookmarklet returned 403 in this session. Collection
+used rendered cards and normal detail-page navigation; see the exact workflow
+and batch files for evidence.
 
 Collect real Australian SEEK listings for this existing Flutter dashboard.
 The user's background is software engineering with an ECE degree. Prioritise

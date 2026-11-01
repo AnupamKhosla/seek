@@ -1,61 +1,218 @@
 # SEEK Australia job shortlist
 
-Checked **31 October 2026** in the open SEEK browser session. The original 16 Melbourne ads include 15 captured applicant-count snapshots. The 19 additional examples below broaden the search across Australia; their applicant counts were not captured and are intentionally blank. SEEK's frontend GraphQL endpoint is a private page implementation detail; these notes are not a documented API contract. Counts and listing availability can change.
+**208 unique adverts with validated numeric applicant counts. Captured 1 November 2026 (UTC capture timestamps are in the JSON).**
 
-## Software roles
+Sorted by SEEK-reported applicant count, lowest first. Counts are a dated snapshot, not unique/qualified applicant counts or hiring odds. Check the active status and advert requirements before applying.
 
-| Job | Applicants | Posted | Notes |
-|---|---:|---:|---|
-| [Senior Mobile Engineer – React Native, CBUS Super](https://au.seek.com/job/95598420) | **11 (Low)** | 1 day ago | Senior role; SEEK says React Native, TypeScript and JavaScript match your profile. |
-| [Full Stack Developer, Ready Media](https://au.seek.com/job/95591605) | **91 (Medium)** | 1 day ago | PHP/Laravel or Yii2, React and MySQL. |
-| [Senior Drupal Developer](https://au.seek.com/job/95519040) | **7 (Low)** | 4 days ago | Senior contract; requires Australian citizenship and ability to obtain Baseline clearance. |
+Canonical data: [`data/seek_collection.json`](data/seek_collection.json) · [Coverage and caveats](data/seek_collection_progress.md) · [Skill/overlap metric design](docs/skill_market_metric_design.md)
 
-**Flutter:** SEEK returned 9 Melbourne keyword results, but the listing descriptions I checked did not show a Flutter/Dart role. Some were React Native, PHP or unrelated jobs, so I have not counted them as Flutter matches.
-
-## ECE, embedded, robotics and field roles
-
-| Job | Applicants | Posted | Notes |
-|---|---:|---:|---|
-| [Hardware Engineer, MTData](https://au.seek.com/job/95608600) | **13 (Low)** | 22 hours ago | PCB, microcontroller firmware, embedded Linux, production testing and field faults. SEEK shows you applied on 30 October. |
-| [Embedded Software Engineer, On Q Recruitment](https://au.seek.com/job/95509820) | **60 (Medium)** | 4 days ago | Medical devices; C/C++, ARM, RTOS and embedded Linux. |
-| [Embedded Software Engineer, Allume Energy](https://au.seek.com/job/95454731) | **112 (Medium)** | 8 days ago | Clean energy; advertised at $110k–$120k plus super. |
-| [Electrical Engineer, private advertiser](https://au.seek.com/job/95562500) | **51 (Medium)** | 2 days ago | Manufacturing role in Port Melbourne. |
-| [Power Electronics Engineer](https://au.seek.com/job/95204358) | **44 (Medium)** | 19 days ago | R&D, circuit design and PCB layout. |
-| [Senior Robotics/Automation Engineer – Technical Lead](https://au.seek.com/job/95404124) | **48 (Medium)** | 10 days ago | Robotics/automation; senior experience expected. |
-| [Security Technician – Electronic Security, Fortis](https://au.seek.com/job/95603529) | **2 (Low)** | 1 day ago | CCTV/access control; requires relevant installation experience, a Victorian security installer licence (or eligibility) and a driver licence. |
-| [Trainee Electronic Security Technician – IT Background](https://au.seek.com/job/95260809) | **985 (High)** | 17 days ago | Training pathway, but very high applicant count. |
-| [Field Service Engineer, Stryker](https://au.seek.com/job/95305671) | Not shown | 15 days ago | Medical equipment role; Seek page did not expose an applicant count. Requires a driver licence and travel. |
-
-## More roles across Australia
-
-These were collected from SEEK search results to broaden the dashboard beyond Melbourne. Ages are search-result observations, not verified refresh timestamps; check the detail page before relying on them. Applicant counts were not captured, so they remain unknown in the dashboard.
-
-| Job | Location | Posted age | Notes |
-|---|---|---:|---|
-| [Mobile App Developer, Gallagher](https://au.seek.com/job/95397618) | Surrey Hills VIC | 10 days on detail page; 19 hours in search | Early-career React Native; full Australian work rights. Age mismatch needs refresh. |
-| [Embedded Software Developer, Secure Bits](https://au.seek.com/job/94693368) | Symonston ACT | 24 days | Rust/C/C++/Python; Australian citizenship required; Canberra relocation and clearance eligibility mentioned. |
-| [Controls & Applications Engineer, Engineering Networks](https://au.seek.com/job/95379405) | Brisbane QLD | 10 days | BESS, PLC, Python and C++; Australian work rights. |
-| [Graduate BMS Engineer, Oztech](https://au.seek.com/job/95350551) | Melbourne VIC | 5 days | Building management systems graduate role. |
-| [Electrical & Controls Engineer, Bush’s Proteins](https://au.seek.com/job/95457742) | Beaudesert / Gold Coast QLD | 1 day | PLC/SCADA, instrumentation and manufacturing. |
-| [Senior Security Technician, Ktronics](https://au.seek.com/job/95511393) | Brookvale / Sydney NSW | 4 days | Electronic security installation and service. |
-| [Electronic Security Technician, PMT Security Systems](https://au.seek.com/job/95471797) | Perth WA | 5 days | Security systems technician. |
-| [Electronic Security Technician Specialist, Centec](https://au.seek.com/job/95496433) | Flemington / Melbourne VIC | 2 days | Electronic security specialist. |
-| [Registered Nurse, Mercy Health](https://au.seek.com/job/95508444) | Ballarat East VIC | 4 days | Regional nursing role; registration and clinical fit need checking. |
-| [Registered Nurse, Department of Health Tasmania](https://au.seek.com/job/95508586) | Launceston TAS | 3 days | Public health service nursing role. |
-| [Registered Nurse, Mosman Park Family Practice](https://au.seek.com/job/95571878) | Perth WA | 2 days | Practice nursing. |
-| [Registered Nurse, Uniting NSW & ACT](https://au.seek.com/job/95599438) | Port Macquarie NSW | 1 day | Aged care nursing. |
-| [Civil Labourers / Pipelayers, EOC Group](https://au.seek.com/job/95598719) | Adelaide SA | 18 hours | White Card, driver licence/transport and construction experience. |
-| [Civil Workers, Dalys Constructions](https://au.seek.com/job/95482667) | Laverton North VIC | 4 days | Civil labour; White Card. |
-| [Civil Labourer / NDD Operator, Precision Hydro Excavations](https://au.seek.com/job/95570073) | Tullamarine VIC | 1 day | Civil labour and non-destructive digging. |
-| [1st/2nd Year Electrical Apprentice, Full Scope Electrical](https://au.seek.com/job/95472123) | Minchinbury / Sydney NSW | 2 days | Early-stage electrical apprenticeship. |
-| [Apprentice Electrician, Precision Industrial Electrical](https://au.seek.com/job/95409818) | Toowoomba QLD | 4 days | Industrial electrical apprenticeship. |
-| [Electrical Apprentice, Progress Rail](https://au.seek.com/job/95282600) | Redbank / Brisbane QLD | 10 days | Rail electrical apprenticeship. |
-| [Control Systems Engineer, IRIS Integration](https://au.seek.com/job/95219688) | Virginia / Brisbane QLD | 11 days | PLC/SCADA; role mentions travel across Australia. |
-
-## Initial targets
-
-1. Prioritise embedded/hardware integration and test roles that directly use your ECE degree and software experience.
-2. Check security installer ads only when the licence and prior-experience requirements fit; a low count does not remove those requirements.
-3. Apply early and tailor the first few resume lines to the ad's exact stack. The counts above are only one signal; fit and eligibility matter too.
-
-SEEK keyword search results overlap and may include loosely related ads. The national sample is a lead list, not a vacancy census or a competition ranking; there is not enough comparable count data to say which occupation has the least competition. Check each advert, posting date and requirements before applying.
+| Count | Band | Job | Employer | Location | Status | Family | Posted age | Captured (UTC) |
+|---:|---|---|---|---|---|---|---|---|
+| 2 | Low application volume | [FPGA Engineer](https://au.seek.com/job/95606741) | Advanced Design Technology | Fyshwick, Canberra ACT | Active | engineeringEce | 2d ago | 2026-11-01T14:55:46.530Z |
+| 2 | Low application volume | [Senior Electrical & Electronic Engineer](https://au.seek.com/job/95601925) | Silentium Defence | Wingfield, Adelaide SA | Active | engineeringEce | 2d ago | 2026-11-01T14:57:06.589Z |
+| 3 | Low application volume | [Security Technician – Electronic Security](https://au.seek.com/job/95603136) | Fortis Security P/L | Seven Hills, Sydney NSW | Active | tradesFieldService | 2d ago | 2026-11-01T14:52:20.844Z |
+| 3 | Low application volume | [Mixed-Signal ASIC Lead](https://au.seek.com/job/95485305) | The Onset | Sydney NSW | Active | engineeringEce | 6d ago | 2026-11-01T14:57:08.599Z |
+| 3 | Low application volume | [Software Adoption Specialist (Defence)](https://au.seek.com/job/95540313) | x-RD Pty Ltd | Canberra ACT | Active | softwareIt | 4d ago | 2026-11-01T14:58:19.224Z |
+| 3 | Low application volume | [Field Technician](https://au.seek.com/job/95594204) | Roc Consulting | Melbourne VIC | Active | tradesFieldService | 2d ago | 2026-11-01T15:04:08.753Z |
+| 4 | Low application volume | [Security Technician – Electronic Security](https://au.seek.com/job/95603529) | Fortis Security P/L | Mount Waverley, Melbourne VIC | Active | tradesFieldService | 2d ago | 2026-11-01T15:06:41.594Z |
+| 5 | Low application volume | [Senior Electronic Engineer - Medical Devices](https://au.seek.com/job/95596692) | Cook Australia | Eight Mile Plains, Brisbane QLD | Active | engineeringEce | 2d ago | 2026-11-01T14:55:43.600Z |
+| 5 | Low application volume | [Senior Drupal Developer](https://au.seek.com/job/95515168) | Recruitment Hive | Surry Hills, Sydney NSW | Active | softwareIt | 5d ago | 2026-11-01T15:01:31.593Z |
+| 7 | Low application volume | [Senior Drupal Developer](https://au.seek.com/job/95519040) | Talent | Melbourne VIC | Active | softwareIt | 5d ago | 2026-11-01T15:01:28.775Z |
+| 10 | Low application volume | [Principal Engineer, Development Integrations](https://au.seek.com/job/95439047) | Verse Group | Perth WA | Active | softwareIt | 10d ago | 2026-11-01T14:58:22.706Z |
+| 10 | Low application volume | [Technical Support Engineer/Technician](https://au.seek.com/job/95597049) | Danfoss (Australia) Pty Ltd | Clayton, Melbourne VIC | Active | tradesFieldService | 2d ago | 2026-11-01T15:02:44.728Z |
+| 11 | Low application volume | [Maintenance Automation Engineer](https://au.seek.com/job/95590855) | Stacked Farm | Arundel, Gold Coast QLD | Active | tradesFieldService | 2d ago | 2026-11-01T14:58:24.215Z |
+| 11 | Low application volume | [Mobile Phone Repair Technician](https://au.seek.com/job/95584829) | cell fixx | Camberwell, Melbourne VIC | Active | tradesFieldService | 2d ago | 2026-11-01T15:03:13.992Z |
+| 12 | Low application volume | [Senior Security Technician – Electronic Security](https://au.seek.com/job/95277617) | Fortis Security P/L | Perth WA | Active | tradesFieldService | 17d ago | 2026-11-01T14:52:22.029Z |
+| 12 | Low application volume | [Senior DSP & Controls Engineer - Guidance, Navigation & Control](https://au.seek.com/job/95277397) | Private Advertiser | Sydney NSW | Active | engineeringEce | 17d ago | 2026-11-01T14:57:01.682Z |
+| 13 | Low application volume | [Senior Drupal Developer](https://au.seek.com/job/95516204) | BLACKROC Contingent Pty Ltd | Melbourne VIC | Active | softwareIt | 5d ago | 2026-11-01T15:01:34.104Z |
+| 14 | Low application volume | [Electronic Security Technician Specialist](https://au.seek.com/job/95496433) | Centec Security Group | Flemington, Melbourne VIC | Active | tradesFieldService | 6d ago | 2026-11-01T15:02:19.041Z |
+| 14 | Low application volume | [Electrical Service Technician](https://au.seek.com/job/95547918) | Power Electronics | Wangaratta, Yarra Valley & High Country VIC | Active | tradesFieldService | 4d ago | 2026-11-01T15:04:17.028Z |
+| 14 | Low application volume | [Communications Technician](https://au.seek.com/job/95592377) | Platinum Electrical & Air | Enoggera, Brisbane QLD | Active | tradesFieldService | 2d ago | 2026-11-01T15:04:39.958Z |
+| 16 | Low application volume | [APS5 Associate Software Engineer (Developer)](https://au.seek.com/job/95565101) | Calleo | Fadden, Canberra ACT | Active | softwareIt | 3d ago | 2026-11-01T14:58:46.076Z |
+| 16 | Low application volume | [Electronic Security Technicians](https://au.seek.com/job/95563294) | HRU - HR Unfiltered | Yarraville, Melbourne VIC | Active | engineeringEce | 3d ago | 2026-11-01T15:03:19.033Z |
+| 17 | Low application volume | [Support Technician](https://au.seek.com/job/95517703) | ARRB Systems | Rowville, Melbourne VIC | Active | tradesFieldService | 5d ago | 2026-11-01T15:02:14.607Z |
+| 17 | Low application volume | [Field Service Technician](https://au.seek.com/job/95563642) | Traka Oceania | Mitchell, Canberra ACT | Active | tradesFieldService | 3d ago | 2026-11-01T15:04:19.293Z |
+| 17 | Low application volume | [Assembly Technicians- Mechanical and Electronics](https://au.seek.com/job/95596303) | EM Solutions | Tennyson, Brisbane QLD | Active | productionLabour | 2d ago | 2026-11-01T15:04:31.986Z |
+| 18 | Low application volume | [Electronics Service Technician - Professional Lighting Technology](https://au.seek.com/job/95587883) | Harry the Hirer | Brooklyn, Melbourne VIC | Active | tradesFieldService | 2d ago | 2026-11-01T15:02:21.955Z |
+| 18 | Low application volume | [Senior Mobile Engineer - React Native](https://au.seek.com/job/95598420) | CBUS Super | Melbourne VIC | Active | softwareIt | 2d ago | 2026-11-01T15:06:43.749Z |
+| 19 | Low application volume | [Project Lead (Systems Engineer)](https://au.seek.com/job/95249152) | Myriota | Adelaide SA | Active | softwareIt | 18d ago | 2026-11-01T14:57:24.288Z |
+| 20 | Medium application volume | [Staff Full Stack GraphQL Engineer](https://au.seek.com/job/95583003) | Software At Scale | Sydney NSW | Active | softwareIt | 3d ago | 2026-11-01T15:00:54.682Z |
+| 22 | Medium application volume | [ASIC Design Engineer](https://au.seek.com/job/95072217) | Motion Recruitment | Melbourne VIC | Active | engineeringEce | 26d ago | 2026-11-01T14:58:44.723Z |
+| 22 | Medium application volume | [Multiple Drupal Developer](https://au.seek.com/job/95127936) | Compas Pty Ltd | Capital Hill, Canberra ACT | Active | softwareIt | 24d ago | 2026-11-01T15:01:36.291Z |
+| 24 | Medium application volume | [Senior Engineer, System](https://au.seek.com/job/95247669) | Shield AI | Port Melbourne, Melbourne VIC | Active | softwareIt | 18d ago | 2026-11-01T14:56:57.615Z |
+| 25 | Medium application volume | [Expression of Interest – Software Engineer](https://au.seek.com/job/95566224) | Russell Mineral Equipment | Toowoomba, Toowoomba & Darling Downs QLD | Active | softwareIt | 3d ago | 2026-11-01T14:54:27.296Z |
+| 25 | Medium application volume | [Senior Systems Engineer](https://au.seek.com/job/95053768) | Lead Group | Perth WA | Active | softwareIt | 27d ago | 2026-11-01T14:57:57.113Z |
+| 25 | Medium application volume | [Gateway Technician](https://au.seek.com/job/95249950) | Pivotel Satellite Pty Limited | Dubbo, Dubbo & Central NSW | Active | tradesFieldService | 18d ago | 2026-11-01T15:04:03.957Z |
+| 25 | Medium application volume | [Assembly and Manufacturing Technicians](https://au.seek.com/job/95567019) | Crystalaid Manufacture Pty Ltd | Tingalpa, Brisbane QLD | Active | productionLabour | 3d ago | 2026-11-01T15:04:12.123Z |
+| 26 | Medium application volume | [Maintenance Automation Engineer](https://au.seek.com/job/95590804) | Stacked Farm | Melbourne Airport, Melbourne VIC | Active | tradesFieldService | 2d ago | 2026-11-01T14:58:31.281Z |
+| 26 | Medium application volume | [Service Technician](https://au.seek.com/job/95518771) | Atherton | West Melbourne, Melbourne VIC | Active | tradesFieldService | 5d ago | 2026-11-01T15:04:29.303Z |
+| 26 | Medium application volume | [Hardware Engineer](https://au.seek.com/job/95608600) | MTData Pty Ltd | Mulgrave, Melbourne VIC | Active | engineeringEce | 2d ago | 2026-11-01T15:06:39.363Z |
+| 27 | Medium application volume | [Software Engineer](https://au.seek.com/job/95619855) | AUTONOMA | Osborne Park, Perth WA | Active | softwareIt | 10h ago | 2026-11-01T14:54:57.583Z |
+| 27 | Medium application volume | [Senior Staff Deep Learning Engineer](https://au.seek.com/job/95247726) | Shield AI | Port Melbourne, Melbourne VIC | Active | softwareIt | 18d ago | 2026-11-01T14:56:49.731Z |
+| 27 | Medium application volume | [FPGA Engineer](https://au.seek.com/job/95283629) | Talenza | Sydney NSW | Active | engineeringEce | 17d ago | 2026-11-01T14:57:30.098Z |
+| 28 | Medium application volume | [C++ Software Engineer \| Embedded Linux & Edge Systems](https://au.seek.com/job/95513610) | Hays \| Defence | Port Melbourne, Melbourne VIC | Active | engineeringEce | 5d ago | 2026-11-01T14:53:03.121Z |
+| 28 | Medium application volume | [Principle Software Engineer - Medical Devices](https://au.seek.com/job/95431139) | On Q Recruitment Pty Ltd | Mulgrave, Melbourne VIC | Active | softwareIt | 10d ago | 2026-11-01T14:55:55.155Z |
+| 29 | Medium application volume | [Automation Engineer](https://au.seek.com/job/95588734) | Elite Staffing Solutions Pty Ltd | Bayside & South Eastern Suburbs, Melbourne VIC | Active | engineeringEce | 2d ago | 2026-11-01T14:54:32.674Z |
+| 30 | Medium application volume | [Control Systems Engineer](https://au.seek.com/job/95191479) | AIM Defence | Port Melbourne, Melbourne VIC | Active | softwareIt | 20d ago | 2026-11-01T14:56:50.724Z |
+| 30 | Medium application volume | [System technician](https://au.seek.com/job/95492171) | Woods & Co | Ferntree Gully, Melbourne VIC | Active | tradesFieldService | 6d ago | 2026-11-01T15:02:09.534Z |
+| 31 | Medium application volume | [Senior Embedded Software Engineer / Firmware Engineer](https://au.seek.com/job/95230788) | Codematix Pty Ltd | Perth WA | Active | engineeringEce | 19d ago | 2026-11-01T14:54:35.557Z |
+| 31 | Medium application volume | [Deputy Lead Engineer PHP / React](https://au.seek.com/job/95564087) | Motor Platform | Lane Cove West, Sydney NSW | Active | softwareIt | 3d ago | 2026-11-01T15:00:52.276Z |
+| 31 | Medium application volume | [Technician - Electronic Security/Nurse Call/PA](https://au.seek.com/job/95194691) | STE Advantage | Knoxfield, Melbourne VIC | Active | tradesFieldService | 20d ago | 2026-11-01T15:02:50.254Z |
+| 31 | Medium application volume | [Packaging Equipment - Field Service Technician](https://au.seek.com/job/95485464) | Ritchie Consulting Group | Thomastown, Melbourne VIC | Active | tradesFieldService | 6d ago | 2026-11-01T15:04:46.582Z |
+| 31 | Medium application volume | [Electronic Security Technician – Newcastle & Hunter Region](https://au.seek.com/job/95282762) | Exact Technologies | Newcastle, Newcastle, Maitland & Hunter NSW | Active | tradesFieldService | 17d ago | 2026-11-01T15:04:49.747Z |
+| 32 | Medium application volume | [Multiple Drupal Developer](https://au.seek.com/job/95129723) | Recruitment Hive | Canberra ACT | Active | softwareIt | 24d ago | 2026-11-01T15:00:06.227Z |
+| 33 | Medium application volume | [Project Lead (Engineering Manager)](https://au.seek.com/job/95423606) | Cipher Recruitment | Adelaide SA | Active | softwareIt | 10d ago | 2026-11-01T14:58:11.911Z |
+| 33 | Medium application volume | [Staff Software Engineer - Unpublished R&D Product](https://au.seek.com/job/95224512) | Riot Games Pty Ltd | Sydney NSW | Active | softwareIt | 19d ago | 2026-11-01T14:58:40.582Z |
+| 35 | Medium application volume | [Embedded Software Manager](https://au.seek.com/job/95248887) | Myriota | Adelaide SA | Active | engineeringEce | 18d ago | 2026-11-01T14:55:45.516Z |
+| 37 | Medium application volume | [Senior System Engineer](https://au.seek.com/job/95056534) | Halcyon Knights Pty Ltd | Perth WA | Active | softwareIt | 27d ago | 2026-11-01T14:56:48.333Z |
+| 38 | Medium application volume | [Senior Electronic/Hardware Design Engineer](https://au.seek.com/job/95308738) | Boost Design Pty Ltd | Leichhardt, Sydney NSW | Active | engineeringEce | 16d ago | 2026-11-01T14:55:19.546Z |
+| 38 | Medium application volume | [Senior / Staff Software Engineer (Sydney/Melbourne)](https://au.seek.com/job/95595565) | Talent Army – Winner of Medium Recruitment Agency of the Year 2025 | Sydney NSW | Active | softwareIt | 2d ago | 2026-11-01T14:56:21.547Z |
+| 39 | Medium application volume | [Senior Engineer, Engineering Tooling & Observability](https://au.seek.com/job/95247599) | Shield AI | Port Melbourne, Melbourne VIC | Active | softwareIt | 18d ago | 2026-11-01T14:56:45.982Z |
+| 41 | Medium application volume | [Senior C++ Engineer - High Performance / Real Time Engineering](https://au.seek.com/job/95392019) | Limelight People | Sydney NSW | Active | softwareIt | 11d ago | 2026-11-01T14:57:05.188Z |
+| 42 | Medium application volume | [Staff Engineer, Computer Vision (C++)](https://au.seek.com/job/95247783) | Shield AI | Port Melbourne, Melbourne VIC | Active | softwareIt | 18d ago | 2026-11-01T14:56:02.342Z |
+| 44 | Medium application volume | [Senior C++ Software Engineer](https://au.seek.com/job/95216079) | oneZero Financial Systems | Canberra ACT | Active | softwareIt | 20d ago | 2026-11-01T14:56:47.209Z |
+| 45 | Medium application volume | [Electronics Technician](https://au.seek.com/job/95156443) | Praetorian Aeronautics Pty Ltd | Adelaide SA | Active | tradesFieldService | 23d ago | 2026-11-01T15:04:14.375Z |
+| 46 | Medium application volume | [Senior Platform Engineer - Data Platform](https://au.seek.com/job/95063958) | OnCloud Pty Ltd | Perth WA | Active | softwareIt | 27d ago | 2026-11-01T14:58:00.050Z |
+| 47 | Medium application volume | [Computer Vision Engineer](https://au.seek.com/job/95191481) | AIM Defence | Port Melbourne, Melbourne VIC | Active | softwareIt | 20d ago | 2026-11-01T14:53:42.562Z |
+| 47 | Medium application volume | [Power Electronics Engineer](https://au.seek.com/job/95204358) | Private Advertiser | Burwood, Melbourne VIC | Active | engineeringEce | 20d ago | 2026-11-01T14:54:12.425Z |
+| 50 | Medium application volume | [Solutions Architect - Software](https://au.seek.com/job/95128613) | Schaefer Systems International Pty Ltd | Norwest, Sydney NSW | Active | softwareIt | 24d ago | 2026-11-01T14:57:51.879Z |
+| 50 | Medium application volume | [Service Engineer - Biomedical](https://au.seek.com/job/95509303) | Cabrini Technology Group | Mount Waverley, Melbourne VIC | Active | engineeringEce | 5d ago | 2026-11-01T15:04:44.355Z |
+| 52 | Medium application volume | [Embedded Software Developer](https://au.seek.com/job/95076712) | NOJA Power Switchgear Pty Ltd | Murarrie, Brisbane QLD | Active | engineeringEce | 26d ago | 2026-11-01T14:54:04.345Z |
+| 53 | Medium application volume | [Embedded Software Developer](https://au.seek.com/job/95157380) | Halcyon Knights Pty Ltd | Melbourne VIC | Active | engineeringEce | 23d ago | 2026-11-01T14:54:08.665Z |
+| 53 | Medium application volume | [Software Engineer - Tooling & Observability](https://au.seek.com/job/95232289) | Hays \| Defence | Melbourne VIC | Active | softwareIt | 19d ago | 2026-11-01T14:55:22.321Z |
+| 53 | Medium application volume | [Service Technician](https://au.seek.com/job/95484372) | Coffee Machine Warehouse | Clayton, Melbourne VIC | Active | tradesFieldService | 6d ago | 2026-11-01T15:02:32.806Z |
+| 54 | Medium application volume | [Senior Robotics/Automation Engineer - Technical Lead](https://au.seek.com/job/95404124) | Arlec Australia Pty Ltd | Scoresby, Melbourne VIC | Active | engineeringEce | 11d ago | 2026-11-01T14:53:51.225Z |
+| 55 | Medium application volume | [Senior Electronics Engineer  (Hybrid working)](https://au.seek.com/job/95400875) | ART Operations Pty Ltd | Asquith, Sydney NSW | Active | engineeringEce | 11d ago | 2026-11-01T14:56:17.570Z |
+| 56 | Medium application volume | [Senior Software Engineer](https://au.seek.com/job/95507064) | August Robotics | Carlton, Melbourne VIC | Active | softwareIt | 5d ago | 2026-11-01T14:54:38.237Z |
+| 57 | Medium application volume | [Lead Mobile Developer - React Native](https://au.seek.com/job/95129613) | Protecht Group | Sydney NSW | Active | softwareIt | 24d ago | 2026-11-01T14:59:36.464Z |
+| 57 | Medium application volume | [Field Service Technician ](https://au.seek.com/job/95533878) | Woods & Co | Northern Suburbs, Melbourne VIC | Active | tradesFieldService | 4d ago | 2026-11-01T15:02:11.624Z |
+| 58 | Medium application volume | [Software Engineer Functional Algorithms](https://au.seek.com/job/95226926) | 4DMedical Limited | Carlton, Melbourne VIC | Active | softwareIt | 19d ago | 2026-11-01T14:55:48.349Z |
+| 58 | Medium application volume | [Senior Cloud Engineer](https://au.seek.com/job/95054708) | Keystart | Subiaco, Perth WA | Active | softwareIt | 27d ago | 2026-11-01T14:58:34.632Z |
+| 58 | Medium application volume | [Senior Software Engineer - Backend (PHP / Laravel)](https://au.seek.com/job/95589177) | SustainRecruit | Sydney NSW | Active | softwareIt | 2d ago | 2026-11-01T15:00:27.590Z |
+| 60 | Medium application volume | [Senior Flight Software/Firmware Engineer](https://au.seek.com/job/95155948) | Space Machines Company Pty Ltd | Botany, Sydney NSW | Active | engineeringEce | 23d ago | 2026-11-01T14:54:53.296Z |
+| 60 | Medium application volume | [Assembler   \| AM SHIFTS AV! \| SE SUBURBS](https://au.seek.com/job/95509401) | OzStaff | Knoxfield, Melbourne VIC | Active | productionLabour | 5d ago | 2026-11-01T15:02:42.474Z |
+| 61 | Medium application volume | [Security Software Engineer](https://au.seek.com/job/95098568) | NOJA Power Switchgear Pty Ltd | Murarrie, Brisbane QLD | Active | softwareIt | 25d ago | 2026-11-01T14:58:38.100Z |
+| 61 | Medium application volume | [Embedded Software Engineer](https://au.seek.com/job/95509820) | On Q Recruitment Pty Ltd | Melbourne VIC | Active | engineeringEce | 5d ago | 2026-11-01T15:06:37.026Z |
+| 62 | Medium application volume | [Software Test Engineer](https://au.seek.com/job/95217924) | BiVACOR Australia Pty Ltd | Southport, Gold Coast QLD | Active | softwareIt | 19d ago | 2026-11-01T14:56:22.854Z |
+| 62 | Medium application volume | [Full Stack Developer](https://au.seek.com/job/95604377) | SLR Consulting Australia Pty Ltd | Leederville, Perth WA | Active | softwareIt | 2d ago | 2026-11-01T15:00:48.644Z |
+| 64 | Medium application volume | [Electronics Communications Technician](https://au.seek.com/job/95431053) | Keolis Adelaide Pty Ltd | Dry Creek, Adelaide SA | Active | tradesFieldService | 10d ago | 2026-11-01T15:04:01.320Z |
+| 66 | Medium application volume | [Senior C++ Software Engineer](https://au.seek.com/job/95138532) | Westbury Partners | Sydney NSW | Active | softwareIt | 24d ago | 2026-11-01T14:58:32.883Z |
+| 66 | Medium application volume | [Senior eCommerce Developer / Technical Specialist](https://au.seek.com/job/95173023) | Emanate Technology Pty Ltd | Moonee Ponds, Melbourne VIC | Active | softwareIt | 23d ago | 2026-11-01T15:01:41.165Z |
+| 67 | Medium application volume | [Trainee or Junior Services Technician](https://au.seek.com/job/95579046) | IRIS Computing Pty Ltd | Launceston, Launceston & North East TAS | Active | tradesFieldService | 3d ago | 2026-11-01T15:04:37.733Z |
+| 70 | Medium application volume | [Senior C# Software Engineer - Underground Mining Technology](https://au.seek.com/job/95043131) | Task Recruitment | South Perth, Perth WA | Active | softwareIt | 28d ago | 2026-11-01T14:57:18.390Z |
+| 70 | Medium application volume | [Technician - Perth Based Role (Auto Elec/Electronics/Electrical)](https://au.seek.com/job/95396494) | Mining Technicians Group - Australia | Carlisle, Perth WA | Active | tradesFieldService | 11d ago | 2026-11-01T15:03:04.955Z |
+| 72 | Medium application volume | [Software Engineer ](https://au.seek.com/job/95540444) | Cleared Recruitment | Deakin, Canberra ACT | Active | softwareIt | 4d ago | 2026-11-01T14:54:02.433Z |
+| 76 | Medium application volume | [Full Stack Developer](https://au.seek.com/job/95570914) | Code Squirrel | Springwood, Brisbane QLD | Active | softwareIt | 3d ago | 2026-11-01T15:00:35.412Z |
+| 77 | Medium application volume | [Full Stack Engineer - Perth](https://au.seek.com/job/95448618) | DXC Technology Australia & New Zealand | Perth WA | Active | softwareIt | 9d ago | 2026-11-01T14:57:26.176Z |
+| 78 | Medium application volume | [Automation Software Engineer](https://au.seek.com/job/95079008) | JAG Process Solutions | Brunswick, Melbourne VIC | Active | softwareIt | 26d ago | 2026-11-01T14:54:34.250Z |
+| 78 | Medium application volume | [Controls & Applications Engineer](https://au.seek.com/job/95379405) | Engineering Networks | Brisbane QLD | Active | engineeringEce | 12d ago | 2026-11-01T14:57:22.846Z |
+| 79 | Medium application volume | [QA Engineer - Embedded Systems & Mining Technology](https://au.seek.com/job/95418596) | Task Recruitment | Brisbane QLD | Active | engineeringEce | 10d ago | 2026-11-01T14:55:06.294Z |
+| 79 | Medium application volume | [Senior React Native Engineer](https://au.seek.com/job/95037041) | Trilogy Care Pty Ltd | Brisbane QLD | Active | softwareIt | 29d ago | 2026-11-01T14:59:29.227Z |
+| 80 | Medium application volume | [Software Systems Engineer](https://au.seek.com/job/95433222) | Hanwha Defence Australia | Melbourne VIC | Active | softwareIt | 10d ago | 2026-11-01T14:54:07.240Z |
+| 83 | Medium application volume | [Senior Software Engineer](https://au.seek.com/job/95472363) | Tradezone Pty Ltd | Helensvale, Gold Coast QLD | Active | softwareIt | 8d ago | 2026-11-01T14:56:06.669Z |
+| 83 | Medium application volume | [Lead Software & AI Engineer](https://au.seek.com/job/95318048) | Aphise | Holden Hill, Adelaide SA | Active | softwareIt | 16d ago | 2026-11-01T14:57:27.192Z |
+| 83 | Medium application volume | [Electronic Technician ](https://au.seek.com/job/95348423) | Innovaero | Kardinya, Perth WA | Active | tradesFieldService | 13d ago | 2026-11-01T15:03:02.442Z |
+| 84 | Medium application volume | [Web Developer](https://au.seek.com/job/95536663) | Liquid Instruments | Canberra ACT | Active | softwareIt | 4d ago | 2026-11-01T15:00:34.191Z |
+| 86 | Medium application volume | [Electronics Technician - Satellite Assembly, Integration & Test](https://au.seek.com/job/95155787) | Space Machines Company Pty Ltd | Botany, Sydney NSW | Active | productionLabour | 23d ago | 2026-11-01T15:03:16.295Z |
+| 87 | Medium application volume | [Electronics Service and Repair Technician](https://au.seek.com/job/95363900) | Pacific Avionics Pty Ltd | Bankstown, Sydney NSW | Active | tradesFieldService | 12d ago | 2026-11-01T15:04:42.063Z |
+| 88 | Medium application volume | [Automation Engineer](https://au.seek.com/job/95259494) | E80 Group Pty Ltd | Melbourne VIC | Active | engineeringEce | 18d ago | 2026-11-01T14:57:35.222Z |
+| 91 | Medium application volume | [Senior Embedded Software Engineer - Python / Linux](https://au.seek.com/job/95165535) | Codematix Pty Ltd | Sydney NSW | Active | engineeringEce | 23d ago | 2026-11-01T14:55:09.267Z |
+| 91 | Medium application volume | [Senior Software Engineer](https://au.seek.com/job/95523224) | Correlate Resources | Sydney NSW | Active | softwareIt | 5d ago | 2026-11-01T14:57:19.745Z |
+| 94 | Medium application volume | [Software Engineer (Mid-Senior) ](https://au.seek.com/job/95373614) | Kinexus | Melbourne VIC | Active | softwareIt | 12d ago | 2026-11-01T14:56:24.514Z |
+| 97 | Medium application volume | [Head of Engineering](https://au.seek.com/job/95120712) | Jevons Robotics | Perth WA | Active | engineeringEce | 25d ago | 2026-11-01T14:56:52.670Z |
+| 99 | Medium application volume | [Senior Mechanical Design Engineer](https://au.seek.com/job/95310149) | Telemattica Corporation | Redfern, Sydney NSW | Active | softwareIt | 16d ago | 2026-11-01T14:58:17.678Z |
+| 104 | Medium application volume | [AI / LLM product engineer](https://au.seek.com/job/95447796) | SuperCoders IT Recruitment Melbourne | Melbourne VIC | Active | softwareIt | 9d ago | 2026-11-01T14:55:16.680Z |
+| 105 | Medium application volume | [Engineering Lead](https://au.seek.com/job/95060818) | Zed Technologies | Melbourne VIC | Active | softwareIt | 27d ago | 2026-11-01T14:58:26.111Z |
+| 110 | Medium application volume | [Electronic Assembly Roles](https://au.seek.com/job/95396059) | Private Advertiser | Melbourne VIC | Active | productionLabour | 11d ago | 2026-11-01T15:02:16.655Z |
+| 115 | Medium application volume | [Embedded Software Engineer](https://au.seek.com/job/95454731) | Allume Energy | Abbotsford, Melbourne VIC | Active | engineeringEce | 9d ago | 2026-11-01T14:52:50.671Z |
+| 115 | Medium application volume | [Frontend Engineer](https://au.seek.com/job/95598380) | Geminum Pty Ltd | Brisbane QLD | Active | softwareIt | 2d ago | 2026-11-01T14:59:22.827Z |
+| 115 | Medium application volume | [Staff Full Stack Engineer (React, Next.js, TypeScript, GraphQL)](https://au.seek.com/job/95483874) | Software At Scale | Sydney NSW | Active | softwareIt | 6d ago | 2026-11-01T14:59:31.780Z |
+| 118 | Medium application volume | [Electronics Engineer](https://au.seek.com/job/95056657) | Clevertronics Pty Ltd | Scoresby, Melbourne VIC | Active | engineeringEce | 27d ago | 2026-11-01T14:53:44.139Z |
+| 118 | Medium application volume | [Field Service Technician](https://au.seek.com/job/95425103) | Rhima Australia Pty Ltd | Melbourne VIC | Active | tradesFieldService | 10d ago | 2026-11-01T15:02:39.757Z |
+| 119 | Medium application volume | [Software Engineer, Embedded and Cloud](https://au.seek.com/job/95337488) | Private Advertiser | Melbourne VIC | Active | engineeringEce | 13d ago | 2026-11-01T14:52:52.073Z |
+| 119 | Medium application volume | [Senior Web Developer - Commerce Platform](https://au.seek.com/job/95300686) | Haltech | Wetherill Park, Sydney NSW | Active | softwareIt | 16d ago | 2026-11-01T15:00:36.850Z |
+| 122 | Medium application volume | [React Native Developer (Mobile Product Owner & Developer)](https://au.seek.com/job/95508785) | Little Hinges | Brisbane QLD | Active | softwareIt | 5d ago | 2026-11-01T14:59:11.311Z |
+| 125 | Medium application volume | [Full Stack Developer](https://au.seek.com/job/95591310) | Talenza | Melbourne VIC | Active | softwareIt | 2d ago | 2026-11-01T15:00:56.183Z |
+| 126 | Medium application volume | [Electronics Service Technician](https://au.seek.com/job/95369610) | PayTech Solutions | Lidcombe, Sydney NSW | Active | tradesFieldService | 12d ago | 2026-11-01T15:02:59.781Z |
+| 126 | Medium application volume | [Production Technician](https://au.seek.com/job/95282315) | Tectonica Australia Pty Ltd | West Melbourne, Melbourne VIC | Active | productionLabour | 17d ago | 2026-11-01T15:03:55.872Z |
+| 129 | Medium application volume | [Whats Up Down Under / AI Automation & Application Developer](https://au.seek.com/job/95482483) | Whats Up Downunder | Pakenham, West Gippsland & Latrobe Valley VIC | Active | softwareIt | 6d ago | 2026-11-01T15:00:28.948Z |
+| 132 | Medium application volume | [Embedded Software Engineer](https://au.seek.com/job/95279553) | Halcyon Knights Pty Ltd | Melbourne VIC | Active | engineeringEce | 17d ago | 2026-11-01T14:45:16.187Z |
+| 135 | Medium application volume | [React & React Native Developer](https://au.seek.com/job/95374556) | PRA | Richmond, Melbourne VIC | Active | softwareIt | 12d ago | 2026-11-01T14:59:05.796Z |
+| 137 | Medium application volume | [Full Stack Developer](https://au.seek.com/job/95591605) | Ready Media | Port Melbourne, Melbourne VIC | Active | softwareIt | 2d ago | 2026-11-01T14:59:10.067Z |
+| 138 | Medium application volume | [Electronics Technician](https://au.seek.com/job/95416204) | Xcalibur Aviation (Australia) Pty Ltd | Perth WA | Active | tradesFieldService | 10d ago | 2026-11-01T15:02:27.101Z |
+| 141 | Medium application volume | [Software Engineer - PLC & Control Systems](https://au.seek.com/job/95110433) | Heaton Rail Pty Ltd | Sydney NSW | Active | engineeringEce | 25d ago | 2026-11-01T14:57:21.497Z |
+| 144 | Medium application volume | [Front End Developer (Mobile)](https://au.seek.com/job/95492557) | Total Dealer Pty Ltd | Brisbane QLD | Active | softwareIt | 6d ago | 2026-11-01T14:59:17.836Z |
+| 146 | Medium application volume | [Software Engineer](https://au.seek.com/job/95483956) | Engineering Surveys P/L | Adelaide SA | Active | softwareIt | 6d ago | 2026-11-01T14:56:04.772Z |
+| 151 | High application volume | [Senior Software Engineer](https://au.seek.com/job/95350394) | Netcomm Wireless | Surrey Hills, Melbourne VIC | Active | softwareIt | 13d ago | 2026-11-01T14:53:04.586Z |
+| 155 | High application volume | [Founding Software Engineer](https://au.seek.com/job/95518363) | HITCH42 PTY LTD | Brisbane QLD | Active | softwareIt | 5d ago | 2026-11-01T14:54:39.858Z |
+| 155 | High application volume | [Software Engineer](https://au.seek.com/job/95154734) | The Decipher Bureau | Canberra ACT | Active | softwareIt | 23d ago | 2026-11-01T14:55:56.553Z |
+| 158 | High application volume | [Software Developer - Tech Support](https://au.seek.com/job/95568186) | OnQ Software | Melbourne VIC | Active | softwareIt | 3d ago | 2026-11-01T14:53:49.715Z |
+| 161 | High application volume | [Software Engineer (AI-Native)](https://au.seek.com/job/95376081) | MGM Group | Bunbury, Bunbury & South West WA | Active | softwareIt | 12d ago | 2026-11-01T14:54:54.920Z |
+| 162 | High application volume | [Senior Developer (React)](https://au.seek.com/job/95275422) | Cover-More Group | North Sydney, Sydney NSW | Active | softwareIt | 17d ago | 2026-11-01T14:59:48.109Z |
+| 164 | High application volume | [Field Technician](https://au.seek.com/job/95352555) | Connect Recruitment | Mackay, Mackay & Coalfields QLD | Active | tradesFieldService | 13d ago | 2026-11-01T15:03:58.538Z |
+| 166 | High application volume | [Production Technician - Electronics](https://au.seek.com/job/95209917) | Orbital Australia Pty Ltd | Balcatta, Perth WA | Active | productionLabour | 20d ago | 2026-11-01T15:03:11.785Z |
+| 169 | High application volume | [Robotics Hardware Engineer](https://au.seek.com/job/95236210) | Built Robotics | Pinkenba, Brisbane QLD | Active | engineeringEce | 19d ago | 2026-11-01T14:55:10.691Z |
+| 173 | High application volume | [Electronics Engineer](https://au.seek.com/job/95474051) | Microtec Engineering | Dandenong South, Melbourne VIC | Active | engineeringEce | 8d ago | 2026-11-01T14:52:53.735Z |
+| 177 | High application volume | [Full-Stack Software Developer](https://au.seek.com/job/95571906) | Soniq Digital Media Pty Ltd | Richmond, Melbourne VIC | Active | softwareIt | 3d ago | 2026-11-01T14:55:53.849Z |
+| 181 | High application volume | [Software Engineer (Internal Tools)](https://au.seek.com/job/95173293) | CorePlan | Perth WA | Active | softwareIt | 23d ago | 2026-11-01T14:56:14.265Z |
+| 187 | High application volume | [Fullstack Developer (React/node.js exp)](https://au.seek.com/job/95593426) | Milestone Information Technology | Melbourne VIC | Active | softwareIt | 2d ago | 2026-11-01T14:59:04.648Z |
+| 190 | High application volume | [PHP Developer](https://au.seek.com/job/95348593) | TheTubes | Parkdale, Melbourne VIC | Active | softwareIt | 13d ago | 2026-11-01T15:00:25.822Z |
+| 192 | High application volume | [Senior Full Stack Developer](https://au.seek.com/job/95337562) | Rex Software | Brisbane QLD | Active | softwareIt | 13d ago | 2026-11-01T14:57:00.392Z |
+| 193 | High application volume | [Founding Frontend Engineer](https://au.seek.com/job/95485422) | KIND ADVISORY PTY LTD | Sydney NSW | Active | softwareIt | 6d ago | 2026-11-01T14:59:49.243Z |
+| 201 | High application volume | [Developer](https://au.seek.com/job/95219767) | Pronto Software Limited | Mulgrave, Melbourne VIC | Active | softwareIt | 19d ago | 2026-11-01T14:55:34.598Z |
+| 203 | High application volume | [AI Solutions Engineer](https://au.seek.com/job/95436080) | IT Magnet | Alexandria, Sydney NSW | Active | softwareIt | 9d ago | 2026-11-01T14:56:20.476Z |
+| 204 | High application volume | [Business Systems & Automation Specialist](https://au.seek.com/job/95234381) | Trisco Foods | Carole Park, Brisbane QLD | Active | softwareIt | 19d ago | 2026-11-01T14:57:10.181Z |
+| 214 | High application volume | [IT Systems & Electronic Security Technician](https://au.seek.com/job/95374075) | Fortis Security P/L | Bayswater, Perth WA | Active | tradesFieldService | 12d ago | 2026-11-01T14:52:19.422Z |
+| 219 | High application volume | [Software Engineer](https://au.seek.com/job/95564362) | Ucroo Pty Ltd | Melbourne VIC | Active | softwareIt | 3d ago | 2026-11-01T14:52:56.918Z |
+| 220 | High application volume | [Full Stack Developer](https://au.seek.com/job/95071616) | Exclaim IT | Brisbane QLD | Active | softwareIt | 26d ago | 2026-11-01T15:00:01.379Z |
+| 220 | High application volume | [Field Technician](https://au.seek.com/job/95448944) | Daelibs Pty Ltd | Melbourne VIC | Active | tradesFieldService | 9d ago | 2026-11-01T15:02:29.691Z |
+| 234 | High application volume | [Software Engineer](https://au.seek.com/job/95202949) | Talent Trek | Williams Landing, Melbourne VIC | Active | softwareIt | 20d ago | 2026-11-01T14:55:17.855Z |
+| 234 | High application volume | [Senior Software Engineer (LLMs)](https://au.seek.com/job/95459494) | Lookahead | Melbourne VIC | Active | softwareIt | 9d ago | 2026-11-01T14:56:25.728Z |
+| 234 | High application volume | [Software Developer](https://au.seek.com/job/95438131) | Steamatic | Wantirna, Melbourne VIC | Active | softwareIt | 10d ago | 2026-11-01T15:00:44.073Z |
+| 236 | High application volume | [Software Engineer - Entry/Mid-level](https://au.seek.com/job/95109658) | Countersight Pty Ltd | Canberra ACT | Active | softwareIt | 25d ago | 2026-11-01T14:55:13.351Z |
+| 237 | High application volume | [Senior Full Stack Developer](https://au.seek.com/job/95234091) | cirrus8 | Brisbane QLD | Active | softwareIt | 19d ago | 2026-11-01T14:56:27.469Z |
+| 249 | High application volume | [Software Developer](https://au.seek.com/job/95492744) | theBOSSapp | Ashmore, Gold Coast QLD | Active | softwareIt | 6d ago | 2026-11-01T15:01:44.032Z |
+| 251 | High application volume | [Experienced Full Stack Software Engineer](https://au.seek.com/job/95518281) | Synq Intelligence Pty Ltd | Melbourne VIC | Active | softwareIt | 5d ago | 2026-11-01T14:59:16.726Z |
+| 251 | High application volume | [Front End & Digital Experience Developer](https://au.seek.com/job/95350149) | Ausbuild | Morningside, Brisbane QLD | Active | softwareIt | 13d ago | 2026-11-01T15:01:46.748Z |
+| 255 | High application volume | [Full Stack Developer](https://au.seek.com/job/95430168) | Arrow Worldwide Pty Ltd | Altona, Melbourne VIC | Active | softwareIt | 10d ago | 2026-11-01T15:00:30.214Z |
+| 271 | High application volume | [Front End Web Developer](https://au.seek.com/job/95417572) | Juvare | Melbourne VIC | Active | softwareIt | 10d ago | 2026-11-01T14:59:26.206Z |
+| 272 | High application volume | [Senior Software Engineer](https://au.seek.com/job/95489437) | The Onset | Southbank, Melbourne VIC | Active | softwareIt | 6d ago | 2026-11-01T14:54:46.482Z |
+| 274 | High application volume | [Software Engineer (Full-Stack)](https://au.seek.com/job/95174348) | CorePlan | Perth WA | Active | softwareIt | 23d ago | 2026-11-01T15:00:49.869Z |
+| 286 | High application volume | [Software Engineer](https://au.seek.com/job/95263333) | Alcon Laboratories | Mulgrave, Melbourne VIC | Active | softwareIt | 18d ago | 2026-11-01T14:53:39.326Z |
+| 303 | High application volume | [Software Engineer (Web Platform)](https://au.seek.com/job/95538785) | Vapar | Sydney NSW | Active | softwareIt | 4d ago | 2026-11-01T14:54:31.617Z |
+| 304 | High application volume | [Senior Software Engineer](https://au.seek.com/job/95187164) | Biza Pty Ltd | Brisbane QLD | Active | softwareIt | 21d ago | 2026-11-01T14:55:37.655Z |
+| 306 | High application volume | [Full Stack Software Engineer (dotnet/React)](https://au.seek.com/job/95457033) | BioScout | Marrickville, Sydney NSW | Active | softwareIt | 9d ago | 2026-11-01T14:59:34.650Z |
+| 322 | High application volume | [Backend Software Engineer (Product)](https://au.seek.com/job/95192947) | Facere AI | Sydney NSW | Active | softwareIt | 20d ago | 2026-11-01T14:55:00.517Z |
+| 324 | High application volume | [Front End Software Engineer](https://au.seek.com/job/95431450) | eGrowcery | Adelaide SA | Active | softwareIt | 10d ago | 2026-11-01T14:59:30.241Z |
+| 345 | High application volume | [Full Stack Engineer](https://au.seek.com/job/95230129) | Halcyon Knights Pty Ltd | Melbourne VIC | Active | softwareIt | 19d ago | 2026-11-01T14:59:27.245Z |
+| 354 | High application volume | [Full Stack Developer](https://au.seek.com/job/95262556) | EDGE ARK PTY LTD | Sydney NSW | Active | softwareIt | 18d ago | 2026-11-01T14:59:46.535Z |
+| 355 | High application volume | [Full‑Stack Developer – PHP / ReactJS / APIs](https://au.seek.com/job/95252396) | Property Compliance Australia | Murarrie, Brisbane QLD | Active | softwareIt | 18d ago | 2026-11-01T15:00:46.877Z |
+| 362 | High application volume | [Senior Full Stack Developer](https://au.seek.com/job/95448792) | Rex Software | Brisbane QLD | Active | softwareIt | 9d ago | 2026-11-01T14:56:12.276Z |
+| 364 | High application volume | [Mid Level Software Engineer](https://au.seek.com/job/95400718) | Opus Recruitment Solutions | Sydney NSW | Active | softwareIt | 11d ago | 2026-11-01T14:54:56.499Z |
+| 383 | High application volume | [Software Developer](https://au.seek.com/job/95278039) | South Pacific Seeds Pty Limited | Sydney NSW | Active | softwareIt | 17d ago | 2026-11-01T14:58:14.610Z |
+| 384 | High application volume | [Web Developer](https://au.seek.com/job/95136953) | AA NETWORK TECHNOLOGIES PTY LTD | Sydney NSW | Active | softwareIt | 24d ago | 2026-11-01T15:00:03.759Z |
+| 384 | High application volume | [Assembly & Engineering Support Technician](https://au.seek.com/job/95163708) | CORTEX Smartdrill | Balcatta, Perth WA | Active | productionLabour | 23d ago | 2026-11-01T15:02:57.382Z |
+| 394 | High application volume | [Fullstack Software Developer (Junior to Mid Level)](https://au.seek.com/job/95576249) | Atticus Health Pty Ltd | Highett, Melbourne VIC | Active | softwareIt | 3d ago | 2026-11-01T14:53:52.597Z |
+| 412 | High application volume | [AI Engineer - Applied](https://au.seek.com/job/95046227) | Global 360 | Richmond, Melbourne VIC | Active | softwareIt | 27d ago | 2026-11-01T14:57:03.737Z |
+| 415 | High application volume | [Full Stack PHP Developer \| AI & Automation \| Fully Remote](https://au.seek.com/job/95156813) | Jet Convert Pty Ltd | Noosa Heads, Sunshine Coast QLD | Active | softwareIt | 23d ago | 2026-11-01T15:00:02.611Z |
+| 435 | High application volume | [Senior Full Stack Engineer](https://au.seek.com/job/95237902) | Geminum Pty Ltd | Brisbane QLD | Active | softwareIt | 19d ago | 2026-11-01T15:00:51.084Z |
+| 451 | High application volume | [Senior Software Engineer](https://au.seek.com/job/95187327) | Biza Pty Ltd | Sydney NSW | Active | softwareIt | 21d ago | 2026-11-01T14:55:57.512Z |
+| 454 | High application volume | [Software Engineer (6-month contract with potential to extend)](https://au.seek.com/job/95074486) | Tasman Environmental Markets | Melbourne VIC | Active | softwareIt | 26d ago | 2026-11-01T14:55:21.210Z |
+| 464 | High application volume | [Software Developer](https://au.seek.com/job/95224882) | ASI INTERNATIONAL TRADING PTY LTD | Rosehill, Sydney NSW | Active | softwareIt | 19d ago | 2026-11-01T14:56:03.586Z |
+| 468 | High application volume | [Forward Deployed Engineer](https://au.seek.com/job/95070439) | Preacta Recruitment | Melbourne VIC | Active | softwareIt | 26d ago | 2026-11-01T14:53:48.182Z |
+| 477 | High application volume | [Software Developers (ERP)](https://au.seek.com/job/95446269) | ReoSteel | Casula, Sydney NSW | Active | softwareIt | 9d ago | 2026-11-01T15:00:32.801Z |
+| 478 | High application volume | [Full Stack developer](https://au.seek.com/job/95231749) | Byte Digital Consulting Pty ltd | Melbourne VIC | Active | softwareIt | 19d ago | 2026-11-01T15:00:37.959Z |
+| 512 | High application volume | [Senior Software Engineer](https://au.seek.com/job/95187343) | Biza Pty Ltd | Melbourne VIC | Active | softwareIt | 21d ago | 2026-11-01T14:54:59.121Z |
+| 516 | High application volume | [Mid-Level Software Developer](https://au.seek.com/job/95420643) | iasset.com Pty Ltd | Sydney NSW | Active | softwareIt | 10d ago | 2026-11-01T14:55:40.842Z |
+| 520 | High application volume | [Software Engineer](https://au.seek.com/job/95223768) | SCNITS AUSTRALIA | Williams Landing, Melbourne VIC | Active | softwareIt | 19d ago | 2026-11-01T14:54:09.811Z |
+| 548 | High application volume | [Full Stack Software Engineer](https://au.seek.com/job/95306518) | Allume Energy | Abbotsford, Melbourne VIC | Active | softwareIt | 16d ago | 2026-11-01T14:59:15.467Z |
+| 556 | High application volume | [Software Engineer](https://au.seek.com/job/95103855) | KIND ADVISORY PTY LTD | Melbourne VIC | Active | softwareIt | 25d ago | 2026-11-01T14:54:49.830Z |
+| 647 | High application volume | [SOFTWARE ENGINEER](https://au.seek.com/job/95081016) | Partech, Inc. | Mona Vale, Sydney NSW | Active | softwareIt | 26d ago | 2026-11-01T14:56:15.553Z |
+| 706 | High application volume | [Software Nerd / Vibe Coder](https://au.seek.com/job/95231802) | Indi Creative | McGraths Hill, Richmond & Hawkesbury NSW | Active | softwareIt | 19d ago | 2026-11-01T14:56:18.573Z |
+| 741 | High application volume | [Associate AI & Software Engineer](https://au.seek.com/job/95423798) | Country Care Management Services | Melbourne VIC | Active | softwareIt | 10d ago | 2026-11-01T14:53:40.427Z |
+| 906 | High application volume | [Front End Developer](https://au.seek.com/job/95284591) | PreviousNext | Melbourne VIC | Active | softwareIt | 17d ago | 2026-11-01T14:59:12.682Z |
+| 913 | High application volume | [Junior Software Developer - AI](https://au.seek.com/job/95496297) | Duo Group | Homebush, Sydney NSW | Active | softwareIt | 6d ago | 2026-11-01T14:55:07.785Z |
+| 1013 | High application volume | [Graduate/Junior Controls Engineer](https://au.seek.com/job/95056001) | CellTec Pty Ltd | Truganina, Melbourne VIC | Active | engineeringEce | 27d ago | 2026-11-01T14:53:46.392Z |
+| 1016 | High application volume | [Trainee Electronic Security Technician – IT Background](https://au.seek.com/job/95260809) | Fortis Security P/L | Mount Waverley, Melbourne VIC | Active | tradesFieldService | 18d ago | 2026-11-01T14:52:18.322Z |
+| 1030 | High application volume | [Software Engineer / Full Stack Engineer (All Levels, Several Positions)](https://au.seek.com/job/95158006) | Stanford Innovations | Springfield Central, Brisbane QLD | Active | softwareIt | 23d ago | 2026-11-01T14:54:36.805Z |
+| 1249 | High application volume | [Full Stack Developer - Fully Remote Role - Must be Australia or NZ Based](https://au.seek.com/job/95213158) | Good to Great Schools Australia Limited | Melbourne VIC | Active | softwareIt | 20d ago | 2026-11-01T15:00:45.317Z |

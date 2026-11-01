@@ -1,9 +1,9 @@
-# Verified applicant-count workflow for Luna
+# Verified applicant-count workflow and completed sample
 
-Verified on 1 November 2026 using the user's existing Chrome session. The task
-is 200 unique Australian job listings, prioritising software and ECE, followed
-by the other families. Five listings are captured already; continue with 195
-additional unique IDs. Do not count refreshes of these five as new listings.
+Verified on 1 November 2026 using the user's existing Chrome session. The
+200-job target is complete: `data/seek_collection.json` contains 208 unique
+Australian SEEK job IDs with numeric counts, including the five initial
+observations. Do not count refreshes as new listings.
 
 For all public job fields plus counts, use `scripts/read_seek_loaded_job_details.js`.
 For job IDs and pagination from rendered search cards, use
@@ -11,6 +11,13 @@ For job IDs and pagination from rendered search cards, use
 `LUNA_TASK.md`. Both extractors were exercised successfully on loaded pages.
 
 ## What actually worked
+
+The observed search-page GraphQL traffic included `GetSalaryNudge` and
+`GetBanner`, not job search/count operations. No standalone API call for
+enumerating listings or counts was verified. Search IDs came from rendered
+cards; public detail data and counts came from normally navigated job pages.
+An authenticated same-origin fetch to a detail page had returned HTTP 403.
+This documents what was verified here, not proof that no internal API exists.
 
 Normal navigation to a SEEK job detail page delivers a bootstrap JSON assignment
 inside an inline script:
@@ -118,14 +125,15 @@ applicants. Counts may change after these timestamps. Old seed values are dated
 
 ## Dashboard integration boundary
 
-`data/seek_five_verified_2026-11-01.json` has the refresh import shape
-(`schemaVersion: 1`, `items`). The existing dashboard importer UPDATES KNOWN IDs
-ONLY. Halcyon Knights (95279553) is new; the other four IDs already exist.
-Importing this file alone will not create Halcyon's card. For the remaining
-195, add the new jobs to the repository or implement a validated new-listing
-import before claiming the dashboard contains them. Keep previous snapshots.
-The verified five records are saved separately and have not been silently
-substituted into the original seed/history.
+`data/seek_collection.json` now holds the 208-record collection and
+`seek-job-shortlist.md` is its human-readable view. The existing dashboard
+importer updates known IDs only; it does not create all 208 cards. The research
+dataset remains separate from dashboard state. Implement a validated new-listing
+import or load a checked-in JSON asset before claiming these records appear in
+the app. Keep previous snapshots. The initial five and later refreshes are
+preserved separately for provenance.
 
-Update `seek-job-shortlist.md` and the collection JSON/CSV as progress is made.
-Report accepted count, missing count, failures, and deduplicated total separately.
+The dataset builder is `scripts/build_seek_collection.py`. It rebuilds the
+canonical JSON, failure ledger, progress report and shortlist from the saved
+search/detail batch files. Report accepted count, missing count, failures, and
+deduplicated total separately after future refreshes.
