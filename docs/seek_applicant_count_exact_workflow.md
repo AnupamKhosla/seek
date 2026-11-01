@@ -1,9 +1,10 @@
 # Verified applicant-count workflow and completed sample
 
 Verified on 1 November 2026 using the user's existing Chrome session. The
-200-job target is complete: `data/seek_collection.json` contains 208 unique
-Australian SEEK job IDs with numeric counts, including the five initial
-observations. Do not count refreshes as new listings.
+200-job target is complete: `data/seek_collection.json` contains 223 unique
+Australian SEEK job IDs with numeric counts, including 15 supplementary
+nursing/labour comparisons and the five initial observations. Do not count
+refreshes as new listings.
 
 For all public job fields plus counts, use `scripts/read_seek_loaded_job_details.js`.
 For job IDs and pagination from rendered search cards, use
@@ -125,9 +126,9 @@ applicants. Counts may change after these timestamps. Old seed values are dated
 
 ## Dashboard integration boundary
 
-`data/seek_collection.json` now holds the 208-record collection and
+`data/seek_collection.json` now holds the 223-record collection and
 `seek-job-shortlist.md` is its human-readable view. The existing dashboard
-importer updates known IDs only; it does not create all 208 cards. The research
+importer updates known IDs only; it does not create all 223 cards. The research
 dataset remains separate from dashboard state. Implement a validated new-listing
 import or load a checked-in JSON asset before claiming these records appear in
 the app. Keep previous snapshots. The initial five and later refreshes are

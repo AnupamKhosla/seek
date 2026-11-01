@@ -25,6 +25,9 @@ SKILLS = [
     "access control", "Genetec", "Gallagher", "Integriti", "Milestone",
     "networking", "AWS", "Azure", "GraphQL", "SQL", "AI",
     "computer vision", "automation", "medical devices", "security systems",
+    "nursing", "registered nurse", "enrolled nurse", "construction",
+    "warehousing", "civil works", "assembly", "field service",
+    "electronic security", "security technician", "clinical facilitation",
 ]
 
 REQUIREMENTS = {
@@ -50,9 +53,9 @@ def excerpt(text: str, start: int, end: int, radius: int = 75) -> str:
 def family_for(title: str, classifications: list[str]) -> tuple[str, str]:
     t = title.lower()
     cls = " ".join(classifications).lower()
-    if re.search(r"\b(registered nurse|nurse practitioner|nursing|midwife)\b", t):
+    if not re.search(r"nurse[ -]call", t) and re.search(r"\b(registered nurse|nurse practitioner|nurse|nurses|nursing|midwife|rn|rns|en)\b", t):
         return "healthNursing", "explicit title wording"
-    if re.search(r"\b(production|assembly|assembler|labour|warehouse)\b", t):
+    if re.search(r"\b(production|assembly|assembler|labourers?|laborers?|warehouse)\b", t):
         return "productionLabour", "explicit title wording"
     if re.search(r"\b(technician|field service|installer|security officer|security guard|maintenance)\b", t):
         return "tradesFieldService", "explicit title wording"

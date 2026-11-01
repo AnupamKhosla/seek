@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "SEEK AU rendered job pages; each count parsed from page bootstrap and validated against visible volume band",
   "collectionDate": "2026-11-01",
-  "uniqueJobCount": 208,
+  "uniqueJobCount": 223,
   "countDefinition": "SEEK-reported applicant count at checkedAt; unique applicants across jobs are unknown",
   "items": [
     {
@@ -169,6 +169,16 @@
           "skill": "security systems",
           "evidenceExcerpt": "tis Security delivers CCTV, access control, intercom, alarm and integrated security systems for commercial, government, logistics and critical infrastructure clients",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "Trainee Electronic Security Technician – IT Background Trainee Electronic Security Technician – IT Bac",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "Trainee Electronic Security Technician – IT Background Trainee Electronic Security Technician – IT BackgroundFort",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -258,6 +268,16 @@
         {
           "skill": "security systems",
           "evidenceExcerpt": "ise security software, Windows servers, networks and integrated electronic security systems.We welcome experienced IT professionals looking to specialise in electroni",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "IT Systems & Electronic Security Technician IT Systems & Electronic Security TechnicianFortis Security | Pe",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "IT Systems & Electronic Security Technician IT Systems & Electronic Security TechnicianFortis Security | Perth, Wester",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -389,6 +409,16 @@
           "skill": "security systems",
           "evidenceExcerpt": "hnician – Electronic SecuritySydney, NSW | Full-TimeWork with cutting-edge security systems across Australia's most iconic sitesAbout UsFounded in 2013, Fortis Securi",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "Security Technician – Electronic Security Security Technician – Electronic SecuritySydney, NSW | Full-TimeWork with",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "Security Technician – Electronic Security Security Technician – Electronic SecuritySydney, NSW",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -483,6 +513,16 @@
         {
           "skill": "security systems",
           "evidenceExcerpt": "isbane, Melbourne, Sydney and Perth, we design, manage and deliver complex security systems for top-tier clients across the commercial, government, logistics and crit",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "Senior Security Technician – Electronic Security Senior Security Technician – Electronic SecurityAbout UsFounded in 2013, F",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "Senior Security Technician – Electronic Security Senior Security Technician – Electronic SecurityAbou",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -1530,6 +1570,11 @@
           "skill": "automation",
           "evidenceExcerpt": "ineer About the roleCellTec designs and builds machine safety guarding and automation projects for manufacturing, logistics and warehousing clients. You'll lear",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "warehousing",
+          "evidenceExcerpt": "e safety guarding and automation projects for manufacturing, logistics and warehousing clients. You'll learn controls engineering under an experienced Siemens PL",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -2462,6 +2507,11 @@
           "skill": "Altium",
           "evidenceExcerpt": "er-conversion circuits.Develop schematics and multilayer PCB layouts using Altium Designer.Optimise PCB designs for high voltage, high current, thermal perf",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "ing, control and protection circuits.Coordinate PCB fabrication, prototype assembly and component sourcing.Conduct prototype power-up, testing, debugging and",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -3140,6 +3190,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "sign and develop our robotic systems in-house, bringing together software, AI, and hardware engineering to solve challenging real-world problems. Our en",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "h Lionel, our autonomous floor-marking robot, and have since expanded into construction and industrial applications. Our latest innovation, DALE, is the world's f",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -4053,6 +4108,11 @@
           "skill": "automation",
           "evidenceExcerpt": "ed tests for web applications and related interfaces, building on existing automation capabilities. Use SQL, Python and Linux shell scripting for test-data prep",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "is part of a global OEM and technology provider specialising in mining and construction equipment, providing the backing and international reach of a major global",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -4348,6 +4408,16 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "ics’ mission is to build the robots that build the world. We’re a physical AI company putting autonomous heavy equipment to work on real job sites. By a",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "ll get to re-imagine and design hardware for our fleet of autonomous heavy construction equipment. You’ll have broad responsibility for scaling our hardware syste",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "t, repeatable processes for building our guidance systems, shape build and assembly workflows, and help scale local production. You’ll install systems on equi",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -5988,6 +6058,11 @@
           "skill": "computer vision",
           "evidenceExcerpt": "Staff Engineer, Computer Vision (C++) About the roleThis role is for a Computer Vision C++ Engineer to sup",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "d field (preferred)Experience with object detection, target tracking, 3D reconstruction, SLAM, camera calibration, or behaviour analysis (preferred)Background in",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -6877,6 +6952,11 @@
         {
           "skill": "automation",
           "evidenceExcerpt": "are quickly, prototyping with large language models, retrieval, agents and automation, then building it out with full stack development through to deployment an",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "ompanies. As an early adopter of AI, we now build AI solutions for mining, construction and government clients. In government, we deliver for Defence, the Austral",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -7890,6 +7970,11 @@
         {
           "skill": "automation",
           "evidenceExcerpt": "system behaviorCollaborate with subject-matter experts to improve tooling, automation, and connections between system models and codebasesSupport the evolution",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "cal informationAbility to read, interpret, and apply engineering drawings, assembly diagrams, parts lists, wiring diagrams, and schematicsA demonstrated track",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -9418,6 +9503,11 @@
           "skill": "automation",
           "evidenceExcerpt": "tions Architect - SoftwareFull-time | Norwest, NSW | On-siteJoin a leading automation and technology business where you'll play a key role in designing and deli",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "t management certification (IPMA, PMI, PRINCE2 or equivalent) is desirable.Construction Induction Card (White Card) is desirable.Why Join Us?Become part of our su",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -9880,6 +9970,11 @@
         {
           "skill": "computer vision",
           "evidenceExcerpt": "g for rail infrastructure.We design and build hardware, sensors, software, computer vision and AI systems that are installed on in-service trains and trams to monito",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "nces, fastening methods, material selection and design for manufacture and assembly.Strong understanding of engineering documentation control, revision manage",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -11419,6 +11514,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "Software Engineer About usWe're a small Melbourne software team. We build AI powered software for professional businesses in the built environment. We",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "k in AustraliaBonus pointsAn interest in the built environment – property, construction or architectureNext.jsExperience connecting systems and automating workWha",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -13324,6 +13424,11 @@
           "skill": "AI",
           "evidenceExcerpt": "orders, purchasing, stock, despatch, invoicing and cash collection), with AI where it genuinely helps. Along the way, you’ll solve problems like these:",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "iers, delivering 100% Australian-made rebar, mesh and accessories to major construction projects nationwide. We run advanced manufacturing facilities in Sydney an",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -13528,6 +13633,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "ription:About Code SquirrelWe're a Brisbane-based software development and AI consulting agency, and we love what we do. Since 2019 we've been building",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": ", mobile, cloud and integration projects for clients in healthcare, legal, construction and professional services, plus a few products of our own. There are aroun",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -14016,6 +14126,11 @@
         {
           "skill": "automation",
           "evidenceExcerpt": "e – work across internal platforms, mobile applications, APIs, scheduling, automation and business process improvements.Direct impact – see the results of your",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "evelopment tools and modern development workflows.Background in prop-tech, field services, compliance or other operationally complex industries.You don't need to t",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -15272,6 +15387,11 @@
           "skill": "AI",
           "evidenceExcerpt": ".Connect applications to Salesforce and other systems through secure APIs.Maintain and improve our Craft CMS, PHP and Heroku application environment.Pro",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "s bring years of experience together in property development, building and construction, sales and marketing, finance, housing and interior design, contract admin",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -15351,6 +15471,16 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "work across multiple projects.What you'll be doingFit-out and assembly of air monitoring shelters, trailers and instrumentation systems.Pneumatic plumb",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "ically minded individuals with experience across electrical and mechanical assembly, instrumentation, manufacturing or systems integration.With a strong pipel",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "ound in instrumentation, electrical or mechanical assembly, manufacturing, field service, maintenance or systems integration.Ability to read and interpret electric",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -15437,6 +15567,11 @@
           "skill": "AI",
           "evidenceExcerpt": "ng across client sites throughout Melbourne, providing technical support, maintaining equipment and assisting with installations, while also supporting",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "Field Service Technician Woods & Co Recruitment has partnered with a growing and innova",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -15517,6 +15652,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "enquiries via an online ticketing system coupled with on-site service, repair and upgrade activities of vehicle mounted road survey equipment on an ad-",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "ically and internationally.Assist the project delivery team in the quality assembly, manufacture, calibration, preparation for shipment and installation of ve",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -15614,6 +15754,11 @@
           "skill": "AI",
           "evidenceExcerpt": "are looking for experienced people to join our team.The positions would entail:SMT & Through hole PCB assemblyCable and loom manufactureMechanical assem",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "Electronic Assembly Roles Electronic and Mechanical Assembly RolesBased in Melbourne, we are a",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -15699,6 +15844,16 @@
         {
           "skill": "security systems",
           "evidenceExcerpt": "alist who thrives on building long-term relationships, working on advanced security systems, and being part of a business that genuinely puts family, people, and perf",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "Electronic Security Technician Specialist Electronic Security Technician SpecialistCentec Secu",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "Electronic Security Technician Specialist Electronic Security Technician SpecialistCentec Security GroupF",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -15877,6 +16032,11 @@
           "skill": "AI",
           "evidenceExcerpt": "sourcing and hands-on building.• Solving problems. Find and fix faults on airborne geophysical equipment, supported by the team back at the office.• Ge",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": ". Design, assemble and test electronics, from PCB design and surface-mount assembly to power electronics and system wiring.• Making things. Work on mechanical",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -15972,6 +16132,11 @@
           "skill": "AI",
           "evidenceExcerpt": "ble and technically minded Field Technician based in Victoria to install, maintain, and support our workforce management and IoT technology across comme",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "ccess control systemsTwo-way radio communicationsNBN or telecommunications field servicesIT field support or onsite technical supportSecurity electronicsStructured",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -16057,6 +16222,11 @@
           "skill": "AI",
           "evidenceExcerpt": "Friday, 8:00 AM – 5:00 PMElectrical, Electronics, Mechanical, Appliance Repair & Maintenance Technicians – We Want to Hear From You!Coffee Machine Wareh",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "niciansRefrigeration and HVAC techniciansIndustrial maintenance techniciansField service techniciansAutomotive techniciansPlumbing and hydraulic equipment technici",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -16126,6 +16296,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "e roleThe Service & Validation Technician is responsible for servicing, repairing, installing, commissioning and validating Rhima equipment at customer",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "Field Service Technician About the roleThe Service & Validation Technician is responsibl",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -16201,6 +16376,16 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "s.Follow assembly instructions, technical drawings, and safety procedures.Maintain a clean and organised work environment.Meet daily production targets",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "warehousing",
+          "evidenceExcerpt": "ll, communication, and all essential job-related information in one place. Warehousing, Storage & Distribution (Manufacturing, Transport & Logistics)",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "nt's team. The ideal candidate will have hands-on experience in electronic assembly, product testing, and using power tools and hand tools within a manufactur",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -16347,6 +16532,16 @@
           "skill": "security systems",
           "evidenceExcerpt": "ob Role: Electronic Security TechnicianWhat You'll Do: Work with high-tech security systems and electrotechnology. You'll use ladders, install cabling and IT systems,",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "Technician - Electronic Security/Nurse Call/PA Join Our Team at STE Advantage!Location: Knoxfield, Victoria",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "Work (we were awarded this in 2022, 2023, and 2024!).Job Role: Electronic Security TechnicianWhat You'll Do: Work with high-tech security systems and electrotechnology.",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -16456,6 +16651,11 @@
         {
           "skill": "automation",
           "evidenceExcerpt": "pport Technician About the roleCORTEX is an Australian business developing automation, control and telemetry systems for mining drilling equipment globally. Thi",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "Assembly & Engineering Support Technician About the roleCORTEX is an Australian bus",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -16622,6 +16822,11 @@
           "skill": "AI",
           "evidenceExcerpt": "ctronic Technician will support the manufacture, integration, testing and maintenance of Innovaero’s unmanned aerial systems and associated avionics. Wo",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "h engineering and production teams, the role is responsible for electrical assembly, wiring, prototype support, testing, and flight-line activities, ensuring",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -16712,6 +16917,11 @@
           "skill": "AI",
           "evidenceExcerpt": "successful candidates, MTGA is able to offer the below:Competitive rates.Training and up skilling opportunities with career progressionOn-the-job mentor",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": ". The position would be an integral part of our fabrication and electrical assembly team, with the opportunity for some site work.MTGA designs and manufacture",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -16796,6 +17006,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "systems that power the next generation of military and commercial unmanned aircraft.Our engines are trusted by defence organisations around the world, e",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "cs and Communications/Instrumentation).Relative industry experience of the assembly of electronic modules into enclosures.Experience in cable stripping, crimp",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -16952,6 +17167,11 @@
           "skill": "automation",
           "evidenceExcerpt": "ed interfaces such as CAN, RS-422/485, I2C and SPIBasic scripting for test automation and data captureInspection techniques such as microscopy or X-ray of PCB a",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "Electronics Technician - Satellite Assembly, Integration & Test About UsOur mission is to safeguard critical space inf",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -17047,6 +17267,21 @@
           "skill": "security systems",
           "evidenceExcerpt": "butes;Service: Sound fault finding capabilities in electronic and IP based security systemsInstall / Projects: Demonstrated experience working with the end to end ins",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "grade jobs with the job sites being both existing structures and new build construction sites. We understand and appreciate that you are interviewing us, as muc",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "Electronic Security Technicians We know Service and Project Install Techs are in high demand,",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "Electronic Security Technicians We know Service and Project Install Techs are in high demand, so why work",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -17127,6 +17362,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "sRecord assembly steps, test results, and inventory information accuratelyMaintain accurate records and follow safety and quality standardsWhat's on off",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "ality and warehouse staff.Key Duties:Assist with mechanical and electronic assembly tasksRead and understand technical drawings and work instructionsRecord as",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -17459,6 +17699,11 @@
           "skill": "automation",
           "evidenceExcerpt": "ans with transferable skills from:Manufacturing, industrial maintenance or automationConveyors, packaging machinery or production equipmentWhitegoods, generator",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "Field Technician FIELD SERVICE TECHNICIAN / ELECTRICIANUp to $52/hr + Super + Vehicle + OvertimeMelbourne",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -17553,6 +17798,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "Assembly and Manufacturing Technicians About the roleCrystalaid is a build-to-print micro-electronics manufacturer producing mission-crit",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "Assembly and Manufacturing Technicians About the roleCrystalaid is a build-to-print",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -17659,6 +17909,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "ian Aeronautics builds autonomous systems that protect defence operators against the rapidly evolving threat of drone warfare. Headquartered in Adelaide",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "t test operationsWhat We’re Looking For3+ years’ experience in electronics assembly, testing or technician rolesDiploma or trade qualification in Electronics",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -17851,6 +18106,11 @@
           "skill": "AI",
           "evidenceExcerpt": "ation, software installation, configuration, programming and application training to customers and partners predominantly within Australia and New Zeala",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "Field Service Technician Your Role in Keeping the Future in Safe Hands…As the Field Serv",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -17921,6 +18181,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "ng for a varied, hands-on role with strong technical support and ongoing training.Working across Melbourne's western suburbs and regional Victoria, you",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "ue to continued growth, we are seeking a motivated and mechanically minded Field Service Technician to join our Victorian-based service team.This is an excellent o",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -18022,6 +18287,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "for assembling components and products according to specifications while maintaining high quality and safety standards.Assembly Technicians: Key respon",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "Assembly Technicians- Mechanical and Electronics EM Solutions (EMS) is a Brisbane b",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -18192,6 +18462,11 @@
         {
           "skill": "AI",
           "evidenceExcerpt": "with flexibility, autonomy and a team that backs you.Platinum Electrical & Air has been delivering electrical and communications services across Queensl",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "nts.Experience in copper and fibre installation, testing and certification.Construction White Card.Current driver’s licence.Practical fault-finding and problem-so",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -18451,6 +18726,11 @@
           "skill": "AI",
           "evidenceExcerpt": "w Zealand.Permanent, Full time role with a base salary + overtime + fully maintained company vehicle + phone + tools of the trade.The Role:This is a sec",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "field service",
+          "evidenceExcerpt": "Packaging Equipment - Field Service Technician Field Service Technician - Packaging EquipmentThe Business:Aust",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -18570,6 +18850,16 @@
         {
           "skill": "security systems",
           "evidenceExcerpt": "ftware and communication faults.Programming, configuring and commissioning security systems.Completing system upgrades and preventative maintenance.Performing basic I",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "Electronic Security Technician – Newcastle & Hunter Region About the roleYou will carry out re",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "Electronic Security Technician – Newcastle & Hunter Region About the roleYou will carry out remote suppor",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -18773,6 +19063,11 @@
           "skill": "automation",
           "evidenceExcerpt": "ncluding peripheral integration and device treesPython experience for test automation, tooling or data processingConfidence using oscilloscopes, digital multime",
           "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "assembly",
+          "evidenceExcerpt": "tructured root-cause analysis of production and field faultsSupporting PCB assembly reviews, production yields and manufacturing processes What you’ll bringA",
+          "status": "mentioned; required vs preferred not classified"
         }
       ],
       "eligibilityMentions": [
@@ -18878,6 +19173,16 @@
         {
           "skill": "security systems",
           "evidenceExcerpt": "cian – Electronic SecurityMelbourne, VIC | Full-TimeWork with cutting-edge security systems across Australia’s most iconic sites.About UsFounded in 2013, Fortis Secur",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "electronic security",
+          "evidenceExcerpt": "Security Technician – Electronic Security Security Technician – Electronic SecurityMelbourne, VIC | Full-TimeWork wi",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "security technician",
+          "evidenceExcerpt": "Security Technician – Electronic Security Security Technician – Electronic SecurityMelbourne,",
           "status": "mentioned; required vs preferred not classified"
         }
       ],
@@ -18986,6 +19291,1204 @@
         {
           "type": "experience",
           "evidenceExcerpt": "l and business teams to improve engineering practices. What will you bring? 8+ years of software engineering experience, including substantial hands-on mobile devel",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Reorg Solutions",
+      "location": "Sydney NSW",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$45 per hour"
+      },
+      "listedAt": "2026-10-29T02:19:03.137Z",
+      "expiresAt": "2026-11-28T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Nursing - General Medical & Surgical (Healthcare & Medical)"
+      ],
+      "descriptionText": "Telehealth Registered Nurse (RN) - Working With VeteransCasual Position | $45 Per Hour | Work From HomeInitially Full-Time Hours | Monday to Friday, 9:00am–5:00pm - Subject to discussion and change to suit you. Veteran Experience AppreciatedWe are seeking a compassionate Registered Nurse (RN) to join our growing telehealth healthcare team supporting Australian veterans.This is a fully remote, casual position paying $45 per hour, initially offering full-time hours, Monday to Friday, 9:00am–5:00pm, to assist with clearing an existing backlog.Once the backlog has been addressed, ongoing hours will be determined by operational demand and workload requirements.There is potential for the position to transition into permanent part-time or full-time employment in the future, depending on business needs and suitability.About the RoleYou will provide support to patients via telehealth, working alongside a team of doctors and other healthcare professionals.The role involves patient communication, clinical support, triage, care coordination and following up on patient requests. Full training and ongoing support will be provided. This role would suit a nurse who is confident working independently, highly organised and comfortable working in a busy online healthcare environment.Key ResponsibilitiesConducting patient consultations via telehealthTaking accurate and detailed clinical notes during consultationsWorking with GPs and the wider clinical teamManaging your own workload and working independentlyManaging appointment bookings and keeping the consultation schedule running smoothlyCommunicating professionally and compassionately with patientsManaging upset, frustrated or distressed patients calmly and appropriatelyIdentifying matters requiring escalation and referring to the appropriate member of the clinical teamFollowing established clinical processes and proceduresProviding a high standard of patient care and maintaining accurate documentationAbout YouCurrent AHPRA registration as a Registered Nurse (RN)Strong communication and interpersonal skillsExcellent organisation and attention to detailComfortable working independently from homeConfident using technology and online clinical systemsCalm, professional and compassionate approachExperience working with veterans or within veteran healthcare is highly regardedWhat We Offer$45 per hour casual rateInitially full-time hours to assist with clearing an existing backlogMonday to Friday, 9:00am–5:00pm during the initial periodOngoing hours based on operational demandPotential to transition into permanent part-time or full-time employmentFully remote work from homeTraining providedSupportive clinical teamOpportunity to work within a specialised veteran healthcare environmentRequirementsYou will need:Current AHPRA registration as a Registered NurseYour own reliable computer/laptop suitable for telehealthReliable, high-speed internetA quiet and professional home workspaceAvailability to initially work Monday to Friday, 9:00am–5:00pmFlexibility regarding ongoing hours as operational needs changeIf you are a Registered Nurse looking for a casual work-from-home opportunity with the potential for permanent employment, and are passionate about providing quality healthcare to veterans, we would love to hear from you.Apply with your resume and a brief cover letter outlining your nursing experience and interest in the role.",
+      "id": "seek-95568355",
+      "seekUrl": "https://au.seek.com/job/95568355",
+      "title": "Telehealth Nurse (RN or EN)",
+      "bootstrapJobId": "95568355",
+      "bootstrapTitle": "Telehealth Nurse (RN or EN)",
+      "postedAge": "3d ago",
+      "count": 123,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:10.613Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 123
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/nursing-jobs",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "family": "healthNursing",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "rt, triage, care coordination and following up on patient requests. Full training and ongoing support will be provided. This role would suit a nurse who",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "nursing",
+          "evidenceExcerpt": "ar from you.Apply with your resume and a brief cover letter outlining your nursing experience and interest in the role. Nursing - General Medical & Surgical",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "registered nurse",
+          "evidenceExcerpt": "Telehealth Nurse (RN or EN) Telehealth Registered Nurse (RN) - Working With VeteransCasual Position | $45 Per Hour | Work From Hom",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "registration",
+          "evidenceExcerpt": "Telehealth Nurse (RN or EN) Telehealth Registered Nurse (RN) - Working With VeteransCasual Position | $45 Per Hour | Work From HomeInit",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Queens Parade Specialists",
+      "location": "Fitzroy North, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$45 – $55 per hour"
+      },
+      "listedAt": "2026-10-22T06:07:27.995Z",
+      "expiresAt": "2026-11-21T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Part time",
+      "classifications": [
+        "Nursing - General Medical & Surgical (Healthcare & Medical)"
+      ],
+      "descriptionText": "Ideal opportunity to join a premier specialist surgery practice:We are looking for a compassionate and motivated Registered Nurse (RN) to join Queens Parade Specialists, providing clinical support to our specialist plastic surgeon in our Fitzroy North rooms.Working closely with Dr Jeremy Richardson, you will support patients throughout their surgical journey, with a focus on post-operative care, wound healing, scar management and patient education, as well as assisting with minor surgical procedures performed in-clinic under local anaesthetic.As our practice continues to grow, there may also be opportunities to expand into complementary skin treatments to support our surgical patients and their outcomes. We would particularly love to hear from nurses who are also qualified Dermal Clinicians, although this is by no means essential. For the right person, there is scope to develop this area of the role over time.Permanent part-time | 2-3 days per week (Tuesdays to Thursdays)Key ResponsibilitiesProvide post-operative wound care, dressing changes, suture and staple removal, and scar management.Deliver post-operative Healite therapy and educate patients on wound care, recovery expectations, skincare and scar management products.Conduct pre-operative and post-operative phone calls to prepare patients for procedures, check recovery and address concerns.Monitor healing, identify potential complications and escalate concerns to Dr Jeremy Richardson as appropriate.Assist the specialist plastic surgeon with in-clinic procedures, including preparing treatment rooms, instruments and equipment, and maintaining aseptic technique.Take clinical photographs in accordance with patient consent, privacy and confidentiality requirements.Maintain accurate clinical notes and patient records, manage appointments and associated paperwork, and respond to patient enquiries.Undertake instrument sterilisation, autoclaving and processing, and assist with clinical stock management.There may be opportunities to contribute to the development of our growing non-surgical treatment offering, providing complementary pre- and post-operative skin treatments to support our plastic surgery patients and optimise their outcomes. Experience or an interest in treatments such as microneedling and skin therapies would be an advantage, with scope to develop this area as the practice grows.About YouEssential:Current AHPRA registration as an Enrolled Nurse or Registered Nurse.Experience in surgical, day procedure, wound care or a similar clinical environment.Competence in wound care, dressing selection, suture removal and infection control.Team work – collaborative, cooperative, supportive, professional, innovative, accountable.Excellent communication skills, a compassionate bedside manner and strong attention to detail.Ability to work independently, manage competing priorities and contribute positively to a professional team.Desirable, but not essential:Experience in plastic surgery, dermatology, general practice, day surgery or cosmetic surgery.Familiarity with Xestro, Healite therapy and scar management products.A Dermal Clinician qualification or an interest in developing skills in aesthetic treatments.Experience or an interest in skin treatments, microneedling or dermal therapies.The OpportunityComprehensive training and ongoing professional development, including internal and external education sessions.Exposure to specialist plastic surgery, scar management and non-surgical aesthetic treatments.For dual-qualified Registered Nurses and Dermal Clinicians, the opportunity to expand into the growing cosmetic side of the practice.Complimentary Healite therapy treatment and access to Synergie Skincare at cost price.Convenient Fitzroy North location, close to public transport, cafés and shops, with free on-site parking.If you are passionate about patient care and keen to develop your expertise in plastic surgery and aesthetics, we welcome your application.Immediate start available. Only short-listed applicants will be contacted. Remuneration negotiable in line with experience.Enquiries: ••••@queensparadespecialists.com.au",
+      "id": "seek-95433194",
+      "seekUrl": "https://au.seek.com/job/95433194",
+      "title": "Plastic Surgery Clinic Nurse",
+      "bootstrapJobId": "95433194",
+      "bootstrapTitle": "Plastic Surgery Clinic Nurse",
+      "postedAge": "10d ago",
+      "count": 109,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:23.612Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 109
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/nursing-jobs",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "family": "healthNursing",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "ures, including preparing treatment rooms, instruments and equipment, and maintaining aseptic technique.Take clinical photographs in accordance with pat",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "nursing",
+          "evidenceExcerpt": "ble in line with experience.Enquiries: ••••@queensparadespecialists.com.au Nursing - General Medical & Surgical (Healthcare & Medical)",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "registered nurse",
+          "evidenceExcerpt": "ecialist surgery practice:We are looking for a compassionate and motivated Registered Nurse (RN) to join Queens Parade Specialists, providing clinical support to our",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "enrolled nurse",
+          "evidenceExcerpt": "as the practice grows.About YouEssential:Current AHPRA registration as an Enrolled Nurse or Registered Nurse.Experience in surgical, day procedure, wound care or a",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "qualification",
+          "evidenceExcerpt": "ty with Xestro, Healite therapy and scar management products.A Dermal Clinician qualification or an interest in developing skills in aesthetic treatments.Experience or an in",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "registration",
+          "evidenceExcerpt": "er specialist surgery practice:We are looking for a compassionate and motivated Registered Nurse (RN) to join Queens Parade Specialists, providing clinical support to our speci",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Ontime Healthcare Nursing Agency",
+      "location": "Ballarat, Ballarat & Central Highlands VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "+ Allowances "
+      },
+      "listedAt": "2026-10-08T23:06:22.119Z",
+      "expiresAt": "2026-11-08T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Nursing - High Acuity (Healthcare & Medical)"
+      ],
+      "descriptionText": "Looking for shifts that fit your lifestyle?Ontime Healthcare is offering flexible casual opportunities for RNs and ENs across aged care and hospital settings. Whether you're already working or just want more variety, we've got shifts ready for you.Why Choose Ontime?Flexible Shifts - Work when it suits youGreat Pay - Competitive rates that reflect your skillsSupportive Team - Professional, friendly, and always in your cornerVariety - Aged care and hospital placements availableNo Pressure - Only take shifts that work for youWhat You'll Need:Current AHPRA registration (no restrictions)Minimum 12 months experience in Australian hospitalsCurrent police checkUp-to-date vaccinationsBasic computer skills (EMR familiarity)NDIS screening checkDriver's license and vehicle (desirable)Full Australian working rightsYour Role Includes:Delivering high-quality patient careAdministering medications and conducting assessmentsMaintaining accurate documentationCollaborating with healthcare teamsFollowing all relevant policies and proceduresReady to join a team that values your time and talent?Apply now and take control of your schedule.#ontimenurse",
+      "id": "seek-95154451",
+      "seekUrl": "https://au.seek.com/job/95154451",
+      "title": "Registered Nurse and Enrolled Nurse",
+      "bootstrapJobId": "95154451",
+      "bootstrapTitle": "Registered Nurse and Enrolled Nurse",
+      "postedAge": "23d ago",
+      "count": 59,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:26.048Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 59
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/nursing-jobs",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "family": "healthNursing",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "ASIC",
+          "evidenceExcerpt": "erience in Australian hospitalsCurrent police checkUp-to-date vaccinationsBasic computer skills (EMR familiarity)NDIS screening checkDriver's license and",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "ly, and always in your cornerVariety - Aged care and hospital placements availableNo Pressure - Only take shifts that work for youWhat You'll Need:Curre",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "nursing",
+          "evidenceExcerpt": "r time and talent?Apply now and take control of your schedule.#ontimenurse Nursing - High Acuity (Healthcare & Medical)",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "registered nurse",
+          "evidenceExcerpt": "Registered Nurse and Enrolled Nurse Looking for shifts that fit your lifestyle?Ontime Healt",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "enrolled nurse",
+          "evidenceExcerpt": "Registered Nurse and Enrolled Nurse Looking for shifts that fit your lifestyle?Ontime Healthcare is offering f",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "driverLicence",
+          "evidenceExcerpt": "-to-date vaccinationsBasic computer skills (EMR familiarity)NDIS screening checkDriver's license and vehicle (desirable)Full Australian working rightsYour Role Includes:Deliver",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "workRights",
+          "evidenceExcerpt": "ity)NDIS screening checkDriver's license and vehicle (desirable)Full Australian working rightsYour Role Includes:Delivering high-quality patient careAdministering medications",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "registration",
+          "evidenceExcerpt": "Registered Nurse and Enrolled Nurse Looking for shifts that fit your lifestyle?Ontime Healthcare",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "policeCheck",
+          "evidenceExcerpt": "on (no restrictions)Minimum 12 months experience in Australian hospitalsCurrent police checkUp-to-date vaccinationsBasic computer skills (EMR familiarity)NDIS screening che",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Medical Staff",
+      "location": "Brighton, Melbourne VIC",
+      "salary": null,
+      "listedAt": "2026-10-22T22:02:48.027Z",
+      "expiresAt": "2026-11-22T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Nursing - General Medical & Surgical (Healthcare & Medical)"
+      ],
+      "descriptionText": "About UsMedical Staff is an accredited Nursing/Medical Agency that specialize in Medical Recruitment and placements of nursing in health facilities, Australia wide! Our professional team is dedicated to delivering excellent service to our clients and candidates.The RoleWe are looking for motivated and enthusiastic Registered Nurses with Cert IV who can educate and enlighten students within the clinical stream of their undergraduate experience from Public or Private Hospitals and Aged care facilities.Clinical Facilitators must be able to understand and also be able to communicate with the students on their level of coherence so that you as the Clinical Facilitator will be able to help them in the progression of their career.Required Skills and Experience-Registered Nurse with current AHPRA Registration and having minimum 5+ years of current or recent clinical experience in Australia-Cert IV in training and assessment-Bachelor degree or equivalent in nursing is required-Completed Clinical Facilitation: Essential Skills and Principles Online Course-Valid working rights within Australia-Be able to Communicate with students in the process of placement-Be passionate about educating and developing professional skills in students-Be encouraging and a team achiever for the best resultMust be available to work for a full 2or 4 week block of placementsBenefits-All training is provided-Work life balance – work WHERE and WHEN you want!Friendly Supportive Team to assist Monday to Sunday-Weekly pay and Fantastic Rates-An opportunity for professional growth and development-Influence the next generation of nursesWe work with many educational organizations in different areas in Melbourne ( Brighton, Cranbourne, Moonee Ponds, Frankston, Hallam, Werribee ,Mill Park, Geelong and CBD etc) as well as regional areas across Victoria and we provide above award hourly rates to successful candidates!!Sound like the perfect opportunity for you?We are recruiting for candidates to start ASAP, so please get in touch today!!Please click the ‘Apply for this job’ button on seek, or call 13•• •• •0 10 or(03)•••• •333 to talk to our Facilitation Recruitment Team.",
+      "id": "seek-95445788",
+      "seekUrl": "https://au.seek.com/job/95445788",
+      "title": "Now Hiring RNs as Clinical Facilitators with CERT 4 TAE",
+      "bootstrapJobId": "95445788",
+      "bootstrapTitle": "Now Hiring RNs as Clinical Facilitators with CERT 4 TAE",
+      "postedAge": "9d ago",
+      "count": 9,
+      "volumeLabel": "Low application volume",
+      "visibleVolume": "Low application volume",
+      "checkedAt": "2026-11-01T15:09:28.691Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Low application volume",
+        "count": 9
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/nursing-jobs",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "family": "healthNursing",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "+ years of current or recent clinical experience in Australia-Cert IV in training and assessment-Bachelor degree or equivalent in nursing is required-Co",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "nursing",
+          "evidenceExcerpt": "inical Facilitators with CERT 4 TAE About UsMedical Staff is an accredited Nursing/Medical Agency that specialize in Medical Recruitment and placements of nu",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "registered nurse",
+          "evidenceExcerpt": "ients and candidates.The RoleWe are looking for motivated and enthusiastic Registered Nurses with Cert IV who can educate and enlighten students within the clinical s",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "clinical facilitation",
+          "evidenceExcerpt": "assessment-Bachelor degree or equivalent in nursing is required-Completed Clinical Facilitation: Essential Skills and Principles Online Course-Valid working rights within",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "workRights",
+          "evidenceExcerpt": "eted Clinical Facilitation: Essential Skills and Principles Online Course-Valid working rights within Australia-Be able to Communicate with students in the process of placeme",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "qualification",
+          "evidenceExcerpt": "nt clinical experience in Australia-Cert IV in training and assessment-Bachelor degree or equivalent in nursing is required-Completed Clinical Facilitation: Essential",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "registration",
+          "evidenceExcerpt": "ur clients and candidates.The RoleWe are looking for motivated and enthusiastic Registered Nurses with Cert IV who can educate and enlighten students within the clinical stream",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "experience",
+          "evidenceExcerpt": "Experience-Registered Nurse with current AHPRA Registration and having minimum 5+ years of current or recent clinical experience in Australia-Cert IV in training and a",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Somerset College",
+      "location": "Mudgeeraba, Gold Coast QLD",
+      "salary": null,
+      "listedAt": "2026-10-23T05:52:00.731Z",
+      "expiresAt": "2026-11-22T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Part time",
+      "classifications": [
+        "Nursing - Community, Maternal & Child Health (Healthcare & Medical)"
+      ],
+      "descriptionText": "THE OPPORTUNITYSomerset College is seeking a dedicated College Nurse to join our Health Centre team.This is an exceptional opportunity for a compassionate and skilled Registered Nurse seeking a rewarding alternative to traditional clinical environments. Working primarily with students during term time, you will provide high-quality nursing care, first aid and health support while contributing to a safe, healthy and supportive school community.As a key member of the Health Centre team, you will play an important role in supporting student wellbeing, responding to health needs, maintaining clinical records and collaborating with families and staff to ensure the best possible outcomes for students. This role offers the opportunity to build meaningful relationships, make a positive impact on young lives and enjoy an enviable work-life balance within one of Australia's leading independent schools.KEY RESPONSIBILITIESReporting to the Deputy Head - Pastoral, the College Nurse will be responsible for:Provide professional nursing care, first aid and health support services to students and staff.Administer medications and monitor student health needs in accordance with College procedures.Respond effectively to medical incidents, emergencies and escalation requirements.Maintain accurate and confidential health records and documentation.Assist with the development and implementation of individual student healthcare plans.Coordinate and support student immunisation programs and health compliance requirements.Monitor and maintain infection prevention and control practices.Collaborate with students, parents, staff and external health professionals to support student wellbeing.Contribute to the continuous improvement of Health Centre systems, processes and services.Maintain Health Centre resources, equipment and first aid supplies.ABOUT YOUYou are a caring, reliable and adaptable Registered Nurse who is passionate about supporting the health and wellbeing of children and young people.To be successful in this role, you will bring:Current Registered Nurse qualification and unrestricted AHPRA registration.Available to work during school term time, 32.5 hours per week, Monday to Friday from 8:30am to 3:30pm.Experience delivering healthcare services to children and young people.Current First Aid and CPR certification.Current training in Anaphylaxis, Asthma, Epilepsy and Diabetes Management.Strong clinical judgement and the ability to remain calm and effective in emergency situations.Excellent communication and relationship-building skills with students, families, colleagues and health professionals.Strong organisational skills and the ability to manage competing priorities effectively.High levels of professionalism, integrity, discretion and attention to detail.Sound digital literacy and experience maintaining accurate medical and health records.A collaborative, service-focused approach and commitment to supporting student wellbeing.Physical capacity to undertake standing, mobile and manual tasks associated with the role.WHY JOIN SOMERSET COLLEGE?Somerset College is one of Australia's leading co-educational independent schools, educating over 1,700 students from Pre-Prep to Year 12. Nestled in the heart of the Gold Coast on a stunning 22-hectare campus in Mudgeeraba, we are proud of our global outlook, academic excellence and commitment to student success.The Somerset Experience includes a strong commitment to developing engaged global citizens who aspire to excellence, demonstrate integrity and value difference. As an International Baccalaureate World School, Somerset encourages students to fulfil their individual potential across academic, sporting, creative, co-curricular and personal pursuits.Competitive Remuneration – attractive salary package.Fantastic Employee Benefits – onsite gym, barista and catering services, Employee Assistance Program and wellbeing initiatives.First-Class Campus and Event Facilities – modern learning environments, well-resourced classrooms and outstanding resources across Somerset's impressive 22-hectare campus.Professional Growth Opportunities – ongoing professional learning and development.Ideal Gold Coast Location – enjoy a vibrant lifestyle surrounded by world-class beaches, natural beauty and outstanding amenities.Supportive and Collegial Culture – work alongside talented staff committed to excellence, innovation and student success.APPLY NOWTo apply, please submit via SEEK:Your resume (maximum 5 pages), including two professional referees.A cover letter outlining your interest in the position and suitability for the role.Applications will be assessed as they are received, so we encourage interested candidates to apply as soon as possible.Discover more about Somerset College and access the position description at www.somerset.qld.edu.auChildren's safety, wellbeing and voice are at the heart of everything we do. We are committed to creating an environment where children feel safe, supported and empowered, and where staff understand their role in protecting children from harm. We expect all staff to actively contribute to a culture of safety, care and respect, with all appointments subject to comprehensive screening and ongoing safeguarding obligations.",
+      "id": "seek-95459367",
+      "seekUrl": "https://au.seek.com/job/95459367",
+      "title": "College Nurse",
+      "bootstrapJobId": "95459367",
+      "bootstrapTitle": "College Nurse",
+      "postedAge": "9d ago",
+      "count": 54,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:33.823Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 54
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/nursing-jobs",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "family": "healthNursing",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "udents during term time, you will provide high-quality nursing care, first aid and health support while contributing to a safe, healthy and supportive s",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "nursing",
+          "evidenceExcerpt": "ng primarily with students during term time, you will provide high-quality nursing care, first aid and health support while contributing to a safe, healthy a",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "registered nurse",
+          "evidenceExcerpt": "re team.This is an exceptional opportunity for a compassionate and skilled Registered Nurse seeking a rewarding alternative to traditional clinical environments. Work",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "citizenship",
+          "evidenceExcerpt": "e Somerset Experience includes a strong commitment to developing engaged global citizens who aspire to excellence, demonstrate integrity and value difference. As an In",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "qualification",
+          "evidenceExcerpt": "g people.To be successful in this role, you will bring:Current Registered Nurse qualification and unrestricted AHPRA registration.Available to work during school term time,",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "registration",
+          "evidenceExcerpt": "Centre team.This is an exceptional opportunity for a compassionate and skilled Registered Nurse seeking a rewarding alternative to traditional clinical environments. Working p",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "AH Fencing (VIC) Pty Ltd",
+      "location": "Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$35 – $45 per hour"
+      },
+      "listedAt": "2026-10-27T23:48:35.969Z",
+      "expiresAt": "2026-11-27T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "About AH FencingAH Fencing is an established commercial and industrial security fencing company operating across Victoria, Queensland, South Australia and New South Wales.Established by Matt and Adam in 2017, AH Fencing was built on the vision of creating a workplace where people are treated well, enjoy what they do and take pride in the work they deliver.With teams across multiple states and continued expansion across Australia, we're focused on bringing the right people into the business to support where we're heading.The way we work is driven by four core values:Own It. Find a Way. Never Settle. Lead From the Front.The RoleDue to continued project growth, we're looking for Fencers and experienced Construction Labourers to join our Melbourne team.You'll work within a crew of 2–3 team members across commercial and industrial projects throughout greater Melbourne, installing security fencing, gates and associated systems.This is a hands-on role working across active construction sites, with consistent full-time hours and ongoing work available.We're looking for people who are reliable, take pride in their work and want the opportunity to develop their skills and progress within the business.What You'll Be Doing• Installing commercial and industrial fencing systems and gates• Setting out and measuring fence lines• Working within a small crew to complete projects safely and efficiently• Operating hand and power tools• Loading, unloading and moving materials and equipment• Following plans, site requirements and direction from supervisors• Maintaining a clean and organised work area• Maintaining a high standard of safety and workmanshipWhat We're Looking ForWe're particularly interested in applicants with recent, relevant experience in fencing, construction, carpentry or another hands-on trade.Fencing experience is highly regarded; however, if you have solid construction experience, are comfortable working on active sites and are willing to learn, we'd still like to hear from you.You'll need:• Recent construction, fencing or trade experience• Construction White Card• Current driver's licence• Reliable transport• Confidence using hand and power tools• Ability to perform the physical requirements of the role• Reliability and punctuality• Ability to work well as part of a crew• Strong approach to safety and qualityExperience installing chainwire, palisade, Colorbond, timber fencing, gates or other security fencing systems will be highly regarded.What We Offer• Consistent full-time hours• Overtime opportunities• Ongoing work across commercial and industrial projects• Opportunities for progression based on performance and capabilityAs AH Fencing continues to expand across Australia, there will be opportunities for the right people to step up, take on more and progress within the business.Join Our TeamIf you're reliable, motivated, take pride in your work and think you'd be a good fit for the AH Fencing team, we'd like to hear from you.Apply now with your resume outlining your recent experience.",
+      "id": "seek-95534894",
+      "seekUrl": "https://au.seek.com/job/95534894",
+      "title": "Fencer or Labourer",
+      "bootstrapJobId": "95534894",
+      "bootstrapTitle": "Fencer or Labourer",
+      "postedAge": "4d ago",
+      "count": 134,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:45.779Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 134
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "ive construction sites, with consistent full-time hours and ongoing work available.We're looking for people who are reliable, take pride in their work a",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "Due to continued project growth, we're looking for Fencers and experienced Construction Labourers to join our Melbourne team.You'll work within a crew of 2–3 team",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "driverLicence",
+          "evidenceExcerpt": "ent construction, fencing or trade experience• Construction White Card• Current driver's licence• Reliable transport• Confidence using hand and power tools• Ability to perform",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Relay Labour Hire Pty Ltd",
+      "location": "Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$37 – $40 per hour"
+      },
+      "listedAt": "2026-10-31T06:50:43.034Z",
+      "expiresAt": "2026-11-30T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "General Labourers, Trade Assistants, Skilled Labourers and SpottersMelbourne and surrounding suburbsAbove-award rates + super + applicable allowancesWeekly pay | Immediate and ongoing opportunitiesWe have immediate and ongoing opportunities available for:General Labourers / Trade AssistantsSkilled Construction LabourersSpottersWhat You'll ReceiveAbove-award hourly rates based on your role and experienceSuperannuation paid on topApplicable travel, meal and industry allowancesOvertime and penalty rates where applicableWeekly payOptional Early Pay accessDiscounts across major Australian retailersOngoing work with reputable construction companiesOpportunities for longer-term and permanent employmentWhat You'll NeedConstruction White CardRelevant construction experienceFull Australian work rightsA strong understanding of construction site safetyA reliable and punctual work ethicAbility to follow instructions and work effectively within a teamReliable transport is highly desirableRelevant tickets or competencies for specialised assignments, including spotter rolesTickets and Licences Highly RegardedThe following current tickets, licences and qualifications will be highly regarded:EWPWorking at HeightsForklift LicenceTelehandler TicketConfined Space EntryFirst Aid CertificateRelevant plant spotter competency or ticket, where requiredWhy Workers Choose Relay LabourWe connect reliable workers with consistent opportunities where safety comes first, workers are paid correctly and on time, and support is available throughout every assignment.You'll have a dedicated consultant who will keep you informed, support you throughout your placement and assist with any questions or workplace concerns.At Relay Labour, we want every worker to feel safe, respected and supported on site.When you succeed, we succeed.Apply now with an up-to-date resume and include your relevant experience, tickets, availability and preferred work locations.Suitable candidates will be contacted for a brief screening to discuss their experience, availability and suitability for current and upcoming opportunities.By applying, you consent to Relay Labour collecting and using your personal information for recruitment purposes in accordance with our Privacy Policy.",
+      "id": "seek-95616702",
+      "seekUrl": "https://au.seek.com/job/95616702",
+      "title": "Construction Labourers, Trade Assistants & Spotters",
+      "bootstrapJobId": "95616702",
+      "bootstrapTitle": "Construction Labourers, Trade Assistants & Spotters",
+      "postedAge": "1d ago",
+      "count": 103,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:48.013Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 103
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "ate and ongoing opportunitiesWe have immediate and ongoing opportunities available for:General Labourers / Trade AssistantsSkilled Construction Labourer",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "Construction Labourers, Trade Assistants & Spotters General Labourers, Trade Assistants",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "workRights",
+          "evidenceExcerpt": "u'll NeedConstruction White CardRelevant construction experienceFull Australian work rightsA strong understanding of construction site safetyA reliable and punctual work e",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "qualification",
+          "evidenceExcerpt": "Tickets and Licences Highly RegardedThe following current tickets, licences and qualifications will be highly regarded:EWPWorking at HeightsForklift LicenceTelehandler Ticke",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "travel",
+          "evidenceExcerpt": "rly rates based on your role and experienceSuperannuation paid on topApplicable travel, meal and industry allowancesOvertime and penalty rates where applicableWeekly",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Piling Victoria Pty Ltd",
+      "location": "Carrum Downs, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$43 – $48 per hour"
+      },
+      "listedAt": "2026-10-27T10:48:20.025Z",
+      "expiresAt": "2026-11-26T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "Looking for more than just another labouring job?Pile Group is looking for a reliable, motivated and hardworking Piling Labourer / Ground Crew Assistant to join our installation team.This is a fantastic opportunity for someone with construction experience who wants to learn specialised skills, work with machinery and develop a long-term career in the piling industry.We're not just looking for someone to fill a position – we're looking for someone with the right attitude and potential to grow with our business.For the right applicant, we'll provide hands-on training in screw pile installation, machinery operation and site coordination, with the opportunity to progress into a Leading Hand position.About Pile GroupPile Group is an established Victorian piling business delivering end-to-end foundation solutions across residential, commercial and civil construction projects.With our own state-of-the-art manufacturing facility in Carrum Downs and experienced installation teams, we manufacture, supply and install steel screw piles throughout Victoria.About the RoleYou'll work alongside our experienced piling operators, assisting with the installation of steel screw piles and general site operations.This is a hands-on, physically active role involving machinery, equipment, site preparation and installation work.As you develop your skills and experience, you'll have the opportunity to take on additional responsibilities, including operating machinery, coordinating site activities and eventually assisting in leading a piling crew.Working arrangements:Casual employment with opportunities for regular ongoing workPredominantly Monday to FridayOccasional Saturday work when requiredSome regional projects requiring overnight stays away from homeWork across Melbourne and regional VictoriaWhat You'll Be DoingYour day-to-day responsibilities will include:Assisting operators with the installation of steel screw pilesPreparing and setting up equipment on construction sitesHandling and positioning steel piles and installation equipmentAssisting with pile set-out and site measurementsCutting steel piles using grinders and other equipmentAssisting with excavation, drilling and general site preparationLoading and unloading machinery, tools and materialsMaintaining tools, equipment and machineryCompleting basic site documentation and installation recordsKeeping work areas clean, organised and safeWorking closely with operators and other crew members to complete jobs efficientlyAs your experience grows, you'll receive training in more advanced piling operations and site responsibilities.What We're Looking ForWe're looking for someone who is practical, reliable and willing to work hard.Essential requirements:Current Construction Industry White CardCurrent driver's licencePrevious experience in construction, civil works, earthmoving or a similar hands-on industryPhysically fit and comfortable undertaking manual labourWillingness to work outdoors in varying conditionsAbility to follow instructions and work safelyAvailability for occasional Saturday and regional workHighly regarded but not essential:Excavator or other machinery operating experienceHeavy Rigid (HR) truck licenceExperience reading construction plans or engineering drawingsPrevious piling or foundation construction experienceWorking With Children CheckThe right attitude is just as important as experience.We're particularly interested in applicants who are:Reliable, punctual and hardworkingSelf-motivated and willing to take initiativeQuick learners with good mechanical aptitudeComfortable working as part of a small teamSafety conscious and attentive to detailWilling to get their hands dirty and help wherever neededInterested in developing new skills and taking on greater responsibilityTraining & Career ProgressionWe want to develop the right person, not just hire another labourer.You'll work alongside experienced piling operators and receive practical training in:Steel screw pile installationOperating specialised piling equipmentExcavator operation and machinery handlingReading engineering drawings and understanding site levelsPile set-out and installation proceduresSite safety, quality control and documentationPlanning and coordinating site activitiesDeveloping leadership and crew management skillsFor someone who demonstrates the right attitude, ability and commitment, there is a genuine opportunity to progress into a Leading Hand role, taking responsibility for projects and eventually supervising a piling crew.What We OfferCompetitive casual hourly rate, based on experienceOpportunities for regular ongoing workPredominantly Monday to FridayHands-on training in a specialised construction industryGenuine opportunity for career progression into a Leading Hand positionModern machinery and specialised piling equipmentVariety of residential, commercial and civil projectsWork throughout Melbourne and regional VictoriaSupportive team environmentOpportunity to develop valuable technical and machinery operating skillsImmediate Start AvailableIf you're a hardworking construction labourer or ground crew worker looking to learn new skills, gain experience with specialised equipment and build a career in the piling industry, we'd like to hear from you.Apply through SEEK with your resume and a brief summary of your construction or hands-on work experience.",
+      "id": "seek-95528380",
+      "seekUrl": "https://au.seek.com/job/95528380",
+      "title": "Piling Labourer / Ground Crew Assistant – Training & Career Progression",
+      "bootstrapJobId": "95528380",
+      "bootstrapTitle": "Piling Labourer / Ground Crew Assistant – Training & Career Progression",
+      "postedAge": "5d ago",
+      "count": 205,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T15:09:50.405Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 205
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "ASIC",
+          "evidenceExcerpt": ", tools and materialsMaintaining tools, equipment and machineryCompleting basic site documentation and installation recordsKeeping work areas clean, organ",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "Piling Labourer / Ground Crew Assistant – Training & Career Progression Looking for more than just another labouring job?",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "oin our installation team.This is a fantastic opportunity for someone with construction experience who wants to learn specialised skills, work with machinery and",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "civil works",
+          "evidenceExcerpt": "try White CardCurrent driver's licencePrevious experience in construction, civil works, earthmoving or a similar hands-on industryPhysically fit and comfortable",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "driverLicence",
+          "evidenceExcerpt": "ork hard.Essential requirements:Current Construction Industry White CardCurrent driver's licencePrevious experience in construction, civil works, earthmoving or a similar hands",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Harry the Hirer",
+      "location": "Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$33.50 – $35 per hour"
+      },
+      "listedAt": "2026-10-26T23:50:43.886Z",
+      "expiresAt": "2026-11-26T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "About Us Harry the Hirer has been the major supplier of Temporary infrastructure to Events, Exhibitions and General function and Party Hire for over 40 years. A family-owned business that prides itself on having the best people, we are looking for Motivated people to help us deliver equipment to 100’s of functions during the year.We believe that every successful event starts with the right team, and our team members play a vital role in delivering seamless experiences to our clients.As we continue to grow, we’re seeking motivated, energetic and well-presented customer service facing individuals to become an integral part of our General Hire delivery team.About the Role We're currently seeking experienced Labourers to work at various events around Melbourne. Our work will take you all over the city and greater Melbourne with the potential of interstate work and offers a great opportunity to join a dynamic culture at the heart of the event and exhibition industry.An integral part of keeping our business running smoothly your role will include the following duties:  Delivering, setting up & collection of hire stock from warehouse to siteOn-site installation, setting up & removal of hire stock for exhibitions and eventsLoading & Unloading trucksPanel system builds & exhibition stand upgradesBuild and Dismantling marqueesInstallation and removal of floor coveringsHarry the Hirer is a 24/7 business when required, therefore nights and weekend work is to be expected. Why Work with Us?Career Growth: Opportunities to grow professionally and learn new skills in the vibrant event industry.Team Spirit: Be part of a supportive team with regular team-building activities.Recognition: We value and reward hard work and creativity.Diversity and Inclusion: A workplace where everyone is welcome and valued.About You Along with your strong work ethic we expect that you'll have: MUST have a White CardForklift Licence preferred but NOT essentialBe strong, fit & healthy as there is manual handling involvedBe punctual & reliableBe able to work in a team environmentBe flexible with working hours, including weekend & public holidaysHow to apply If you're ready to take the next step in your career and think you have what it takes to join the Harry the Hirer team, please apply via SEEK today with a brief cover letter and up to date CV outlining your recent experience.Only successful applicants will be contacted.Learn MoreVisit our website www.harrythehirer.com.au",
+      "id": "seek-95509187",
+      "seekUrl": "https://au.seek.com/job/95509187",
+      "title": "Event Labourers",
+      "bootstrapJobId": "95509187",
+      "bootstrapTitle": "Event Labourers",
+      "postedAge": "5d ago",
+      "count": 224,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T15:09:53.144Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 224
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [],
+      "eligibilityMentions": [
+        {
+          "type": "experience",
+          "evidenceExcerpt": "rastructure to Events, Exhibitions and General function and Party Hire for over 40 years. A family-owned business that prides itself on having the best people, we are l",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "ASAP Labour Hire",
+      "location": "Lynbrook, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$38 – $45 per year"
+      },
+      "listedAt": "2026-10-27T06:15:01.936Z",
+      "expiresAt": "2026-11-26T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "Our client is a reputable builder of age care facilities across Melbourne - Bayside, South East and Eastern suburbs. On offer is a great opportunity to work with skilled tradespeople as a Building / Construction Labourer. You will be flexible and adaptable, supporting site teams with day-to-day construction duties across commercial projects.Key responsibilitiesGeneral construction labouring dutiesSite cleans and maintaining clean, safe work areasCaulking and concrete patching worksJack hammering and demolition tasksAssisting with equipment handling and material movementSupporting Dogman duties where requiredSite preparation and clean-up along with adhoc duties as per site requirementsAssisting skilled tradespeople and supervisorsFollowing all workplace health and safety proceduresYou will have the following;Previous experience as a Building/Construction LabourerExperience with site cleans, assembling, caulking, jack hammering, concrete patching and general construction tasks on completion of builds will be an advantageStrong physical fitness and the ability to perform manual labouring tasksGood attention to detail and the ability to follow instructions accuratelyA positive attitude and strong work ethicAbility to work well independently and within a team environmentA valid driver's licence and reliable transport to and from work sitesA strong commitment to safety on siteWhite Card, EWP ticket, Working at Heights, Electrical Spotters and Telehandler / Hoist Ticket highly regardedAbility to pass any required site inductions and comply with PPE requirements.About usASAP Labour Hire is a leading provider of construction labour services across the Melbourne. We take pride in our reputation for delivering quality staff for the right jobs, reliable service and exceptional outcomes for both clients and candidates. We are here to support you and are committed to ensuring that our client sites are worksafe.BenefitsCompetitive rates of payRegular casual work opportunities across multiple sitesA variety of construction projects across MelbourneFlexible work arrangementsOpportunities for ongoing training and developmentA team environment that values safety, reliability and hard work",
+      "id": "seek-95521562",
+      "seekUrl": "https://au.seek.com/job/95521562",
+      "title": "BUILDING / CONSTRUCTION LABOURERS – BAYSIDE AND SOUTH EASTERN SUBURBS",
+      "bootstrapJobId": "95521562",
+      "bootstrapTitle": "BUILDING / CONSTRUCTION LABOURERS – BAYSIDE AND SOUTH EASTERN SUBURBS",
+      "postedAge": "5d ago",
+      "count": 81,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:56.000Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 81
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": ".Key responsibilitiesGeneral construction labouring dutiesSite cleans and maintaining clean, safe work areasCaulking and concrete patching worksJack ham",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "BUILDING / CONSTRUCTION LABOURERS – BAYSIDE AND SOUTH EASTERN SUBURBS Our client is a reputable bu",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "driverLicence",
+          "evidenceExcerpt": "rk ethicAbility to work well independently and within a team environmentA valid driver's licence and reliable transport to and from work sitesA strong commitment to safety on s",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "experience",
+          "evidenceExcerpt": "all workplace health and safety proceduresYou will have the following;Previous experience as a Building/Construction LabourerExperience with site cleans, assembling, caulki",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Connectus Recruitment",
+      "location": "Geelong, South West Coast VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$36 - $40 p/hr + Allowances + Super + LeavePlus"
+      },
+      "listedAt": "2026-10-28T23:19:47.300Z",
+      "expiresAt": "2026-11-27T23:19:00.000Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Contract/Temp",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "Construction Labourers | Immediate Start | Geelong | Ongoing Work Available  Connectus Recruitment & Labour is looking for reliable, Construction Labourers for immediate start in Geelong. This is a fantastic opportunity for individuals who are physically fit, experienced, and eager to work in a supportive environment.What We Need from You:  Minimum 12 months on-site labouring experience A valid Construction Induction Card (White Card) Access to reliable transportation Experience using hand and power tools Physically fit and capable of manual labour Ability to follow safety protocols Working With Children's Check (advantageous)  What’s in it for You:  Competitive casual pay rates with the potential for overtime Weekly Pay – Get paid consistently every week! Opportunity to secure long-term roles for strong performers Multiple roles available for immediate start $36.00 - $40.00 p/hr + Allowances + Super + LeavePlus  If you're ready to jump into a rewarding role with great pay and flexible hours, we’d love to hear from you!To Apply:Fore more information contact Adem Vrbovac at:••••@connectus.com.au04•• ••• 677We look forward to receiving your application!#SCR-adem-vrbovac-1",
+      "id": "seek-95563758",
+      "seekUrl": "https://au.seek.com/job/95563758",
+      "title": "Construction Labourer",
+      "bootstrapJobId": "95563758",
+      "bootstrapTitle": "Construction Labourer",
+      "postedAge": "3d ago",
+      "count": 51,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:58.514Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 51
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "bourer Construction Labourers | Immediate Start | Geelong | Ongoing Work Available Connectus Recruitment & Labour is looking for reliable, Construction",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "Construction Labourer Construction Labourers | Immediate Start | Geelong | Ongoing Work",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": []
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Strategy One Human Resources",
+      "location": "Clyde North, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$35.2 - $36.66 p.h. + Weekly Pay"
+      },
+      "listedAt": "2026-10-28T00:32:37.444Z",
+      "expiresAt": "2026-11-27T00:32:35.000Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Contract/Temp",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "APPLY TODAY AND START TOMORROW!!If you are looking for a career in Civil Construction we are looking for people with or without experience for an immediate startOur client is dedicated to providing quality civil construction services for the residential, commercial, and industrial sectors, across Melbourne and Victoria and has been active in subdivisions, road reconstruction works for local Councils, residential developments and civil projects for over 21 years.Strategy1HR has several clients looking for Civil Construction labourers (no experience required) What's in it for you: Great hourly rate $36.66 + $26.29 per day travel allowanceFun and Supportive teamOngoing worktemp to perm role Reporting to the site Foremen/Leading Hand your duties will include:Labouring - Sweeping, digging, top soiling, site clean up, fencingPipe and conduit layingPit buildingUse of hand and power toolsYou MUST have a valid white card, drivers license and your own car to get to and from site If this sounds like you and your available to commence immediately please APPLY NOW",
+      "id": "seek-95535774",
+      "seekUrl": "https://au.seek.com/job/95535774",
+      "title": "Civil Labourers Required $36.66+ p/h + Travel Allowance ",
+      "bootstrapJobId": "95535774",
+      "bootstrapTitle": "Civil Labourers Required $36.66+ p/h + Travel Allowance ",
+      "postedAge": "4d ago",
+      "count": 137,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:10:00.679Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 137
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "nd your own car to get to and from site If this sounds like you and your available to commence immediately please APPLY NOW Labourers (Trades & Services",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "APPLY TODAY AND START TOMORROW!!If you are looking for a career in Civil Construction we are looking for people with or without experience for an immediate star",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "travel",
+          "evidenceExcerpt": "Civil Labourers Required $36.66+ p/h + Travel Allowance APPLY TODAY AND START TOMORROW!!If you are looking for a career in C",
+          "status": "requires manual required-vs-preferred review"
+        },
+        {
+          "type": "experience",
+          "evidenceExcerpt": "works for local Councils, residential developments and civil projects for over 21 years.Strategy1HR has several clients looking for Civil Construction labourers (no ex",
+          "status": "requires manual required-vs-preferred review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "WA Temporary Fencing Supplies",
+      "location": "Balcatta, Perth WA",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$35 – $40 per hour + super + bonus"
+      },
+      "listedAt": "2026-10-31T06:40:38.763Z",
+      "expiresAt": "2026-11-30T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "$35-40/hr + Super + Bonus - Labourer (Temporary Fence Installer)***Immediate Start***Located in Balcatta, Perth WA we are looking for general labourers who can join our fast growing temporary fencing installation team.Join a fun team you can learn from - be physically fit, reliable and bring a great attitude.Typical Hours: 6am - 2pm (Mon - Fri) - 40Hrs/week plus some weekend work at generous overtime rates.Tasks & Responsibilities:Delivery, installation and pick up of temporary fencesDriving, loading and unloading of vehicles and trailersSpeaking to customers and installing fencing in correct locationJob Requirements:White Card (Construction Induction Card)Your own reliable Transport to get to work in Balcatta for 6AMBe reliable, physically fit and pass drug and alcohol screeningA valid Drivers licenceBe punctual, trustworthy and hard workingDesirable:Current Forklift LicenceGeneral Labouring ExperienceTo apply, please send your name, phone number and details of your work history.",
+      "id": "seek-95616574",
+      "seekUrl": "https://au.seek.com/job/95616574",
+      "title": "Labourer  - Temporary Fence Installer",
+      "bootstrapJobId": "95616574",
+      "bootstrapTitle": "Labourer  - Temporary Fence Installer",
+      "postedAge": "1d ago",
+      "count": 66,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:10:03.439Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 66
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "ick up of temporary fencesDriving, loading and unloading of vehicles and trailersSpeaking to customers and installing fencing in correct locationJob Req",
+          "status": "mentioned; required vs preferred not classified"
+        },
+        {
+          "skill": "construction",
+          "evidenceExcerpt": "ers and installing fencing in correct locationJob Requirements:White Card (Construction Induction Card)Your own reliable Transport to get to work in Balcatta for",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": []
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Suncoast Waste Water Management",
+      "location": "Kunda Park, Sunshine Coast QLD",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$30 – $32 per hour"
+      },
+      "listedAt": "2026-10-27T05:33:42.899Z",
+      "expiresAt": "2026-11-26T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Other (Manufacturing, Transport & Logistics)"
+      ],
+      "descriptionText": "Due to expansion Suncoast Waste Water Management are a Sewerage Treatment Plant manufacturer with openings for exciting opportunities for the right candidates to immediately join our team as a Factory Labourer/process worker. Are you an enthusiastic person who is looking for the next opportunity to further develop your skills and be part of a growing and innovative company? Then apply immediately! You will be an integral part of our production team who are focused on the manufacturing of the company's high-quality products. The work provided consists of:Use of hand and power tools.Manufacturing work.A keen eye for detail.Manual handling.Immediate start What you'll get:Monday - Friday, early start and finish each day, no weekend work required.Great team working culture.Immediate start.Opportunities to develop skill set in other areas of production as well.Requirements:An eye for quality.Reliable.Hands on attitude and not afraid of hard labour.Solid work attitude.Drivers Licence.Understand the sense of urgency & deadlines.Proven ability to work in a fast-paced environment.If you believe you have the skills and attributes to join this dynamic environment, then we want to hear from YOU!",
+      "id": "seek-95520374",
+      "seekUrl": "https://au.seek.com/job/95520374",
+      "title": "Factory Labourers",
+      "bootstrapJobId": "95520374",
+      "bootstrapTitle": "Factory Labourers",
+      "postedAge": "5d ago",
+      "count": 80,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:10:06.416Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 80
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "nsists of:Use of hand and power tools.Manufacturing work.A keen eye for detail.Manual handling.Immediate start What you'll get:Monday - Friday, early st",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": []
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "MiniMovers Pty Ltd",
+      "location": "Brisbane QLD",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$35 – $50 per hour"
+      },
+      "listedAt": "2026-10-23T04:13:25.765Z",
+      "expiresAt": "2026-11-22T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "MiniMovers is a family-owned business who has been in the Removalist industry for over 40 Years. We have Fulltime & Casual Positions available with immediate starts. BENEFITS:We pay above the award rate. Monday - Friday: $35phSaturday, Sunday & Public Holidays: $50phMiniMovers will pay for all your Operator Training including a MR Licence. Breakfast is Supplied. SKILLS & EXPERIENCE:No experience necessary we train as you go. A manual car licence is essential. WHAT WE ARE LOOKING FROM YOU:Northgate DepotA good level of physical fitness and strength. To be honest, reliable and punctual. GO STRAIGHT TO: https://mmjobs.com.au and apply for our Northgate Depot.",
+      "id": "seek-95456115",
+      "seekUrl": "https://au.seek.com/job/95456115",
+      "title": "LABOURERS",
+      "bootstrapJobId": "95456115",
+      "bootstrapTitle": "LABOURERS",
+      "postedAge": "9d ago",
+      "count": 205,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T15:10:09.034Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 205
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights",
+      "discoveryUrl": "https://au.seek.com/labourer-jobs",
+      "sourceFile": "seek_labour_verified_batch30_2026-11-01.json",
+      "family": "productionLabour",
+      "familyEvidence": "explicit title wording",
+      "familyAssignment": "inferred; keyword/classification basis retained",
+      "skillMentions": [
+        {
+          "skill": "AI",
+          "evidenceExcerpt": "movalist industry for over 40 Years. We have Fulltime & Casual Positions available with immediate starts. BENEFITS:We pay above the award rate. Monday -",
+          "status": "mentioned; required vs preferred not classified"
+        }
+      ],
+      "eligibilityMentions": [
+        {
+          "type": "experience",
+          "evidenceExcerpt": "ers is a family-owned business who has been in the Removalist industry for over 40 Years. We have Fulltime & Casual Positions available with immediate starts. BENEFITS:",
           "status": "requires manual required-vs-preferred review"
         }
       ]

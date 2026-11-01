@@ -1,6 +1,6 @@
 # SEEK collection handoff for Luna Max
 
-**Collection complete:** 208 unique Australian job records with validated
+**Collection complete:** 223 unique Australian job records with validated
 numeric applicant counts are in `../data/seek_collection.json`; collection
 coverage and limits are in `../data/seek_collection_progress.md`.
 

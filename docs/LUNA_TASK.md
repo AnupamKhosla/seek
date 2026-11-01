@@ -1,11 +1,11 @@
 # SEEK 200-job collection: completed handoff
 
-**Collection status: complete.** `data/seek_collection.json` contains 208
-unique SEEK job IDs with validated numeric applicant counts. The user requested
-at least 200, so the capture finished eight records over target. Do not restart
-collection. The auditable source batches and search-page leads remain alongside
-the canonical file. See `data/seek_collection_progress.md` for coverage and
-limitations.
+**Collection status: complete.** `data/seek_collection.json` contains 223
+unique SEEK job IDs with validated numeric applicant counts. The original
+200-job target was exceeded, then 15 comparative listings were added (5 nursing
+and 10 labour). Do not restart collection. The auditable source batches and
+search-page leads remain alongside the canonical file. See
+`data/seek_collection_progress.md` for coverage and limitations.
 
 ## Start here
 
@@ -43,7 +43,7 @@ Do not count search cards or repeat captures as completed jobs.
    Add discovery URL and classifications derived from the advert with evidence.
 9. Save after every job; update `data/seek_collection_progress.md` after each
    batch of 10: unique successes, family/state totals, failures, next queue item.
-10. This collection is complete at 208 unique accepted jobs. If the user later
+10. This collection is complete at 223 unique accepted jobs. If the user later
     requests a refresh or a larger sample, start a new dated observation and
     preserve these original snapshots.
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 67,
+  "count": 72,
   "items": [
     {
       "id": "seek-95580165",
@@ -373,6 +373,36 @@
       "reason": "No valid numeric applicant count and corroborating visible band",
       "sourceFile": "seek_laravel_verified_batch21_2026-11-01.json",
       "failureIndex": 1
+    },
+    {
+      "id": "seek-95568324",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "failureIndex": 1
+    },
+    {
+      "id": "seek-95571038",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "failureIndex": 2
+    },
+    {
+      "id": "seek-95544124",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "failureIndex": 3
+    },
+    {
+      "id": "seek-95546010",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "failureIndex": 4
+    },
+    {
+      "id": "seek-95570149",
+      "reason": "No valid numeric applicant count and corroborating visible band",
+      "sourceFile": "seek_nursing_verified_batch29_2026-11-01.json",
+      "failureIndex": 5
     },
     {
       "id": "seek-95397618",

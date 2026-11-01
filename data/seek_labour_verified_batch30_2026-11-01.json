@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "searchUrl": "https://au.seek.com/labourer-jobs",
+  "batch": 30,
+  "items": [
+    {
+      "schemaVersion": 1,
+      "employer": "AH Fencing (VIC) Pty Ltd",
+      "location": "Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$35 – $45 per hour"
+      },
+      "listedAt": "2026-10-27T23:48:35.969Z",
+      "expiresAt": "2026-11-27T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "About AH FencingAH Fencing is an established commercial and industrial security fencing company operating across Victoria, Queensland, South Australia and New South Wales.Established by Matt and Adam in 2017, AH Fencing was built on the vision of creating a workplace where people are treated well, enjoy what they do and take pride in the work they deliver.With teams across multiple states and continued expansion across Australia, we're focused on bringing the right people into the business to support where we're heading.The way we work is driven by four core values:Own It. Find a Way. Never Settle. Lead From the Front.The RoleDue to continued project growth, we're looking for Fencers and experienced Construction Labourers to join our Melbourne team.You'll work within a crew of 2–3 team members across commercial and industrial projects throughout greater Melbourne, installing security fencing, gates and associated systems.This is a hands-on role working across active construction sites, with consistent full-time hours and ongoing work available.We're looking for people who are reliable, take pride in their work and want the opportunity to develop their skills and progress within the business.What You'll Be Doing• Installing commercial and industrial fencing systems and gates• Setting out and measuring fence lines• Working within a small crew to complete projects safely and efficiently• Operating hand and power tools• Loading, unloading and moving materials and equipment• Following plans, site requirements and direction from supervisors• Maintaining a clean and organised work area• Maintaining a high standard of safety and workmanshipWhat We're Looking ForWe're particularly interested in applicants with recent, relevant experience in fencing, construction, carpentry or another hands-on trade.Fencing experience is highly regarded; however, if you have solid construction experience, are comfortable working on active sites and are willing to learn, we'd still like to hear from you.You'll need:• Recent construction, fencing or trade experience• Construction White Card• Current driver's licence• Reliable transport• Confidence using hand and power tools• Ability to perform the physical requirements of the role• Reliability and punctuality• Ability to work well as part of a crew• Strong approach to safety and qualityExperience installing chainwire, palisade, Colorbond, timber fencing, gates or other security fencing systems will be highly regarded.What We Offer• Consistent full-time hours• Overtime opportunities• Ongoing work across commercial and industrial projects• Opportunities for progression based on performance and capabilityAs AH Fencing continues to expand across Australia, there will be opportunities for the right people to step up, take on more and progress within the business.Join Our TeamIf you're reliable, motivated, take pride in your work and think you'd be a good fit for the AH Fencing team, we'd like to hear from you.Apply now with your resume outlining your recent experience.",
+      "id": "seek-95534894",
+      "seekUrl": "https://au.seek.com/job/95534894",
+      "title": "Fencer or Labourer",
+      "bootstrapJobId": "95534894",
+      "bootstrapTitle": "Fencer or Labourer",
+      "postedAge": "4d ago",
+      "count": 134,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:45.779Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 134
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Relay Labour Hire Pty Ltd",
+      "location": "Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$37 – $40 per hour"
+      },
+      "listedAt": "2026-10-31T06:50:43.034Z",
+      "expiresAt": "2026-11-30T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "General Labourers, Trade Assistants, Skilled Labourers and SpottersMelbourne and surrounding suburbsAbove-award rates + super + applicable allowancesWeekly pay | Immediate and ongoing opportunitiesWe have immediate and ongoing opportunities available for:General Labourers / Trade AssistantsSkilled Construction LabourersSpottersWhat You'll ReceiveAbove-award hourly rates based on your role and experienceSuperannuation paid on topApplicable travel, meal and industry allowancesOvertime and penalty rates where applicableWeekly payOptional Early Pay accessDiscounts across major Australian retailersOngoing work with reputable construction companiesOpportunities for longer-term and permanent employmentWhat You'll NeedConstruction White CardRelevant construction experienceFull Australian work rightsA strong understanding of construction site safetyA reliable and punctual work ethicAbility to follow instructions and work effectively within a teamReliable transport is highly desirableRelevant tickets or competencies for specialised assignments, including spotter rolesTickets and Licences Highly RegardedThe following current tickets, licences and qualifications will be highly regarded:EWPWorking at HeightsForklift LicenceTelehandler TicketConfined Space EntryFirst Aid CertificateRelevant plant spotter competency or ticket, where requiredWhy Workers Choose Relay LabourWe connect reliable workers with consistent opportunities where safety comes first, workers are paid correctly and on time, and support is available throughout every assignment.You'll have a dedicated consultant who will keep you informed, support you throughout your placement and assist with any questions or workplace concerns.At Relay Labour, we want every worker to feel safe, respected and supported on site.When you succeed, we succeed.Apply now with an up-to-date resume and include your relevant experience, tickets, availability and preferred work locations.Suitable candidates will be contacted for a brief screening to discuss their experience, availability and suitability for current and upcoming opportunities.By applying, you consent to Relay Labour collecting and using your personal information for recruitment purposes in accordance with our Privacy Policy.",
+      "id": "seek-95616702",
+      "seekUrl": "https://au.seek.com/job/95616702",
+      "title": "Construction Labourers, Trade Assistants & Spotters",
+      "bootstrapJobId": "95616702",
+      "bootstrapTitle": "Construction Labourers, Trade Assistants & Spotters",
+      "postedAge": "1d ago",
+      "count": 103,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:48.013Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 103
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Piling Victoria Pty Ltd",
+      "location": "Carrum Downs, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$43 – $48 per hour"
+      },
+      "listedAt": "2026-10-27T10:48:20.025Z",
+      "expiresAt": "2026-11-26T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "Looking for more than just another labouring job?Pile Group is looking for a reliable, motivated and hardworking Piling Labourer / Ground Crew Assistant to join our installation team.This is a fantastic opportunity for someone with construction experience who wants to learn specialised skills, work with machinery and develop a long-term career in the piling industry.We're not just looking for someone to fill a position – we're looking for someone with the right attitude and potential to grow with our business.For the right applicant, we'll provide hands-on training in screw pile installation, machinery operation and site coordination, with the opportunity to progress into a Leading Hand position.About Pile GroupPile Group is an established Victorian piling business delivering end-to-end foundation solutions across residential, commercial and civil construction projects.With our own state-of-the-art manufacturing facility in Carrum Downs and experienced installation teams, we manufacture, supply and install steel screw piles throughout Victoria.About the RoleYou'll work alongside our experienced piling operators, assisting with the installation of steel screw piles and general site operations.This is a hands-on, physically active role involving machinery, equipment, site preparation and installation work.As you develop your skills and experience, you'll have the opportunity to take on additional responsibilities, including operating machinery, coordinating site activities and eventually assisting in leading a piling crew.Working arrangements:Casual employment with opportunities for regular ongoing workPredominantly Monday to FridayOccasional Saturday work when requiredSome regional projects requiring overnight stays away from homeWork across Melbourne and regional VictoriaWhat You'll Be DoingYour day-to-day responsibilities will include:Assisting operators with the installation of steel screw pilesPreparing and setting up equipment on construction sitesHandling and positioning steel piles and installation equipmentAssisting with pile set-out and site measurementsCutting steel piles using grinders and other equipmentAssisting with excavation, drilling and general site preparationLoading and unloading machinery, tools and materialsMaintaining tools, equipment and machineryCompleting basic site documentation and installation recordsKeeping work areas clean, organised and safeWorking closely with operators and other crew members to complete jobs efficientlyAs your experience grows, you'll receive training in more advanced piling operations and site responsibilities.What We're Looking ForWe're looking for someone who is practical, reliable and willing to work hard.Essential requirements:Current Construction Industry White CardCurrent driver's licencePrevious experience in construction, civil works, earthmoving or a similar hands-on industryPhysically fit and comfortable undertaking manual labourWillingness to work outdoors in varying conditionsAbility to follow instructions and work safelyAvailability for occasional Saturday and regional workHighly regarded but not essential:Excavator or other machinery operating experienceHeavy Rigid (HR) truck licenceExperience reading construction plans or engineering drawingsPrevious piling or foundation construction experienceWorking With Children CheckThe right attitude is just as important as experience.We're particularly interested in applicants who are:Reliable, punctual and hardworkingSelf-motivated and willing to take initiativeQuick learners with good mechanical aptitudeComfortable working as part of a small teamSafety conscious and attentive to detailWilling to get their hands dirty and help wherever neededInterested in developing new skills and taking on greater responsibilityTraining & Career ProgressionWe want to develop the right person, not just hire another labourer.You'll work alongside experienced piling operators and receive practical training in:Steel screw pile installationOperating specialised piling equipmentExcavator operation and machinery handlingReading engineering drawings and understanding site levelsPile set-out and installation proceduresSite safety, quality control and documentationPlanning and coordinating site activitiesDeveloping leadership and crew management skillsFor someone who demonstrates the right attitude, ability and commitment, there is a genuine opportunity to progress into a Leading Hand role, taking responsibility for projects and eventually supervising a piling crew.What We OfferCompetitive casual hourly rate, based on experienceOpportunities for regular ongoing workPredominantly Monday to FridayHands-on training in a specialised construction industryGenuine opportunity for career progression into a Leading Hand positionModern machinery and specialised piling equipmentVariety of residential, commercial and civil projectsWork throughout Melbourne and regional VictoriaSupportive team environmentOpportunity to develop valuable technical and machinery operating skillsImmediate Start AvailableIf you're a hardworking construction labourer or ground crew worker looking to learn new skills, gain experience with specialised equipment and build a career in the piling industry, we'd like to hear from you.Apply through SEEK with your resume and a brief summary of your construction or hands-on work experience.",
+      "id": "seek-95528380",
+      "seekUrl": "https://au.seek.com/job/95528380",
+      "title": "Piling Labourer / Ground Crew Assistant – Training & Career Progression",
+      "bootstrapJobId": "95528380",
+      "bootstrapTitle": "Piling Labourer / Ground Crew Assistant – Training & Career Progression",
+      "postedAge": "5d ago",
+      "count": 205,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T15:09:50.405Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 205
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Harry the Hirer",
+      "location": "Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$33.50 – $35 per hour"
+      },
+      "listedAt": "2026-10-26T23:50:43.886Z",
+      "expiresAt": "2026-11-26T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "About Us Harry the Hirer has been the major supplier of Temporary infrastructure to Events, Exhibitions and General function and Party Hire for over 40 years. A family-owned business that prides itself on having the best people, we are looking for Motivated people to help us deliver equipment to 100’s of functions during the year.We believe that every successful event starts with the right team, and our team members play a vital role in delivering seamless experiences to our clients.As we continue to grow, we’re seeking motivated, energetic and well-presented customer service facing individuals to become an integral part of our General Hire delivery team.About the Role We're currently seeking experienced Labourers to work at various events around Melbourne. Our work will take you all over the city and greater Melbourne with the potential of interstate work and offers a great opportunity to join a dynamic culture at the heart of the event and exhibition industry.An integral part of keeping our business running smoothly your role will include the following duties:  Delivering, setting up & collection of hire stock from warehouse to siteOn-site installation, setting up & removal of hire stock for exhibitions and eventsLoading & Unloading trucksPanel system builds & exhibition stand upgradesBuild and Dismantling marqueesInstallation and removal of floor coveringsHarry the Hirer is a 24/7 business when required, therefore nights and weekend work is to be expected. Why Work with Us?Career Growth: Opportunities to grow professionally and learn new skills in the vibrant event industry.Team Spirit: Be part of a supportive team with regular team-building activities.Recognition: We value and reward hard work and creativity.Diversity and Inclusion: A workplace where everyone is welcome and valued.About You Along with your strong work ethic we expect that you'll have: MUST have a White CardForklift Licence preferred but NOT essentialBe strong, fit & healthy as there is manual handling involvedBe punctual & reliableBe able to work in a team environmentBe flexible with working hours, including weekend & public holidaysHow to apply If you're ready to take the next step in your career and think you have what it takes to join the Harry the Hirer team, please apply via SEEK today with a brief cover letter and up to date CV outlining your recent experience.Only successful applicants will be contacted.Learn MoreVisit our website www.harrythehirer.com.au",
+      "id": "seek-95509187",
+      "seekUrl": "https://au.seek.com/job/95509187",
+      "title": "Event Labourers",
+      "bootstrapJobId": "95509187",
+      "bootstrapTitle": "Event Labourers",
+      "postedAge": "5d ago",
+      "count": 224,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T15:09:53.144Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 224
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "ASAP Labour Hire",
+      "location": "Lynbrook, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$38 – $45 per year"
+      },
+      "listedAt": "2026-10-27T06:15:01.936Z",
+      "expiresAt": "2026-11-26T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "Our client is a reputable builder of age care facilities across Melbourne - Bayside, South East and Eastern suburbs. On offer is a great opportunity to work with skilled tradespeople as a Building / Construction Labourer. You will be flexible and adaptable, supporting site teams with day-to-day construction duties across commercial projects.Key responsibilitiesGeneral construction labouring dutiesSite cleans and maintaining clean, safe work areasCaulking and concrete patching worksJack hammering and demolition tasksAssisting with equipment handling and material movementSupporting Dogman duties where requiredSite preparation and clean-up along with adhoc duties as per site requirementsAssisting skilled tradespeople and supervisorsFollowing all workplace health and safety proceduresYou will have the following;Previous experience as a Building/Construction LabourerExperience with site cleans, assembling, caulking, jack hammering, concrete patching and general construction tasks on completion of builds will be an advantageStrong physical fitness and the ability to perform manual labouring tasksGood attention to detail and the ability to follow instructions accuratelyA positive attitude and strong work ethicAbility to work well independently and within a team environmentA valid driver's licence and reliable transport to and from work sitesA strong commitment to safety on siteWhite Card, EWP ticket, Working at Heights, Electrical Spotters and Telehandler / Hoist Ticket highly regardedAbility to pass any required site inductions and comply with PPE requirements.About usASAP Labour Hire is a leading provider of construction labour services across the Melbourne. We take pride in our reputation for delivering quality staff for the right jobs, reliable service and exceptional outcomes for both clients and candidates. We are here to support you and are committed to ensuring that our client sites are worksafe.BenefitsCompetitive rates of payRegular casual work opportunities across multiple sitesA variety of construction projects across MelbourneFlexible work arrangementsOpportunities for ongoing training and developmentA team environment that values safety, reliability and hard work",
+      "id": "seek-95521562",
+      "seekUrl": "https://au.seek.com/job/95521562",
+      "title": "BUILDING / CONSTRUCTION LABOURERS – BAYSIDE AND SOUTH EASTERN SUBURBS",
+      "bootstrapJobId": "95521562",
+      "bootstrapTitle": "BUILDING / CONSTRUCTION LABOURERS – BAYSIDE AND SOUTH EASTERN SUBURBS",
+      "postedAge": "5d ago",
+      "count": 81,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:56.000Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 81
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Connectus Recruitment",
+      "location": "Geelong, South West Coast VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$36 - $40 p/hr + Allowances + Super + LeavePlus"
+      },
+      "listedAt": "2026-10-28T23:19:47.300Z",
+      "expiresAt": "2026-11-27T23:19:00.000Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Contract/Temp",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "Construction Labourers | Immediate Start | Geelong | Ongoing Work Available  Connectus Recruitment & Labour is looking for reliable, Construction Labourers for immediate start in Geelong. This is a fantastic opportunity for individuals who are physically fit, experienced, and eager to work in a supportive environment.What We Need from You:  Minimum 12 months on-site labouring experience A valid Construction Induction Card (White Card) Access to reliable transportation Experience using hand and power tools Physically fit and capable of manual labour Ability to follow safety protocols Working With Children's Check (advantageous)  What’s in it for You:  Competitive casual pay rates with the potential for overtime Weekly Pay – Get paid consistently every week! Opportunity to secure long-term roles for strong performers Multiple roles available for immediate start $36.00 - $40.00 p/hr + Allowances + Super + LeavePlus  If you're ready to jump into a rewarding role with great pay and flexible hours, we’d love to hear from you!To Apply:Fore more information contact Adem Vrbovac at:••••@connectus.com.au04•• ••• 677We look forward to receiving your application!#SCR-adem-vrbovac-1",
+      "id": "seek-95563758",
+      "seekUrl": "https://au.seek.com/job/95563758",
+      "title": "Construction Labourer",
+      "bootstrapJobId": "95563758",
+      "bootstrapTitle": "Construction Labourer",
+      "postedAge": "3d ago",
+      "count": 51,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:09:58.514Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 51
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Strategy One Human Resources",
+      "location": "Clyde North, Melbourne VIC",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$35.2 - $36.66 p.h. + Weekly Pay"
+      },
+      "listedAt": "2026-10-28T00:32:37.444Z",
+      "expiresAt": "2026-11-27T00:32:35.000Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Contract/Temp",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "APPLY TODAY AND START TOMORROW!!If you are looking for a career in Civil Construction we are looking for people with or without experience for an immediate startOur client is dedicated to providing quality civil construction services for the residential, commercial, and industrial sectors, across Melbourne and Victoria and has been active in subdivisions, road reconstruction works for local Councils, residential developments and civil projects for over 21 years.Strategy1HR has several clients looking for Civil Construction labourers (no experience required) What's in it for you: Great hourly rate $36.66 + $26.29 per day travel allowanceFun and Supportive teamOngoing worktemp to perm role Reporting to the site Foremen/Leading Hand your duties will include:Labouring - Sweeping, digging, top soiling, site clean up, fencingPipe and conduit layingPit buildingUse of hand and power toolsYou MUST have a valid white card, drivers license and your own car to get to and from site If this sounds like you and your available to commence immediately please APPLY NOW",
+      "id": "seek-95535774",
+      "seekUrl": "https://au.seek.com/job/95535774",
+      "title": "Civil Labourers Required $36.66+ p/h + Travel Allowance ",
+      "bootstrapJobId": "95535774",
+      "bootstrapTitle": "Civil Labourers Required $36.66+ p/h + Travel Allowance ",
+      "postedAge": "4d ago",
+      "count": 137,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:10:00.679Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 137
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "WA Temporary Fencing Supplies",
+      "location": "Balcatta, Perth WA",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$35 – $40 per hour + super + bonus"
+      },
+      "listedAt": "2026-10-31T06:40:38.763Z",
+      "expiresAt": "2026-11-30T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Casual/Vacation",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "$35-40/hr + Super + Bonus - Labourer (Temporary Fence Installer)***Immediate Start***Located in Balcatta, Perth WA we are looking for general labourers who can join our fast growing temporary fencing installation team.Join a fun team you can learn from - be physically fit, reliable and bring a great attitude.Typical Hours: 6am - 2pm (Mon - Fri) - 40Hrs/week plus some weekend work at generous overtime rates.Tasks & Responsibilities:Delivery, installation and pick up of temporary fencesDriving, loading and unloading of vehicles and trailersSpeaking to customers and installing fencing in correct locationJob Requirements:White Card (Construction Induction Card)Your own reliable Transport to get to work in Balcatta for 6AMBe reliable, physically fit and pass drug and alcohol screeningA valid Drivers licenceBe punctual, trustworthy and hard workingDesirable:Current Forklift LicenceGeneral Labouring ExperienceTo apply, please send your name, phone number and details of your work history.",
+      "id": "seek-95616574",
+      "seekUrl": "https://au.seek.com/job/95616574",
+      "title": "Labourer  - Temporary Fence Installer",
+      "bootstrapJobId": "95616574",
+      "bootstrapTitle": "Labourer  - Temporary Fence Installer",
+      "postedAge": "1d ago",
+      "count": 66,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:10:03.439Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 66
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "Suncoast Waste Water Management",
+      "location": "Kunda Park, Sunshine Coast QLD",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$30 – $32 per hour"
+      },
+      "listedAt": "2026-10-27T05:33:42.899Z",
+      "expiresAt": "2026-11-26T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Other (Manufacturing, Transport & Logistics)"
+      ],
+      "descriptionText": "Due to expansion Suncoast Waste Water Management are a Sewerage Treatment Plant manufacturer with openings for exciting opportunities for the right candidates to immediately join our team as a Factory Labourer/process worker. Are you an enthusiastic person who is looking for the next opportunity to further develop your skills and be part of a growing and innovative company? Then apply immediately! You will be an integral part of our production team who are focused on the manufacturing of the company's high-quality products. The work provided consists of:Use of hand and power tools.Manufacturing work.A keen eye for detail.Manual handling.Immediate start What you'll get:Monday - Friday, early start and finish each day, no weekend work required.Great team working culture.Immediate start.Opportunities to develop skill set in other areas of production as well.Requirements:An eye for quality.Reliable.Hands on attitude and not afraid of hard labour.Solid work attitude.Drivers Licence.Understand the sense of urgency & deadlines.Proven ability to work in a fast-paced environment.If you believe you have the skills and attributes to join this dynamic environment, then we want to hear from YOU!",
+      "id": "seek-95520374",
+      "seekUrl": "https://au.seek.com/job/95520374",
+      "title": "Factory Labourers",
+      "bootstrapJobId": "95520374",
+      "bootstrapTitle": "Factory Labourers",
+      "postedAge": "5d ago",
+      "count": 80,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T15:10:06.416Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 80
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "schemaVersion": 1,
+      "employer": "MiniMovers Pty Ltd",
+      "location": "Brisbane QLD",
+      "salary": {
+        "__typename": "JobSalary",
+        "currencyLabel": null,
+        "label": "$35 – $50 per hour"
+      },
+      "listedAt": "2026-10-23T04:13:25.765Z",
+      "expiresAt": "2026-11-22T12:59:59.999Z",
+      "status": "Active",
+      "active": true,
+      "workType": "Full time",
+      "classifications": [
+        "Labourers (Trades & Services)"
+      ],
+      "descriptionText": "MiniMovers is a family-owned business who has been in the Removalist industry for over 40 Years. We have Fulltime & Casual Positions available with immediate starts. BENEFITS:We pay above the award rate. Monday - Friday: $35phSaturday, Sunday & Public Holidays: $50phMiniMovers will pay for all your Operator Training including a MR Licence. Breakfast is Supplied. SKILLS & EXPERIENCE:No experience necessary we train as you go. A manual car licence is essential. WHAT WE ARE LOOKING FROM YOU:Northgate DepotA good level of physical fitness and strength. To be honest, reliable and punctual. GO STRAIGHT TO: https://mmjobs.com.au and apply for our Northgate Depot.",
+      "id": "seek-95456115",
+      "seekUrl": "https://au.seek.com/job/95456115",
+      "title": "LABOURERS",
+      "bootstrapJobId": "95456115",
+      "bootstrapTitle": "LABOURERS",
+      "postedAge": "9d ago",
+      "count": 205,
+      "volumeLabel": "High application volume",
+      "visibleVolume": "High application volume",
+      "checkedAt": "2026-11-01T15:10:09.034Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "High application volume",
+        "count": 205
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    }
+  ],
+  "failures": []
+}

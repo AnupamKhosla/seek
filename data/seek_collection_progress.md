@@ -1,29 +1,30 @@
 # SEEK 200-job collection progress
 
-**Target status:** reached — 208 unique jobs with validated numeric applicant counts (target 200).
+**Target status:** reached — 223 unique jobs with validated numeric applicant counts (target 200).
 **Capture date:** 1 November 2026 (UTC timestamps retained per record).
 **Refreshes:** 4 of the initial 5 IDs were rechecked; refreshes are not counted as new jobs. The original capture file is preserved.
-**Unresolved attempted pages without a valid count/band:** 67 failure records. The original batches preserve retry history; these are not included in the accepted total.
-**Distinct discovered leads still without a verified count:** 115 IDs; search-card leads are not count successes.
-**Advert status:** {'True': 208} (string keys: true/false/None). Median reported applicant count: 83.5.
-**SEEK volume bands:** {'Medium application volume': 107, 'High application volume': 73, 'Low application volume': 28}.
+**Unresolved attempted pages without a valid count/band:** 72 failure records. The original batches preserve retry history; these are not included in the accepted total.
+**Distinct discovered leads still without a verified count:** 164 IDs; search-card leads are not count successes.
+**Advert status:** {'True': 223} (string keys: true/false/None). Median reported applicant count: 84.
+**SEEK volume bands:** {'Medium application volume': 118, 'High application volume': 76, 'Low application volume': 29}.
 
 ## Family coverage
 
 - `engineeringEce`: 35
-- `productionLabour`: 8
+- `healthNursing`: 5
+- `productionLabour`: 18
 - `softwareIt`: 130
 - `tradesFieldService`: 35
 
 ## State coverage
 
 - `ACT`: 11
-- `NSW`: 45
-- `QLD`: 32
+- `NSW`: 46
+- `QLD`: 35
 - `SA`: 9
 - `TAS`: 1
-- `VIC`: 89
-- `WA`: 21
+- `VIC`: 99
+- `WA`: 22
 
 ## API finding
 
