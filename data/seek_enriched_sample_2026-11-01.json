@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "employer": "Halcyon Knights Pty Ltd",
+  "location": "Melbourne VIC",
+  "salary": null,
+  "listedAt": "2026-10-15T02:27:21.916Z",
+  "expiresAt": "2026-11-14T02:27:00.000Z",
+  "status": "Active",
+  "active": true,
+  "workType": "Full time",
+  "classifications": [
+    "Engineering - Software (Information & Communication Technology)"
+  ],
+  "descriptionText": "Senior Embedded Software Engineer – C/C++ | Linux | MedTech    An innovative, venture-backed Australian MedTech company is developing next-generation monitoring technology designed to improve clinical decision-making and patient outcomes during childbirth.    Bringing together specialists across software, hardware, electronics, clinical research and data science, the business is continuing to develop and advance its innovative medical technology.    They are now looking for a Software Engineer to join their multidisciplinary engineering team.    The Opportunity    This is a hands-on engineering role working across embedded software, hardware and regulated medical-device development.    You will design, develop and test reliable software using C/C++ within Linux and embedded environments. Working alongside firmware, hardware, clinical and regulatory specialists, you will support the development and integration of a complex connected medical device.    What You’ll Be Doing     Designing and developing embedded software using C/C++. Working across Linux, RTOS and embedded-device environments. Integrating software with hardware and connected devices. Supporting BLE, NFC and other device communication workflows. Developing unit, integration and system-level tests. Debugging complex software, hardware and connectivity issues. Supporting secure OTA updates, rollback and recovery. Producing documentation and traceability for a regulated medical-device environment. Contributing to software verification and validation activities.     What We’re Looking For     Strong commercial C/C++ development experience. Experience working with Linux and embedded systems. Experience integrating software with hardware or connected devices. Knowledge of communication protocols such as BLE, NFC, I2C, SPI or UART. Experience within MedTech, embedded systems or another regulated or safety-critical environment. Experience with IEC 62304, ISO 13485, IEC 60601, Qt/QML, RTOS or secure OTA updates would be advantageous but is not essential.     Next steps    For more information and/or to be considered, apply now!",
+  "id": "seek-95279553",
+  "seekUrl": "https://au.seek.com/job/95279553",
+  "title": "Embedded Software Engineer",
+  "bootstrapJobId": "95279553",
+  "bootstrapTitle": "Embedded Software Engineer",
+  "postedAge": "17d ago",
+  "count": 132,
+  "volumeLabel": "Medium application volume",
+  "visibleVolume": "Medium application volume",
+  "checkedAt": "2026-11-01T14:45:16.187Z",
+  "evidence": {
+    "__typename": "ApplicantCount",
+    "volumeLabel": "Medium application volume",
+    "count": 132
+  },
+  "jobDataKeys": [
+    "__typename",
+    "insights",
+    "learningInsights",
+    "gfjInfo",
+    "workArrangements",
+    "seoInfo",
+    "job",
+    "companyProfile",
+    "companySearchUrl",
+    "companyTags",
+    "restrictedApplication",
+    "sourcr",
+    "salaryMatch"
+  ],
+  "valid": true,
+  "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+}

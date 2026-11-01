@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "source": "Five loaded-page verification observations",
+  "checkedAt": "2026-11-01T14:34:39.795Z",
+  "items": [
+    {
+      "id": "seek-95509820",
+      "seekUrl": "https://au.seek.com/job/95509820",
+      "title": "Embedded Software Engineer",
+      "postedAge": "5d ago",
+      "count": 61,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T14:34:04.800Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 61
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "id": "seek-95608600",
+      "seekUrl": "https://au.seek.com/job/95608600",
+      "title": "Hardware Engineer",
+      "postedAge": "2d ago",
+      "count": 26,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T14:34:14.766Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 26
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "id": "seek-95603529",
+      "seekUrl": "https://au.seek.com/job/95603529",
+      "title": "Security Technician – Electronic Security",
+      "postedAge": "2d ago",
+      "count": 4,
+      "volumeLabel": "Low application volume",
+      "visibleVolume": "Low application volume",
+      "checkedAt": "2026-11-01T14:34:20.124Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Low application volume",
+        "count": 4
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "id": "seek-95598420",
+      "seekUrl": "https://au.seek.com/job/95598420",
+      "title": "Senior Mobile Engineer - React Native",
+      "postedAge": "2d ago",
+      "count": 18,
+      "volumeLabel": "Low application volume",
+      "visibleVolume": "Low application volume",
+      "checkedAt": "2026-11-01T14:34:25.485Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Low application volume",
+        "count": 18
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    },
+    {
+      "id": "seek-95279553",
+      "seekUrl": "https://au.seek.com/job/95279553",
+      "title": "Embedded Software Engineer",
+      "postedAge": "17d ago",
+      "count": 132,
+      "volumeLabel": "Medium application volume",
+      "visibleVolume": "Medium application volume",
+      "checkedAt": "2026-11-01T14:34:39.795Z",
+      "evidence": {
+        "__typename": "ApplicantCount",
+        "volumeLabel": "Medium application volume",
+        "count": 132
+      },
+      "jobDataKeys": [
+        "__typename",
+        "insights",
+        "learningInsights",
+        "gfjInfo",
+        "workArrangements",
+        "seoInfo",
+        "job",
+        "companyProfile",
+        "companySearchUrl",
+        "companyTags",
+        "restrictedApplication",
+        "sourcr",
+        "salaryMatch"
+      ],
+      "valid": true,
+      "source": "inline window.SEEK_REDUX_DATA assignment → jobdetails.result.insights"
+    }
+  ]
+}
