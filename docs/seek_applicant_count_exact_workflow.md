@@ -126,13 +126,15 @@ applicants. Counts may change after these timestamps. Old seed values are dated
 
 ## Dashboard integration boundary
 
-`data/seek_collection.json` now holds the 223-record collection and
-`seek-job-shortlist.md` is its human-readable view. The existing dashboard
-importer updates known IDs only; it does not create all 223 cards. The research
-dataset remains separate from dashboard state. Implement a validated new-listing
-import or load a checked-in JSON asset before claiming these records appear in
-the app. Keep previous snapshots. The initial five and later refreshes are
-preserved separately for provenance.
+`data/seek_collection.json` holds the 223-record collection and
+`seek-job-shortlist.md` is its human-readable view. The Flutter dashboard now
+loads the collection from that JSON asset at startup. To include new records,
+add valid batch JSON files and run `python3 scripts/build_seek_collection.py`.
+The builder also updates the served web asset if a build exists, so use the
+dashboard reload button or reload the browser tab; no Dart rebuild is needed
+for data-only updates. The refresh importer overlays saved count snapshots for
+IDs in the loaded collection; it does not add new IDs. Keep previous snapshots.
+The initial five and later refreshes are preserved separately for provenance.
 
 The dataset builder is `scripts/build_seek_collection.py`. It rebuilds the
 canonical JSON, failure ledger, progress report and shortlist from the saved

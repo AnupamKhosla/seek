@@ -34,6 +34,7 @@ class _DashboardPageState extends State<DashboardPage> {
   _JobSort _sort = _JobSort.lowestPace;
   bool _onlyReportedCounts = false;
   bool _hideClosed = true;
+  bool _reloadingJobs = false;
 
   @override
   void dispose() {
@@ -152,6 +153,17 @@ class _DashboardPageState extends State<DashboardPage> {
           ],
         ),
         actions: [
+          IconButton(
+            tooltip: 'Reload jobs from the bundled SEEK JSON',
+            onPressed: _reloadingJobs ? null : _reloadJobDataset,
+            icon: _reloadingJobs
+                ? const SizedBox(
+                    width: 18,
+                    height: 18,
+                    child: CircularProgressIndicator(strokeWidth: 2),
+                  )
+                : const Icon(Icons.dataset_outlined),
+          ),
           IconButton(
             tooltip: 'Refresh SEEK snapshots',
             onPressed: _showRefreshGuide,
@@ -565,6 +577,24 @@ class _DashboardPageState extends State<DashboardPage> {
         onApplied: () => setState(() {}),
       ),
     );
+  }
+
+  Future<void> _reloadJobDataset() async {
+    setState(() => _reloadingJobs = true);
+    try {
+      final count = await widget.repository.reloadDataset();
+      if (!mounted) return;
+      setState(() => _reloadingJobs = false);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Loaded $count jobs from the local dataset.')),
+      );
+    } catch (error) {
+      if (!mounted) return;
+      setState(() => _reloadingJobs = false);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Could not reload the SEEK dataset: $error')),
+      );
+    }
   }
 
   Future<void> _openJob(JobPosting job) async {

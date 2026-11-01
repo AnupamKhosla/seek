@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../features/opportunities/data/sample_job_repository.dart';
+import '../features/opportunities/data/seek_job_repository.dart';
 import '../features/opportunities/presentation/dashboard_page.dart';
 import 'job_market_theme.dart';
 
@@ -15,7 +15,7 @@ class JobMarketApp extends StatefulWidget {
 class _JobMarketAppState extends State<JobMarketApp> {
   static const _themeKey = 'opportunity_radar_theme_mode';
 
-  final _repository = SampleJobRepository();
+  final _repository = SeekJobRepository();
   final _preferences = SharedPreferencesAsync();
   late final Future<void> _startup = _loadLocalData();
   ThemeMode _themeMode = ThemeMode.system;
@@ -57,6 +57,9 @@ class _JobMarketAppState extends State<JobMarketApp> {
           if (snapshot.connectionState != ConnectionState.done) {
             return const _StartupScreen();
           }
+          if (snapshot.hasError) {
+            return _StartupErrorScreen(message: '${snapshot.error}');
+          }
           return DashboardPage(
             repository: _repository,
             themeMode: _themeMode,
@@ -83,10 +86,54 @@ class _StartupScreen extends StatelessWidget {
             ),
             const SizedBox(height: 16),
             Text(
-              'Loading your saved SEEK snapshots…',
+              'Loading SEEK jobs and saved snapshots…',
               style: Theme.of(context).textTheme.bodyMedium,
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+class _StartupErrorScreen extends StatelessWidget {
+  const _StartupErrorScreen({required this.message});
+
+  final String message;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Scaffold(
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 560),
+          child: Padding(
+            padding: const EdgeInsets.all(24),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(
+                  Icons.dataset_outlined,
+                  size: 44,
+                  color: theme.colorScheme.error,
+                ),
+                const SizedBox(height: 16),
+                Text(
+                  'Could not load the SEEK dataset',
+                  style: theme.textTheme.titleLarge,
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: 8),
+                SelectableText(message, textAlign: TextAlign.center),
+                const SizedBox(height: 12),
+                const Text(
+                  'Check that data/seek_collection.json is included as a Flutter asset, then rebuild the web app.',
+                  textAlign: TextAlign.center,
+                ),
+              ],
+            ),
+          ),
         ),
       ),
     );

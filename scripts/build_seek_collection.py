@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import statistics
 from collections import Counter
 from pathlib import Path
@@ -13,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 CANONICAL = DATA / "seek_collection.json"
+WEB_ASSET = ROOT / "build" / "web" / "assets" / "data" / "seek_collection.json"
 FAILURE_FILE = DATA / "seek_collection_failures.json"
 PROGRESS_FILE = DATA / "seek_collection_progress.md"
 SHORTLIST = ROOT / "seek-job-shortlist.md"
@@ -161,6 +163,10 @@ def main() -> None:
         "items": records,
     }
     CANONICAL.write_text(json.dumps(canonical, ensure_ascii=False, indent=2) + "\n")
+    # For data-only refreshes, the running local release server can serve the
+    # updated collection asset without rebuilding the Dart application.
+    if WEB_ASSET.parent.is_dir():
+        shutil.copyfile(CANONICAL, WEB_ASSET)
     FAILURE_FILE.write_text(json.dumps({"schemaVersion": 1, "count": len(unresolved), "items": unresolved}, ensure_ascii=False, indent=2) + "\n")
 
     family_counts = Counter(item["family"] for item in records)
@@ -218,7 +224,8 @@ def main() -> None:
             esc(item.get("family")), esc(item.get("postedAge")), esc(item.get("checkedAt")),
         ]) + " |")
     SHORTLIST.write_text("\n".join(shortlist) + "\n")
-    print(f"Built {len(records)} unique records; {len(unresolved)} unresolved failures; {len(uncounted_leads)} uncounted leads.")
+    asset_note = f" Updated {WEB_ASSET.relative_to(ROOT)}." if WEB_ASSET.is_file() else ""
+    print(f"Built {len(records)} unique records; {len(unresolved)} unresolved failures; {len(uncounted_leads)} uncounted leads.{asset_note}")
 
 
 if __name__ == "__main__":

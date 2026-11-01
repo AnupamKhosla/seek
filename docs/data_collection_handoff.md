@@ -24,15 +24,18 @@ time and total results shown so the sampling limits are visible.
 ## Where the app keeps data
 
 - `lib/features/opportunities/domain/job_posting.dart`: models and classifications.
-- `lib/features/opportunities/data/sample_job_repository.dart`: seeded listings
-  and persisted refresh history. Add verified new listings here using the
-  existing model, with an individual capture timestamp.
+- `lib/features/opportunities/data/seek_job_repository.dart`: bundled JSON
+  dataset source, repository interface implementation, and persisted refresh
+  history.
 - `lib/features/opportunities/data/seek_refresh_bookmarklet.dart`: browser
   collector for count snapshots of already tracked jobs.
 - `seek-job-shortlist.md`: human-readable sources and findings.
 
-The dashboard import currently updates existing IDs only. It does not add new
-listings, so importing a new ID alone will not make a new card appear.
+The dashboard now loads `data/seek_collection.json` at startup. Add new batch
+records and run `python3 scripts/build_seek_collection.py`; the builder also
+updates the served JSON asset when a web build exists. Use the dashboard reload
+button to fetch new data without rebuilding Dart code. The snapshot importer
+still overlays refreshes for IDs already in the loaded collection.
 
 ## Capture rules
 

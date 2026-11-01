@@ -53,8 +53,8 @@ lib/
   app/                         app shell and theme
   features/opportunities/
     domain/job_posting.dart    job, requirement, and snapshot models
-    data/sample_job_repository.dart
-                               dated local seed records
+    data/seek_job_repository.dart
+                               JSON dataset source plus persisted snapshots
     presentation/
       dashboard_page.dart      search, filters, sort, summary, link opening
       widgets/                 listing cards and count badges
@@ -62,7 +62,7 @@ docs/
   job_market_dashboard_research.md
 ```
 
-`JobRepository` separates the dashboard from its data source. `CompetitionSnapshot` represents one ad's reported count and source timestamp. `SkillMarketSnapshot` represents a separate aggregate for a skill, location and period. Keeping those models separate prevents a page-level count from silently becoming a labour-market statistic. A later repository can load a permitted feed or local import without changing the card/filter model.
+`JobRepository` separates the dashboard from its storage. `JobDatasetSource` loads the canonical JSON; a database source can implement the same interface later. `CompetitionSnapshot` represents one advert's reported count and source timestamp. `SkillMarketSnapshot` represents a separate aggregate for a skill, location and period. Keeping those models separate prevents a page-level count from silently becoming a labour-market statistic.
 
 Current dashboard functions are: cross-family search; family, Australian region, seniority and eligibility filters; a count-present filter; applicant count and estimated pace sorting; requirement and background tags; per-listing count/band/date; light/dark theme selection; a visible interactive web scrollbar; and opening the source listing in the browser. Missing counts stay null and sort after numeric values. Imported refreshes and theme preference persist locally in the browser.
 

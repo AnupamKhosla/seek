@@ -112,19 +112,29 @@ pause between sequential page visits. Respect any 403/429 or persistent
 challenge; do not automate challenges, rotate identities, or issue bulk API
 calls.
 
-## Dashboard integration still outstanding
+## Dashboard data flow
 
-The current `SampleJobRepository` has 35 static seed jobs. The existing refresh
-dialog/importer updates known IDs only; it does not add new jobs. Implement a
-validated new-listing JSON import (or load a checked-in JSON asset) so newly
-collected records actually appear. Preserve compatibility with snapshot imports
-and preserve history. Prefer exact listedAt over rounded age when available.
-Do not overwrite an existing precise posting time using a rounded label.
+The Flutter dashboard now loads `data/seek_collection.json` through
+`AssetSeekJobDatasetSource`, a `JobDatasetSource` implementation behind the
+existing `JobRepository` abstraction. The local reload button rereads the
+bundled dataset and reapplies locally saved count refreshes. The builder script
+uses timestamped batch files as inputs and regenerates the canonical JSON.
 
-The current `JobPosting` model already has family, region, skills, seniority and
-requirements with evidence/status, plus snapshots. Missing fields that should
-be retained in a collection record include exact listedAt/expiresAt, work type,
-description, discovery scope, duplicate grouping and extraction validity.
+To include new records, save valid observations in a `data/seek_*.json` batch
+file and run `python3 scripts/build_seek_collection.py`. The builder regenerates
+the canonical JSON and, when a web build exists, replaces the served asset at
+`build/web/assets/data/seek_collection.json`. Press the dashboard reload-data
+button to fetch it immediately; no Flutter rebuild is needed for data-only
+updates. Rebuild for Dart/UI changes or the first web build. Adding a database
+later means implementing `JobDatasetSource`; dashboard widgets remain
+independent of storage. Saved count refreshes still overlay known IDs and
+preserve their history; the JSON source is how new IDs enter the app.
+
+The canonical collection retains exact listedAt/expiresAt, work type,
+descriptions, discovery scope, skill excerpts, eligibility mentions and
+extraction evidence. The `JobPosting` view maps skill mentions to display tags
+and flags eligibility mentions as “verify advert”; it does not treat them as
+mandatory. Family tags are inferred and may need review.
 
 Add a skills overview based on the design in `skill_market_metric_design.md`.
 Show sample size, count coverage, freshness, applicant pace and eligibility
@@ -134,7 +144,7 @@ Fortis is documented in `jobs/fortis-security-technician-melbourne.md`.
 ## Completion report
 
 Report actual accepted unique count and the paths to saved data, state/family
-coverage, missing/failed counts and the dashboard integration status. Do not
+coverage, missing/failed counts and the dashboard data-source status. Do not
 claim all records are live or that application totals equal unique people.
 Do not start paid services, contact employers, submit applications or publish
 the research publicly as part of this collection task.

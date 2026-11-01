@@ -393,6 +393,7 @@ String formatPostedAge(Duration age) {
 abstract interface class JobRepository {
   List<JobPosting> getJobs();
   Future<void> loadSavedRefreshes();
+  Future<int> reloadDataset();
   Future<int> importRefreshJson(String json);
 }
 
