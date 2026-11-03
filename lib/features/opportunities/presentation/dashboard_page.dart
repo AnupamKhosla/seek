@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -35,6 +37,54 @@ class _DashboardPageState extends State<DashboardPage> {
   bool _onlyReportedCounts = false;
   bool _hideClosed = true;
   bool _reloadingJobs = false;
+  bool _payShownOnly = false;
+  int? _maxApplicants;
+  int? _postedWithinDays;
+  bool _showBackToTop = false;
+  int _page = 0;
+  int _pageSize = 25;
+  String? _lastFilterKey;
+  final _resultsKey = GlobalKey();
+
+  static const _pageSizes = [25, 50, 100];
+
+  static const _applicantLimits = [10, 25, 50, 100];
+  static const _postedWindows = [1, 3, 7, 14, 30];
+
+  @override
+  void initState() {
+    super.initState();
+    _scrollController.addListener(() {
+      final show =
+          _scrollController.hasClients && _scrollController.offset > 900;
+      if (show != _showBackToTop) setState(() => _showBackToTop = show);
+    });
+  }
+
+  bool get _anyFilterActive =>
+      _searchController.text.isNotEmpty ||
+      _family != null ||
+      _region != null ||
+      _seniority != null ||
+      _eligibility != null ||
+      _onlyReportedCounts ||
+      !_hideClosed ||
+      _payShownOnly ||
+      _maxApplicants != null ||
+      _postedWithinDays != null;
+
+  void _resetFilters() => setState(() {
+    _searchController.clear();
+    _family = null;
+    _region = null;
+    _seniority = null;
+    _eligibility = null;
+    _onlyReportedCounts = false;
+    _hideClosed = true;
+    _payShownOnly = false;
+    _maxApplicants = null;
+    _postedWithinDays = null;
+  });
 
   @override
   void dispose() {
@@ -59,6 +109,20 @@ class _DashboardPageState extends State<DashboardPage> {
       if (_onlyReportedCounts && job.competition.reportedCount == null) {
         return false;
       }
+      if (_payShownOnly && (job.payNote == null || job.payNote!.isEmpty)) {
+        return false;
+      }
+      final maxApplicants = _maxApplicants;
+      if (maxApplicants != null) {
+        final count = job.competition.reportedCount;
+        if (count == null || count > maxApplicants) return false;
+      }
+      final postedWithin = _postedWithinDays;
+      if (postedWithin != null &&
+          DateTime.now().difference(job.postedAt) >
+              Duration(days: postedWithin)) {
+        return false;
+      }
       if (query.isEmpty) return true;
       final searchable = <String>[
         job.title,
@@ -76,10 +140,15 @@ class _DashboardPageState extends State<DashboardPage> {
 
     switch (_sort) {
       case _JobSort.lowestPace:
+        // Work out each rate once; sorting thousands of jobs would otherwise
+        // recompute it on every comparison.
+        final now = DateTime.now();
+        final rates = {
+          for (final job in jobs) job: job.estimatedApplicantsPerDayAt(now),
+        };
         jobs.sort((a, b) {
-          final now = DateTime.now();
-          final aRate = a.estimatedApplicantsPerDayAt(now);
-          final bRate = b.estimatedApplicantsPerDayAt(now);
+          final aRate = rates[a];
+          final bRate = rates[b];
           if (aRate == null) return bRate == null ? 0 : 1;
           if (bRate == null) return -1;
           return aRate.compareTo(bRate);
@@ -112,9 +181,43 @@ class _DashboardPageState extends State<DashboardPage> {
     return jobs;
   }
 
+  void _goToPage(int page) {
+    setState(() => _page = page);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final target = _resultsKey.currentContext;
+      if (target != null) Scrollable.ensureVisible(target);
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     final jobs = _filteredJobs;
+    // Any change to the filters, sort or page size starts again at page 1.
+    final filterKey = [
+      _searchController.text,
+      _family,
+      _region,
+      _seniority,
+      _eligibility,
+      _sort,
+      _onlyReportedCounts,
+      _hideClosed,
+      _payShownOnly,
+      _maxApplicants,
+      _postedWithinDays,
+      _pageSize,
+    ].join('|');
+    if (filterKey != _lastFilterKey) {
+      _lastFilterKey = filterKey;
+      _page = 0;
+    }
+    final pageCount = math.max(1, (jobs.length / _pageSize).ceil());
+    if (_page >= pageCount) _page = pageCount - 1;
+    final pageStart = _page * _pageSize;
+    final pageJobs = jobs.sublist(
+      math.min(pageStart, jobs.length),
+      math.min(pageStart + _pageSize, jobs.length),
+    );
     final allJobs = widget.repository.getJobs();
     final countReported = allJobs
         .where((job) => job.competition.reportedCount != null)
@@ -128,6 +231,17 @@ class _DashboardPageState extends State<DashboardPage> {
     }).length;
 
     return Scaffold(
+      floatingActionButton: _showBackToTop
+          ? FloatingActionButton.small(
+              tooltip: 'Back to filters',
+              onPressed: () => _scrollController.animateTo(
+                0,
+                duration: const Duration(milliseconds: 300),
+                curve: Curves.easeOut,
+              ),
+              child: const Icon(Icons.arrow_upward_rounded),
+            )
+          : null,
       appBar: AppBar(
         titleSpacing: 22,
         title: Row(
@@ -258,8 +372,6 @@ class _DashboardPageState extends State<DashboardPage> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               const _PageHeading(),
-                              const SizedBox(height: 20),
-                              _MarketRatioPreview(),
                               const SizedBox(height: 16),
                               _SnapshotNotice(
                                 countReported: countReported,
@@ -298,24 +410,42 @@ class _DashboardPageState extends State<DashboardPage> {
                               _buildFilters(context),
                               const SizedBox(height: 18),
                               Wrap(
+                                key: _resultsKey,
                                 spacing: 12,
                                 runSpacing: 6,
                                 alignment: WrapAlignment.spaceBetween,
                                 crossAxisAlignment: WrapCrossAlignment.center,
                                 children: [
-                                  Text(
-                                    '${jobs.length} ${jobs.length == 1 ? 'role' : 'roles'} match your filters',
-                                    style: Theme.of(context)
-                                        .textTheme
-                                        .titleMedium
-                                        ?.copyWith(fontWeight: FontWeight.w800),
+                                  Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    children: [
+                                      Text(
+                                        jobs.isEmpty
+                                            ? 'No roles match your filters'
+                                            : 'Showing ${pageStart + 1}–${pageStart + pageJobs.length} of ${jobs.length} ${jobs.length == 1 ? 'role' : 'roles'}',
+                                        style: Theme.of(context)
+                                            .textTheme
+                                            .titleMedium
+                                            ?.copyWith(
+                                              fontWeight: FontWeight.w800,
+                                            ),
+                                      ),
+                                      if (jobs.isNotEmpty)
+                                        Text(
+                                          'Sorted by ${_sortLabel(_sort).toLowerCase()}',
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .bodySmall,
+                                        ),
+                                    ],
                                   ),
-                                  if (jobs.isNotEmpty)
-                                    Text(
-                                      'Sorted by ${_sortLabel(_sort).toLowerCase()}',
-                                      style: Theme.of(context)
-                                          .textTheme
-                                          .bodySmall,
+                                  if (pageCount > 1)
+                                    _Pager(
+                                      page: _page,
+                                      pageCount: pageCount,
+                                      onPage: _goToPage,
+                                      compact: true,
                                     ),
                                 ],
                               ),
@@ -329,9 +459,9 @@ class _DashboardPageState extends State<DashboardPage> {
                         sliver: jobs.isEmpty
                             ? const SliverToBoxAdapter(child: _EmptyState())
                             : SliverList.builder(
-                                itemCount: jobs.length,
+                                itemCount: pageJobs.length,
                                 itemBuilder: (context, index) {
-                                  final job = jobs[index];
+                                  final job = pageJobs[index];
                                   return Padding(
                                     key: ValueKey(job.seekUrl),
                                     padding: const EdgeInsets.only(bottom: 12),
@@ -351,14 +481,59 @@ class _DashboardPageState extends State<DashboardPage> {
                           48,
                         ),
                         sliver: SliverToBoxAdapter(
-                          child: Text(
-                            'Applicant snapshots change. Check the SEEK ad before applying; older listings may already be closed.',
-                            style: Theme.of(context).textTheme.bodySmall
-                                ?.copyWith(
-                                  color: Theme.of(context)
-                                      .colorScheme
-                                      .onSurfaceVariant,
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              if (jobs.isNotEmpty) ...[
+                                Wrap(
+                                  spacing: 16,
+                                  runSpacing: 10,
+                                  alignment: WrapAlignment.spaceBetween,
+                                  crossAxisAlignment: WrapCrossAlignment.center,
+                                  children: [
+                                    _Pager(
+                                      page: _page,
+                                      pageCount: pageCount,
+                                      onPage: _goToPage,
+                                    ),
+                                    SizedBox(
+                                      width: 170,
+                                      child: DropdownButtonFormField<int>(
+                                        key: ValueKey('size-$_pageSize'),
+                                        initialValue: _pageSize,
+                                        isExpanded: true,
+                                        decoration: const InputDecoration(
+                                          labelText: 'Per page',
+                                        ),
+                                        items: _pageSizes
+                                            .map(
+                                              (size) => DropdownMenuItem(
+                                                value: size,
+                                                child: Text('$size jobs'),
+                                              ),
+                                            )
+                                            .toList(),
+                                        onChanged: (value) {
+                                          if (value != null) {
+                                            setState(() => _pageSize = value);
+                                          }
+                                        },
+                                      ),
+                                    ),
+                                  ],
                                 ),
+                                const SizedBox(height: 20),
+                              ],
+                              Text(
+                                'Applicant snapshots change. Check the SEEK ad before applying; older listings may already be closed.',
+                                style: Theme.of(context).textTheme.bodySmall
+                                    ?.copyWith(
+                                      color: Theme.of(context)
+                                          .colorScheme
+                                          .onSurfaceVariant,
+                                    ),
+                              ),
+                            ],
                           ),
                         ),
                       ),
@@ -375,6 +550,11 @@ class _DashboardPageState extends State<DashboardPage> {
 
   Widget _buildFilters(BuildContext context) {
     final theme = Theme.of(context);
+    final allJobs = widget.repository.getJobs();
+    final familyCounts = <JobFamily, int>{};
+    for (final job in allJobs) {
+      familyCounts[job.family] = (familyCounts[job.family] ?? 0) + 1;
+    }
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -399,18 +579,21 @@ class _DashboardPageState extends State<DashboardPage> {
           runSpacing: 8,
           children: [
             ChoiceChip(
-              label: const Text('All families'),
+              label: Text('All families (${allJobs.length})'),
               selected: _family == null,
               onSelected: (_) => setState(() => _family = null),
             ),
-            ...JobFamily.values.map((family) {
-              return ChoiceChip(
-                label: Text(family.label),
-                selected: _family == family,
-                onSelected: (_) =>
-                    setState(() => _family = _family == family ? null : family),
-              );
-            }),
+            ...JobFamily.values
+                .where((family) => (familyCounts[family] ?? 0) > 0)
+                .map((family) {
+                  return ChoiceChip(
+                    label: Text('${family.label} (${familyCounts[family]})'),
+                    selected: _family == family,
+                    onSelected: (_) => setState(
+                      () => _family = _family == family ? null : family,
+                    ),
+                  );
+                }),
           ],
         ),
         const SizedBox(height: 12),
@@ -510,26 +693,71 @@ class _DashboardPageState extends State<DashboardPage> {
                 },
               ),
             ),
-            if (_searchController.text.isNotEmpty ||
-                _family != null ||
-                _region != null ||
-                _seniority != null ||
-                _eligibility != null ||
-                _onlyReportedCounts ||
-                !_hideClosed)
+            SizedBox(
+              width: 180,
+              child: DropdownButtonFormField<int?>(
+                key: ValueKey('max-$_maxApplicants'),
+                initialValue: _maxApplicants,
+                isExpanded: true,
+                decoration: const InputDecoration(labelText: 'Applicants'),
+                items: [
+                  const DropdownMenuItem<int?>(
+                    value: null,
+                    child: Text('Any number'),
+                  ),
+                  ..._applicantLimits.map(
+                    (limit) => DropdownMenuItem<int?>(
+                      value: limit,
+                      child: Text('$limit or fewer'),
+                    ),
+                  ),
+                ],
+                onChanged: (value) => setState(() => _maxApplicants = value),
+              ),
+            ),
+            SizedBox(
+              width: 180,
+              child: DropdownButtonFormField<int?>(
+                key: ValueKey('posted-$_postedWithinDays'),
+                initialValue: _postedWithinDays,
+                isExpanded: true,
+                decoration: const InputDecoration(labelText: 'Posted'),
+                items: [
+                  const DropdownMenuItem<int?>(
+                    value: null,
+                    child: Text('Any time'),
+                  ),
+                  ..._postedWindows.map(
+                    (days) => DropdownMenuItem<int?>(
+                      value: days,
+                      child: Text(
+                        days == 1 ? 'Last 24 hours' : 'Last $days days',
+                      ),
+                    ),
+                  ),
+                ],
+                onChanged: (value) => setState(() => _postedWithinDays = value),
+              ),
+            ),
+            if (_anyFilterActive)
               TextButton.icon(
-                onPressed: () => setState(() {
-                  _searchController.clear();
-                  _family = null;
-                  _region = null;
-                  _seniority = null;
-                  _eligibility = null;
-                  _onlyReportedCounts = false;
-                  _hideClosed = true;
-                }),
+                onPressed: _resetFilters,
                 icon: const Icon(Icons.filter_alt_off_outlined),
                 label: const Text('Reset filters'),
               ),
+            FilterChip(
+              avatar: Icon(
+                Icons.payments_outlined,
+                size: 18,
+                color: _payShownOnly
+                    ? theme.colorScheme.onSecondaryContainer
+                    : theme.colorScheme.onSurfaceVariant,
+              ),
+              label: const Text('Pay shown only'),
+              selected: _payShownOnly,
+              onSelected: (selected) =>
+                  setState(() => _payShownOnly = selected),
+            ),
             FilterChip(
               avatar: Icon(
                 Icons.numbers_rounded,
@@ -816,73 +1044,6 @@ class _PageHeading extends StatelessWidget {
   }
 }
 
-class _MarketRatioPreview extends StatelessWidget {
-  const _MarketRatioPreview();
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.all(18),
-      decoration: BoxDecoration(
-        color: theme.colorScheme.primaryContainer,
-        borderRadius: BorderRadius.circular(6),
-        border: Border.all(color: theme.colorScheme.primary, width: 1.5),
-      ),
-      child: Wrap(
-        spacing: 16,
-        runSpacing: 10,
-        crossAxisAlignment: WrapCrossAlignment.center,
-        children: [
-          Icon(
-            Icons.balance_rounded,
-            size: 26,
-            color: theme.colorScheme.onPrimaryContainer,
-          ),
-          SizedBox(
-            width: 280,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Skill market ratio · planned',
-                  style: theme.textTheme.titleSmall?.copyWith(
-                    color: theme.colorScheme.onPrimaryContainer,
-                    fontWeight: FontWeight.w800,
-                  ),
-                ),
-                const SizedBox(height: 3),
-                Text(
-                  'Compare jobs ÷ applicants for the same skill, location and time window.',
-                  style: theme.textTheme.bodySmall?.copyWith(
-                    color: theme.colorScheme.onPrimaryContainer,
-                    height: 1.4,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-            decoration: BoxDecoration(
-              color: theme.colorScheme.surface,
-              borderRadius: BorderRadius.circular(6),
-            ),
-            child: Text(
-              'Waiting for comparable market data',
-              style: theme.textTheme.labelMedium?.copyWith(
-                color: theme.colorScheme.onSurface,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 class _SnapshotNotice extends StatelessWidget {
   const _SnapshotNotice({
     required this.countReported,
@@ -1006,6 +1167,108 @@ class _EmptyState extends StatelessWidget {
             'Try another family, level, or search term.',
             style: theme.textTheme.bodySmall,
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Page controls: Prev · 1 … 4 5 [6] 7 8 … 33 · Next.
+/// `compact` shows only Prev / "Page x of y" / Next (for the top of the list).
+class _Pager extends StatelessWidget {
+  const _Pager({
+    required this.page,
+    required this.pageCount,
+    required this.onPage,
+    this.compact = false,
+  });
+
+  final int page;
+  final int pageCount;
+  final ValueChanged<int> onPage;
+  final bool compact;
+
+  List<int?> _numbers() {
+    final shown = <int>{0, pageCount - 1};
+    for (var i = page - 2; i <= page + 2; i++) {
+      if (i >= 0 && i < pageCount) shown.add(i);
+    }
+    final sorted = shown.toList()..sort();
+    final out = <int?>[];
+    for (var i = 0; i < sorted.length; i++) {
+      if (i > 0 && sorted[i] - sorted[i - 1] > 1) out.add(null);
+      out.add(sorted[i]);
+    }
+    return out;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final prev = IconButton(
+      tooltip: 'Previous page',
+      onPressed: page > 0 ? () => onPage(page - 1) : null,
+      icon: const Icon(Icons.chevron_left_rounded),
+    );
+    final next = IconButton(
+      tooltip: 'Next page',
+      onPressed: page < pageCount - 1 ? () => onPage(page + 1) : null,
+      icon: const Icon(Icons.chevron_right_rounded),
+    );
+    if (compact) {
+      return SelectionContainer.disabled(
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            prev,
+            Text(
+              'Page ${page + 1} of $pageCount',
+              style: theme.textTheme.labelLarge,
+            ),
+            next,
+          ],
+        ),
+      );
+    }
+    return SelectionContainer.disabled(
+      child: Wrap(
+        spacing: 4,
+        runSpacing: 4,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
+          prev,
+          for (final number in _numbers())
+            if (number == null)
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 4),
+                child: Text('…', style: theme.textTheme.labelLarge),
+              )
+            else if (number == page)
+              Semantics(
+                label: 'Page ${number + 1}, current page',
+                excludeSemantics: true,
+                child: FilledButton(
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size(44, 44),
+                    padding: const EdgeInsets.symmetric(horizontal: 12),
+                  ),
+                  onPressed: () {},
+                  child: Text('${number + 1}'),
+                ),
+              )
+            else
+              TextButton(
+                style: TextButton.styleFrom(
+                  minimumSize: const Size(44, 44),
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                ),
+                onPressed: () => onPage(number),
+                child: Text(
+                  '${number + 1}',
+                  semanticsLabel: 'Page ${number + 1}',
+                ),
+              ),
+          next,
         ],
       ),
     );

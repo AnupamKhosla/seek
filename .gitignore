@@ -56,3 +56,9 @@ app.*.map.json
 *.network-response
 *cookie*.json
 *token*.json
+
+# Live SQLite store: written continuously by scripts/seek_receiver.py; its full content is
+# exported to data/seek_db_export.json, which is committed instead.
+data/seek_jobs.db
+data/seek_jobs.db-*
+scripts/.extract_seek_tmp.js

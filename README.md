@@ -1,5 +1,7 @@
 # Opportunity Radar
 
+**Start here:** [GOALS.md](GOALS.md) (what this is for) · [DECISIONS.md](DECISIONS.md) (what was decided and why) · [docs/COLLECT_JOBS.md](docs/COLLECT_JOBS.md) (collect jobs step by step, any model can follow it).
+
 **Collection handoff:** [Luna task](docs/LUNA_TASK.md) · [Verified count workflow](docs/seek_applicant_count_exact_workflow.md) · [Fortis technician lead](docs/jobs/fortis-security-technician-melbourne.md) · [Skills/ratio design](docs/skill_market_metric_design.md)
 
 
@@ -26,8 +28,15 @@ For normal browsing, use an optimized build rather than the debug server:
 
 ```sh
 flutter build web --release
-python3 -m http.server 60146 --bind 127.0.0.1 --directory build/web
+python3 scripts/serve_web.py     # http://127.0.0.1:60146, sends no-cache so rebuilds always show
 ```
+
+Smooth scrolling needs Chrome's GPU: Flutter web draws the page on a canvas, and
+without WebGL Chrome paints every frame on the CPU, which makes scrolling choppy.
+Check in DevTools console: `!!document.createElement('canvas').getContext('webgl2')`
+must be `true`. If it is `false`, turn on Chrome Settings → System → "Use graphics
+acceleration when available" and relaunch Chrome. The list is paged (25/50/100 per page)
+so long result sets stay light.
 
 Stop the debug server first if it uses that port, then reload the same tab.
 Rebuild and reload after code changes. Theme changes are immediate, job text is

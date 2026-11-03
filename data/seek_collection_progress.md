@@ -1,20 +1,20 @@
 # SEEK job collection progress
 
-**Collection status:** 273 unique jobs with validated numeric applicant counts. The original 200-job target was exceeded; the dataset now includes 50 additional hands-on installation, field-service, testing and equipment-assembly listings.
-**Latest capture date:** 2026-11-01 (UTC timestamps retained per record).
+**Collection status:** 6154 unique jobs with validated numeric applicant counts. The original 200-job target was exceeded; the dataset now includes 50 additional hands-on installation, field-service, testing and equipment-assembly listings.
+**Latest capture date:** 2026-11-03 (UTC timestamps retained per record).
 **Refreshes:** 4 of the initial 5 IDs were rechecked; refreshes are not counted as new jobs. The original capture file is preserved.
-**Unresolved attempted pages without a valid count/band:** 79 failure records. The original batches preserve retry history; these are not included in the accepted total.
-**Distinct discovered leads still without a verified count:** 161 IDs; search-card leads are not count successes.
-**Advert status:** {'True': 273} (string keys: true/false/None). Median reported applicant count: 78.
-**SEEK volume bands:** {'Medium application volume': 145, 'High application volume': 82, 'Low application volume': 46}.
+**Jobs without an applicant count:** 3016. These are not errors: most are "apply on the employer's site" adverts, for which SEEK never shows a count. They are listed in `data/seek_collection_failures.json` with the reason, and are not in the total above.
+**Distinct discovered leads still without a verified count:** 114 IDs; search-card leads are not count successes.
+**Advert status:** {'True': 6153, 'False': 1} (string keys: true/false/None). Median reported applicant count: 37.5.
+**SEEK volume bands:** {'Medium application volume': 3165, 'Low application volume': 1958, 'High application volume': 1031}.
 
 ## Family coverage
 
-- `engineeringEce`: 34
-- `healthNursing`: 5
-- `productionLabour`: 21
-- `softwareIt`: 130
-- `tradesFieldService`: 83
+- `engineeringEce`: 716
+- `healthNursing`: 702
+- `productionLabour`: 1600
+- `softwareIt`: 1145
+- `tradesFieldService`: 1991
 
 ## Hands-on installation and field-service supplement
 
@@ -26,13 +26,14 @@
 
 ## State coverage
 
-- `ACT`: 13
-- `NSW`: 53
-- `QLD`: 47
-- `SA`: 10
-- `TAS`: 2
-- `VIC`: 115
-- `WA`: 33
+- `ACT`: 222
+- `NSW`: 1877
+- `NT`: 63
+- `QLD`: 1473
+- `SA`: 424
+- `TAS`: 66
+- `VIC`: 1231
+- `WA`: 798
 
 ## API finding
 

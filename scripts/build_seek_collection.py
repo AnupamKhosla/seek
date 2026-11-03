@@ -68,6 +68,17 @@ def family_for(title: str, classifications: list[str]) -> tuple[str, str]:
         return "tradesFieldService", "explicit title wording"
     if re.search(r"\b(electronic|electronics|embedded|firmware|hardware|robotics|controls|fpga|dsp|plc|asic|electrical)\b", t) or re.search(r"engineering - hardware|electrical/electronic engineering", cls):
         return "engineeringEce", "title or SEEK classification"
+    # Before falling back to software/IT, use SEEK's own parent category
+    # (e.g. "Electricians (Trades & Services)"): titles like "Solar Electrician"
+    # or "Cable Jointer" match none of the title rules above.
+    if "labourers" in cls or "(manufacturing, transport & logistics)" in cls:
+        return "productionLabour", "SEEK classification"
+    if re.search(r"\((trades & services|construction|mining, resources & energy)\)", cls):
+        return "tradesFieldService", "SEEK classification"
+    if re.search(r"\((engineering|science & technology)\)", cls):
+        return "engineeringEce", "SEEK classification"
+    if "(healthcare & medical)" in cls:
+        return "healthNursing", "SEEK classification"
     return "softwareIt", "software/IT residual category; review ambiguous titles"
 
 
@@ -199,7 +210,7 @@ def main() -> None:
         f"**Collection status:** {len(records)} unique jobs with validated numeric applicant counts. The original 200-job target was exceeded; the dataset now includes {len(installation_sample_ids)} additional hands-on installation, field-service, testing and equipment-assembly listings.",
         f"**Latest capture date:** {collection_date} (UTC timestamps retained per record).",
         f"**Refreshes:** 4 of the initial 5 IDs were rechecked; refreshes are not counted as new jobs. The original capture file is preserved.",
-        f"**Unresolved attempted pages without a valid count/band:** {len(unresolved)} failure records. The original batches preserve retry history; these are not included in the accepted total.",
+        f"**Jobs without an applicant count:** {len(unresolved)}. These are not errors: most are \"apply on the employer's site\" adverts, for which SEEK never shows a count. They are listed in `data/seek_collection_failures.json` with the reason, and are not in the total above.",
         f"**Distinct discovered leads still without a verified count:** {len(uncounted_leads)} IDs; search-card leads are not count successes.",
         f"**Advert status:** {dict(active_counts)} (string keys: true/false/None). Median reported applicant count: {statistics.median(counts):g}.",
         f"**SEEK volume bands:** {dict(band_counts)}.", "", "## Family coverage", "",
@@ -250,7 +261,7 @@ def main() -> None:
         ]) + " |")
     SHORTLIST.write_text("\n".join(shortlist) + "\n")
     asset_note = f" Updated {WEB_ASSET.relative_to(ROOT)}." if WEB_ASSET.is_file() else ""
-    print(f"Built {len(records)} unique records; {len(unresolved)} unresolved failures; {len(uncounted_leads)} uncounted leads.{asset_note}")
+    print(f"Built {len(records)} jobs with an applicant count; {len(unresolved)} jobs without one (mostly 'apply on the employer's site'); {len(uncounted_leads)} search leads not yet looked up.{asset_note}")
 
 
 if __name__ == "__main__":

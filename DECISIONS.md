@@ -1,0 +1,51 @@
+# Decisions
+
+Dated decisions, newest topics at the end. A later decision updates the old entry ("superseded …") instead
+of contradicting it. Goals are in [GOALS.md](GOALS.md).
+
+## Data store: SQLite, fed by a local receiver (2026-11-02)
+
+- All collected jobs go into `data/seek_jobs.db` (tables `jobs`, `snapshots`; schema in `scripts/seek_db.py`).
+  `scripts/seek_receiver.py` listens on `127.0.0.1:8977` (`/known`, `/capture`) and writes to it.
+- The dashboard still reads `data/seek_collection.json`. Rebuild it from the database with
+  `python3 scripts/export_db.py && python3 scripts/build_seek_collection.py`. Never hand-edit that JSON.
+- Jobs with no applicant count (mostly "apply on the employer's site", `apply_type = 'external'`) are kept
+  with `valid = 0`: SEEK has no count for them anywhere.
+
+## Collector: runs inside the owner's signed-in SEEK tab (2026-11-02)
+
+- `scripts/seek_api_collector.js` is pasted into an `au.seek.com/job/...` tab (Claude in Chrome javascript
+  tool). It calls SEEK's search API and the page's own `jobDetails` GraphQL query, and POSTs each job to the
+  receiver. Job text never passes through the agent's context, so it costs almost no tokens.
+- Ruled out: the older one-page-at-a-time DOM reader (`scripts/read_seek_loaded_job_details.js`) for bulk
+  work (too slow, kept for single checks); SEEK's official API (needs recruiter approval); any paid scraping
+  service or API key.
+- Never apply, save jobs on SEEK, change the profile, or store cookies/tokens/headers in files or chat.
+
+## Rate limits (owner, 2026-11-02; superseded 2026-11-03)
+
+- 2026-11-02: SEEK answered 429 "Too many requests" at about 2750 requests in 60 minutes. The owner chose
+  at most 2400/hour, about one request every 1.5 s.
+- **2026-11-03 (current):** SEEK's API was unavailable for a while; when it came back the owner said
+  "we need to grab data slowly from them now, there seems stricter rate limits". Defaults are now **one
+  request every ~4 s (random 3–5 s) and at most 900 per hour**. On the first 429 the run pauses 60 minutes
+  and halves its speed; a second 429 stops it. Never restart within an hour of a 429, never run two
+  collectors at once, and raise the limits only after long runs with no 429 (record the change here).
+
+## Coverage: every software and ECE job, swept by SEEK category (owner, 2026-11-03)
+
+- Owner: "we essentially need all software jobs and all ece jobs. but you know the priorities".
+- So the collector no longer depends on keywords: its default `SWEEP` walks whole SEEK subclassifications,
+  newest first (`sortmode=ListedDate`), 100 jobs per search page, skipping jobs already in the database.
+  Order: priority keywords (flutter, react native, laravel, drupal, firmware, embedded) → ICT
+  Developers/Programmers (6287), Engineering - Software (6290), Web Development (6302), Engineering -
+  Hardware (6288) → Engineering: Electrical/Electronic (6028), Systems Engineering (6040) → ICT Testing & QA
+  (6301) → robotics, plc, scada, cctv → ICT Network (6289), Security (6297), Networks & Sysadmin (6293),
+  Database (6286), Help Desk (6291) → Engineering Field (6030), Other (6042), Maintenance (6032), Project
+  Engineering (6038) → all of ICT (classification 6281) to catch the rest.
+- Ids come from SEEK's own classification list in the page bundle `vendor.seekUtils-*.js` (6281 = ICT,
+  1209 = Engineering). Size on 2026-11-03: ICT about 6,100 live ads, the chosen Engineering subcategories
+  about 1,500; the largest subcategory is under 900, so 30 pages per search is enough.
+- Not included: civil, mechanical, chemical and other non-ECE engineering; trades (electricians,
+  technicians) beyond what earlier keyword runs already saved.
+- Next: a refresh mode that re-checks counts of known jobs (for applicants/day) is still to be built.

@@ -14,167 +14,193 @@ class OpportunityCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return Card(
-      margin: EdgeInsets.zero,
-      elevation: 0,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(6),
-        side: BorderSide(color: theme.colorScheme.outlineVariant),
-      ),
-      child: Padding(
-        padding: const EdgeInsets.all(18),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            LayoutBuilder(
-              builder: (context, constraints) {
-                final titleBlock = Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      job.title,
-                      style: theme.textTheme.titleMedium?.copyWith(
-                        fontWeight: FontWeight.w800,
-                        height: 1.3,
-                      ),
-                    ),
-                    const SizedBox(height: 5),
-                    Text(
-                      '${job.employer} · ${job.location}',
-                      style: theme.textTheme.bodyMedium?.copyWith(
-                        color: theme.colorScheme.onSurfaceVariant,
-                      ),
-                    ),
-                  ],
-                );
-                final badge = CompetitionBadge(job: job);
-                if (constraints.maxWidth < 620) {
-                  return Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [titleBlock, const SizedBox(height: 12), badge],
-                  );
-                }
-                return Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Expanded(child: titleBlock),
-                    const SizedBox(width: 12),
-                    badge,
-                  ],
-                );
-              },
-            ),
-            const SizedBox(height: 14),
-            Wrap(
-              spacing: 7,
-              runSpacing: 7,
+      clipBehavior: Clip.antiAlias,
+      child: Stack(
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(22, 18, 18, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                _InfoTag(
-                  icon: Icons.grid_view_rounded,
-                  label: job.family.label,
+                LayoutBuilder(
+                  builder: (context, constraints) {
+                    final titleBlock = Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          job.title,
+                          style: theme.textTheme.titleMedium?.copyWith(
+                            fontWeight: FontWeight.w800,
+                            height: 1.3,
+                          ),
+                        ),
+                        const SizedBox(height: 5),
+                        Text(
+                          '${job.employer} · ${job.location}',
+                          style: theme.textTheme.bodyMedium?.copyWith(
+                            color: theme.colorScheme.onSurfaceVariant,
+                          ),
+                        ),
+                      ],
+                    );
+                    final badge = CompetitionBadge(job: job);
+                    if (constraints.maxWidth < 620) {
+                      return Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          titleBlock,
+                          const SizedBox(height: 12),
+                          badge,
+                        ],
+                      );
+                    }
+                    return Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Expanded(child: titleBlock),
+                        const SizedBox(width: 12),
+                        badge,
+                      ],
+                    );
+                  },
                 ),
-                _InfoTag(
-                  icon: Icons.stairs_rounded,
-                  label: job.seniority.label,
-                ),
-                _InfoTag(
-                  icon: Icons.category_outlined,
-                  label: job.specialisation,
-                ),
-                ...job.backgroundTags.map(
-                  (background) => _InfoTag(
-                    icon: Icons.school_outlined,
-                    label: '$background relevant',
-                  ),
-                ),
-                if (job.payNote != null)
-                  _InfoTag(icon: Icons.payments_outlined, label: job.payNote!),
-              ],
-            ),
-            if (job.requirements.isNotEmpty) ...[
-              const SizedBox(height: 12),
-              Wrap(
-                spacing: 7,
-                runSpacing: 7,
-                children: job.requirements.take(3).map((requirement) {
-                  return _RequirementTag(requirement: requirement);
-                }).toList(),
-              ),
-            ],
-            const SizedBox(height: 14),
-            Wrap(
-              spacing: 6,
-              runSpacing: 6,
-              children: job.skills.take(5).map((skill) {
-                return Text(
-                  skill,
-                  style: theme.textTheme.labelMedium?.copyWith(
-                    color: theme.colorScheme.onSurface,
-                    fontWeight: FontWeight.w700,
-                  ),
-                );
-              }).toList(),
-            ),
-            const SizedBox(height: 15),
-            Divider(height: 1, color: theme.colorScheme.outlineVariant),
-            const SizedBox(height: 12),
-            Wrap(
-              alignment: WrapAlignment.spaceBetween,
-              crossAxisAlignment: WrapCrossAlignment.center,
-              runSpacing: 10,
-              spacing: 16,
-              children: [
+                const SizedBox(height: 14),
                 Wrap(
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  spacing: 6,
+                  spacing: 7,
+                  runSpacing: 7,
                   children: [
-                    Icon(
-                      Icons.schedule_rounded,
-                      size: 18,
-                      color: theme.colorScheme.onSurfaceVariant,
+                    _InfoTag(
+                      icon: Icons.grid_view_rounded,
+                      label: job.family.label,
                     ),
-                    Text(
-                      'Posted ${formatPostedAge(DateTime.now().difference(job.postedAt))} ago · checked ${_shortDate(job.competition.checkedAt)}',
-                      style: theme.textTheme.bodySmall?.copyWith(
-                        color: theme.colorScheme.onSurfaceVariant,
+                    _InfoTag(
+                      icon: Icons.stairs_rounded,
+                      label: job.seniority.label,
+                    ),
+                    _InfoTag(
+                      icon: Icons.category_outlined,
+                      label: job.specialisation,
+                    ),
+                    ...job.backgroundTags.map(
+                      (background) => _InfoTag(
+                        icon: Icons.school_outlined,
+                        label: '$background relevant',
                       ),
                     ),
-                    if (job.postedAgeNote != null)
-                      Tooltip(
-                        message: job.postedAgeNote!,
-                        child: Icon(
-                          Icons.help_outline_rounded,
+                    if (job.payNote != null)
+                      _InfoTag(
+                        icon: Icons.payments_outlined,
+                        label: job.payNote!,
+                      ),
+                  ],
+                ),
+                if (job.requirements.isNotEmpty) ...[
+                  const SizedBox(height: 12),
+                  Wrap(
+                    spacing: 7,
+                    runSpacing: 7,
+                    children: job.requirements.take(3).map((requirement) {
+                      return _RequirementTag(requirement: requirement);
+                    }).toList(),
+                  ),
+                ],
+                if (job.skills.isNotEmpty) ...[
+                  const SizedBox(height: 14),
+                  Text.rich(
+                    TextSpan(
+                      children: [
+                        TextSpan(
+                          text: 'Skills  ',
+                          style: theme.textTheme.labelMedium,
+                        ),
+                        TextSpan(
+                          text: job.skills.take(6).join('  ·  '),
+                          style: theme.textTheme.labelMedium?.copyWith(
+                            color: theme.colorScheme.onSurface,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+                const SizedBox(height: 15),
+                Divider(height: 1, color: theme.colorScheme.outlineVariant),
+                const SizedBox(height: 12),
+                Wrap(
+                  alignment: WrapAlignment.spaceBetween,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  runSpacing: 10,
+                  spacing: 16,
+                  children: [
+                    Wrap(
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      spacing: 6,
+                      children: [
+                        Icon(
+                          Icons.schedule_rounded,
                           size: 18,
-                          color: theme.colorScheme.primary,
-                        ),
-                      ),
-                    if (job.isActive == false)
-                      Text(
-                        'Reported closed',
-                        style: theme.textTheme.labelLarge?.copyWith(
-                          color: theme.colorScheme.error,
-                          fontWeight: FontWeight.w800,
-                        ),
-                      )
-                    else if (job.isActive == null)
-                      Text(
-                        'Status unverified',
-                        style: theme.textTheme.labelMedium?.copyWith(
                           color: theme.colorScheme.onSurfaceVariant,
                         ),
+                        Text(
+                          'Posted ${formatPostedAge(DateTime.now().difference(job.postedAt))} ago · checked ${_shortDate(job.competition.checkedAt)}',
+                          style: theme.textTheme.bodySmall?.copyWith(
+                            color: theme.colorScheme.onSurfaceVariant,
+                          ),
+                        ),
+                        if (job.postedAgeNote != null)
+                          Tooltip(
+                            message: job.postedAgeNote!,
+                            child: Icon(
+                              Icons.help_outline_rounded,
+                              size: 18,
+                              color: theme.colorScheme.primary,
+                            ),
+                          ),
+                        if (job.isActive == false)
+                          Text(
+                            'Reported closed',
+                            style: theme.textTheme.labelLarge?.copyWith(
+                              color: theme.colorScheme.error,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          )
+                        else if (job.isActive == null)
+                          Text(
+                            'Status unverified',
+                            style: theme.textTheme.labelMedium?.copyWith(
+                              color: theme.colorScheme.onSurfaceVariant,
+                            ),
+                          ),
+                      ],
+                    ),
+                    SelectionContainer.disabled(
+                      child: OutlinedButton.icon(
+                        onPressed: onOpen,
+                        icon: const Icon(Icons.open_in_new_rounded, size: 18),
+                        label: const Text('Open on SEEK'),
                       ),
+                    ),
                   ],
-                ),
-                SelectionContainer.disabled(
-                  child: OutlinedButton.icon(
-                    onPressed: onOpen,
-                    icon: const Icon(Icons.open_in_new_rounded, size: 18),
-                    label: const Text('Open on SEEK'),
-                  ),
                 ),
               ],
             ),
-          ],
-        ),
+          ),
+          Positioned(
+            left: 0,
+            top: 0,
+            bottom: 0,
+            child: ExcludeSemantics(
+              child: Container(
+                width: 4,
+                color: JobMarketTheme.volumeAccent(
+                  context,
+                  job.competition.volumeLabel,
+                ),
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

@@ -84,7 +84,7 @@ class AssetSeekJobDatasetSource implements JobDatasetSource {
           return EligibilityRequirement(
             kind: kind,
             status: RequirementStatus.verify,
-            label: '$label · verify advert',
+            label: label,
             evidence: evidence,
           );
         })
