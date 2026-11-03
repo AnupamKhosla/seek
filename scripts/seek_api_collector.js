@@ -30,6 +30,7 @@
 // defaults are 4 s and 900 an hour. Raise them only after a long run with no 429.
 // If SEEK still says "too many requests", the run pauses cooldownMin minutes
 // ONCE, doubles the gap and goes on; a second time it stops for good.
+// A SEEK server error (5xx, e.g. 504 on 2026-11-03) is retried after 2, 5, 10 min.
 (() => {
   if (window.__seekRun && window.__seekRun.status === 'running') return 'already running';
   // Default sweep, in priority order (owner, 2026-11-03: "all software jobs and all ECE jobs").
@@ -129,6 +130,16 @@
     note(`${what}: too many requests: pausing ${opts.cooldownMin} min, then gap ${run.gapMs} ms`);
     await nap(opts.cooldownMin * 60e3, 'too many requests');
   };
+  // SEEK's server failed (500/502/503/504): not a block. Wait 2, then 5, then 10
+  // minutes and try the same request again; after 3 failures in a row, stop.
+  let hiccups = 0;
+  const serverHiccup = async what => {
+    if (hiccups >= 3) return false;
+    const min = [2, 5, 10][hiccups++];
+    note(`${what}: SEEK server error, retrying in ${min} min (${hiccups}/3)`);
+    await nap(min * 60e3, 'SEEK server error');
+    return true;
+  };
   const isTooMany = e => e?.networkError?.statusCode === 429 || /too many requests/i.test(String(e?.message || ''));
   const slowCheck = (t0, what) => {
     const ms = Date.now() - t0;
@@ -187,7 +198,9 @@
             const t0 = Date.now();
             sr = await fetch(`/api/jobsearch/v5/search?siteKey=AU-Main&where=All+Australia&${q}&sortmode=ListedDate&page=${page}&pageSize=${PAGE}&locale=en-AU`, { credentials: 'include' });
             if (sr.status === 429) { await cooldown(`search ${kw} p${page}`); continue; }
+            if (sr.status >= 500 && await serverHiccup(`search ${kw} p${page} HTTP ${sr.status}`)) continue;
             slowCheck(t0, 'search');
+            if (sr.status === 200) hiccups = 0;
             break;
           }
           if (sr.status !== 200) throw new Error(`search HTTP ${sr.status} (${kw} p${page}): stopping`);
@@ -209,9 +222,11 @@
               } catch (e) {
                 if (isTooMany(e)) { await cooldown('job ' + card.id); continue; }
                 const code = e.networkError?.statusCode;
+                if (code >= 500 && await serverHiccup(`job ${card.id} HTTP ${code}`)) continue;
                 throw new Error(`jobDetails ${card.id} failed${code ? ' HTTP ' + code : ''}: ${String(e.message).slice(0, 120)}: stopping`);
               }
               slowCheck(t1, 'job ' + card.id);
+              hiccups = 0;
               break;
             }
             const jd = r.data?.jobDetails, job = jd?.job;

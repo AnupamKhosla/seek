@@ -40,8 +40,12 @@ The job text never passes through your context, so you can collect hundreds of j
 4. **Choose options** (optional; normally use none, so it runs the full priority sweep):
    `window.__seekOpts = {target: 200, keywords: ['flutter', 'firmware'], pageLimit: 5}`
    `target` = how many NEW jobs with an applicant count to save. Defaults are in the script.
-5. **Start it**: read `scripts/seek_api_collector.js` and run its whole content in the tab
-   with the javascript tool. It returns `started` at once and keeps running.
+5. **Start it** with this one line in the tab (javascript tool); the receiver serves the current
+   `scripts/seek_api_collector.js`, so you never paste the file:
+   `(0, eval)(await (await fetch('http://127.0.0.1:8977/collector.js')).text())`
+   It returns `started` at once and keeps running. A SEEK server error (500–504) is retried by
+   itself after 2, 5 and 10 minutes; only a 4th failure in a row stops it, and then
+   `{resume: true}` (below) carries on safely.
 6. **Check progress** every few minutes (never more than once a minute) with:
    `const {opts, log, ...s} = window.__seekRun; ({...s, last: log.slice(-3)})`
    `status` is `running`, `done`, `stopped` or `error` (see `lastError`). While it pauses,
