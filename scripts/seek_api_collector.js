@@ -23,7 +23,7 @@
 // Refresh counts of saved jobs instead (for applicants/day; only when the owner asks):
 //   window.__seekOpts = {refresh: {minHours: 6, limit: 2000}}
 // Options (set BEFORE pasting, or leave the defaults):
-//   window.__seekOpts = {target: 500, keywords: [...], pageLimit: 5, delayMs: 2400, maxPerHour: 1500, maxPerDay: 6000}
+//   window.__seekOpts = {target: 500, keywords: [...], pageLimit: 5, delayMs: 500, maxPerHour: 2600, maxPerDay: 6000}
 // With no keywords it runs SWEEP below: every software and ECE job on SEEK, by priority.
 // delayMs is the average gap; each gap is random between 0.75x and 1.25x of it.
 // It never goes below 500 ms, and it grows by itself when SEEK answers slowly.
@@ -102,8 +102,8 @@
   const opts = Object.assign({
     target: Infinity,     // stop after this many NEW jobs with a valid count
     pageLimit: 30,        // search pages per search (100 jobs each); 30 covers any subclassification
-    delayMs: 2400,        // average wait between any two SEEK requests (min 500)
-    maxPerHour: 1500,     // never more SEEK requests than this in any 60 minutes
+    delayMs: 500,         // average wait between any two SEEK requests (min 500)
+    maxPerHour: 2600,     // never more SEEK requests than this in any 60 minutes
     maxPerDay: 6000,      // never more SEEK requests than this in any 24 hours
     cooldownMin: 60,      // pause after one "too many requests", then go on slower
     searches: SWEEP,      // or pass keywords: [...] to search plain keywords instead

@@ -1,6 +1,6 @@
 # SEEK collection handoff for Luna Max
 
-**To collect more jobs, follow [COLLECT_JOBS.md](COLLECT_JOBS.md) step by step** (API collector in the signed-in tab, about one request every 2.4 s, at most 1500 an hour and 6000 a day since 2026-11-04; goals and decisions in ../GOALS.md and ../DECISIONS.md).
+**To collect more jobs, follow [COLLECT_JOBS.md](COLLECT_JOBS.md) step by step** (API collector in the signed-in tab, bursts of one request every ~0.5 s, at most 2600 an hour and 6000 a day since 2026-11-04; goals and decisions in ../GOALS.md and ../DECISIONS.md).
 
 **Collection complete:** 273 unique Australian job records with validated
 numeric applicant counts are in `../data/seek_collection.json`, including 50
