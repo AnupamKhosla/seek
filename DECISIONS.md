@@ -118,3 +118,13 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
   429 on its 2nd request (job-details of a new job), which fits the owner's guess of a limit around 2,700
   requests over a longer window (not the hourly count, which was low). It paused 60 minutes (until 10:34 UTC)
   and then continues at double the gap (4.8 s); a second 429 stops it. Do not restart it by hand before then.
+
+## Burst mode: 2,600 requests an hour, then wait (owner, 2026-11-04)
+
+- Supersedes the 1,500/hour pace. Owner: "we can simply grab 2700 items in 1 hour very quickly ... we just run for
+  say 2600 items, leave 100 for me ... we stop and start after next hour window".
+- Defaults now `delayMs: 500` (the script's floor), `maxPerHour: 2600`, `maxPerDay: 6000`. The collector goes in a
+  burst, hits 2,600 in any 60 minutes, waits until the oldest requests age out, and goes on by itself.
+- Caveat noted: the 09:34 UTC 429 came when the previous hour's count was low, so the limit may not be a plain
+  hourly one. A 429 still pauses 60 min once, and a second 429 stops the run. If a 429 comes in a burst, go back to
+  1,500/hour and 2,400 ms and record it here.
