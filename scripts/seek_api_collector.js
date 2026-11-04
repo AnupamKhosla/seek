@@ -221,7 +221,8 @@
                 r = await client.query({ query: doc, variables: { ...vars, jobId: String(card.id), jobDetailsViewedCorrelationId: crypto.randomUUID() }, fetchPolicy: 'network-only' });
               } catch (e) {
                 if (isTooMany(e)) { await cooldown('job ' + card.id); continue; }
-                const code = e.networkError?.statusCode;
+                // Apollo puts the HTTP code in networkError.statusCode or only in the message text.
+                const code = e.networkError?.statusCode ?? Number(String(e.message).match(/status code (\d{3})/)?.[1] || 0);
                 if (code >= 500 && await serverHiccup(`job ${card.id} HTTP ${code}`)) continue;
                 throw new Error(`jobDetails ${card.id} failed${code ? ' HTTP ' + code : ''}: ${String(e.message).slice(0, 120)}: stopping`);
               }
