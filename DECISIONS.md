@@ -49,3 +49,15 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
 - Not included: civil, mechanical, chemical and other non-ECE engineering; trades (electricians,
   technicians) beyond what earlier keyword runs already saved.
 - Next: a refresh mode that re-checks counts of known jobs (for applicants/day) is still to be built.
+
+## SEEK server errors are outages, not blocks (2026-11-04)
+
+- Owner asked whether SEEK has a total-count limit. Evidence: on 2026-11-03 the two runs stopped on HTTP 504
+  after 1,264 and 1,091 requests (no fixed count), at steady ~13 requests/min (no burst), at about 4:06 am and
+  6:07 am Sydney time, and the job that failed loaded fine the next morning. The only real 429 was at about
+  2,750 requests in one hour (2026-11-02). The one longer outage followed a ~8,800-request day (2026-11-02).
+- So 5xx errors are treated as SEEK's own overnight outages: the collector retries the same request after
+  2, 5, 10 min and then every 30 min, about 3 hours in all, instead of stopping.
+- Ruled out: proxies, changing IP, extra accounts, faked headers or anything else that gets around SEEK's
+  controls. The evidence does not show a block, and those would put the owner's SEEK account at risk.
+- Pace unchanged for now (900/hour). Offered to the owner: 1,500/hour with a 6,000/day cap; not decided.

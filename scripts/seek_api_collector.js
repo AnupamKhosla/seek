@@ -30,7 +30,7 @@
 // defaults are 4 s and 900 an hour. Raise them only after a long run with no 429.
 // If SEEK still says "too many requests", the run pauses cooldownMin minutes
 // ONCE, doubles the gap and goes on; a second time it stops for good.
-// A SEEK server error (5xx, e.g. 504 on 2026-11-03) is retried after 2, 5, 10 min.
+// A SEEK server error (5xx, e.g. 504 on 2026-11-03) is retried for about 3 hours.
 (() => {
   if (window.__seekRun && window.__seekRun.status === 'running') return 'already running';
   // Default sweep, in priority order (owner, 2026-11-03: "all software jobs and all ECE jobs").
@@ -130,13 +130,16 @@
     note(`${what}: too many requests: pausing ${opts.cooldownMin} min, then gap ${run.gapMs} ms`);
     await nap(opts.cooldownMin * 60e3, 'too many requests');
   };
-  // SEEK's server failed (500/502/503/504): not a block. Wait 2, then 5, then 10
-  // minutes and try the same request again; after 3 failures in a row, stop.
+  // SEEK's server failed (500/502/503/504): not a block. On 2026-11-03 two 504s came
+  // at ~4 am and ~6 am Sydney time (likely SEEK's overnight maintenance) after steady
+  // pacing, and the same job loaded fine later. So wait and retry the same request:
+  // 2, 5, 10 min, then every 30 min, about 3 hours in all, before stopping.
+  const HICCUP_MIN = [2, 5, 10, 30, 30, 30, 30, 30, 30];
   let hiccups = 0;
   const serverHiccup = async what => {
-    if (hiccups >= 3) return false;
-    const min = [2, 5, 10][hiccups++];
-    note(`${what}: SEEK server error, retrying in ${min} min (${hiccups}/3)`);
+    if (hiccups >= HICCUP_MIN.length) return false;
+    const min = HICCUP_MIN[hiccups++];
+    note(`${what}: SEEK server error, retrying in ${min} min (${hiccups}/${HICCUP_MIN.length})`);
     await nap(min * 60e3, 'SEEK server error');
     return true;
   };

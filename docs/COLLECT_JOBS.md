@@ -44,7 +44,8 @@ The job text never passes through your context, so you can collect hundreds of j
    `scripts/seek_api_collector.js`, so you never paste the file:
    `(0, eval)(await (await fetch('http://127.0.0.1:8977/collector.js')).text())`
    It returns `started` at once and keeps running. A SEEK server error (500–504) is retried by
-   itself after 2, 5 and 10 minutes; only a 4th failure in a row stops it, and then
+   itself (2, 5, 10 min, then every 30 min, about 3 hours). SEEK's servers seem to have
+   overnight outages around 4–6 am Sydney time; that is not a block. If it still stops,
    `{resume: true}` (below) carries on safely.
 6. **Check progress** every few minutes (never more than once a minute) with:
    `const {opts, log, ...s} = window.__seekRun; ({...s, last: log.slice(-3)})`
