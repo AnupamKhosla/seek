@@ -73,8 +73,14 @@ The job text never passes through your context, so you can collect hundreds of j
   with an arrow, not "Quick apply"): SEEK never sees those applications, so there is no count
   on the page or in any API. They are kept in the database with `valid = 0`. Normal, not a bug.
 - The receiver's `/known` list makes the script skip jobs already in the database or in
-  the older `data/seek_*.json` batch files. To re-check counts of known jobs later
-  (for applicants/day), a refresh mode still has to be added to the collector.
+  the older `data/seek_*.json` batch files.
+- **Refresh mode (applicants/day):** after a sweep has finished (never alongside one: they share the
+  hourly and daily limits), run `window.__seekOpts = {refresh: {minHours: 6, limit: 2000}}` and then the
+  start line from step 5. It re-checks saved jobs that are still active and were last checked at least
+  6 hours ago, ICT and Engineering first (receiver `GET /due`). Each check adds a row to `snapshots`, so
+  two checks of a job give its measured applicants per day. A refresh does not touch a paused sweep's
+  saved place. The receiver must be the 2026-11-04 version or newer (it has `/due`): if `/due` returns
+  404, stop the old receiver and start it again (step 1), but only while no collector is running.
 - If the script says `jobDetails query not found`, the tab is not on a SEEK page: do step 2 again.
 - The older one-page-at-a-time reader is `scripts/read_seek_loaded_job_details.js`
   (fixed 2026-11-02: SEEK now names the cached entry `jobDetails:{"id":"…"}`).

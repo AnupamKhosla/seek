@@ -48,7 +48,7 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
   about 1,500; the largest subcategory is under 900, so 30 pages per search is enough.
 - Not included: civil, mechanical, chemical and other non-ECE engineering; trades (electricians,
   technicians) beyond what earlier keyword runs already saved.
-- Next: a refresh mode that re-checks counts of known jobs (for applicants/day) is still to be built.
+- Refresh mode for applicants/day: built 2026-11-04 (see below).
 
 ## SEEK server errors are outages, not blocks (2026-11-04)
 
@@ -69,3 +69,11 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
   ~2,750/hour where SEEK sent a 429) and at most 6,000 in any 24 hours (the long outage came after a
   ~8,800-request day). The collector keeps 24 hours of request times in the browser's localStorage; when it is
   started in a new browser, pass earlier requests as `priorRequests` (times in ms), e.g. from `jobs.first_seen`.
+
+## Refresh mode for applicants/day (2026-11-04)
+
+- GOALS.md item 4. `window.__seekOpts = {refresh: {minHours: 6, limit: 2000}}` makes the collector re-check
+  saved jobs instead of searching; the receiver's `GET /due` picks active, unexpired jobs with a count that
+  were last checked at least 6 hours ago, ICT and Engineering first, oldest first. Each check adds a snapshot.
+- Run it only after a sweep, never alongside one: both count against the same 1,500/hour and 6,000/day.
+  About 7,000 jobs have counts, so one full refresh takes more than a day at the daily cap.

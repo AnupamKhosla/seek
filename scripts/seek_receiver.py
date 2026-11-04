@@ -6,13 +6,16 @@ job text goes straight to disk and never has to pass through an AI's context.
 
 Run:  python3 scripts/seek_receiver.py        (listens on 127.0.0.1:8977 only)
 Each POST /capture is stored in the SQLite database data/seek_jobs.db
-(scripts/seek_db.py). GET /known returns every job ID already in the database
+(scripts/seek_db.py). GET /due?hours=6&limit=2000 lists saved jobs due for a count
+re-check (collector refresh mode). GET /known returns every job ID already in the database
 or in the older data/seek_*.json batch files, so the collector skips them.
 """
 import glob
 import json
 import os
 import threading
+from datetime import datetime, timedelta, timezone
+from urllib.parse import parse_qs, urlparse
 
 import seek_db
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -63,6 +66,25 @@ class H(BaseHTTPRequestHandler):
         self.end_headers()
 
     def do_GET(self):
+        url = urlparse(self.path)
+        if url.path == "/due":
+            # Jobs to re-check for applicants/day: had a count, still active and not expired,
+            # last checked at least `hours` ago. The owner's fields first (ICT, Engineering),
+            # then oldest check first.
+            q = parse_qs(url.query)
+            hours = float(q.get("hours", ["6"])[0])
+            limit = int(q.get("limit", ["2000"])[0])
+            since = (datetime.now(timezone.utc) - timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%S")
+            now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+            with LOCK:
+                rows = CON.execute(
+                    """SELECT id FROM jobs
+                       WHERE valid = 1 AND active = 1 AND last_checked < ?
+                         AND (expires_at IS NULL OR expires_at > ?)
+                       ORDER BY (classification LIKE '%Information & Communication Technology%'
+                                 OR classification LIKE '%Engineering%') DESC, last_checked ASC
+                       LIMIT ?""", (since, now, limit)).fetchall()
+            return self._reply(200, [r[0] for r in rows])
         if self.path == "/known":
             return self._reply(200, sorted(known_ids()))
         if self.path == "/collector.js":

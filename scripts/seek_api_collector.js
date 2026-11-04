@@ -18,6 +18,8 @@
 //   window.__seekOpts = {resume: true}   carries on with the saved searches, and
 // the hourly limit always counts requests made by earlier runs in this browser.
 //
+// Refresh counts of saved jobs instead (for applicants/day; run it after a sweep, not with one):
+//   window.__seekOpts = {refresh: {minHours: 6, limit: 2000}}
 // Options (set BEFORE pasting, or leave the defaults):
 //   window.__seekOpts = {target: 500, keywords: [...], pageLimit: 5, delayMs: 2400, maxPerHour: 1500, maxPerDay: 6000}
 // With no keywords it runs SWEEP below: every software and ECE job on SEEK, by priority.
@@ -197,6 +199,76 @@
       const known = new Set(await (await fetch(RECEIVER + '/known')).json());
       note('known jobs: ' + known.size);
 
+      // Fetch one job's details (the job page's own query) and send it to the receiver.
+      // Every call adds a count snapshot, so a later call on the same job measures applicants/day.
+      const checkJob = async (cardId, meta) => {
+        const id = 'seek-' + cardId;
+        let r;
+        for (;;) {
+          await pace();
+          const t1 = Date.now();
+          try {
+            r = await client.query({ query: doc, variables: { ...vars, jobId: String(cardId), jobDetailsViewedCorrelationId: crypto.randomUUID() }, fetchPolicy: 'network-only' });
+          } catch (e) {
+            if (isTooMany(e)) { await cooldown('job ' + cardId); continue; }
+            // Apollo puts the HTTP code in networkError.statusCode or only in the message text.
+            const code = e.networkError?.statusCode ?? Number(String(e.message).match(/status code (\d{3})/)?.[1] || 0);
+            if (code >= 500 && await serverHiccup(`job ${cardId} HTTP ${code}`)) continue;
+            throw new Error(`jobDetails ${cardId} failed${code ? ' HTTP ' + code : ''}: ${String(e.message).slice(0, 120)}: stopping`);
+          }
+          slowCheck(t1, 'job ' + cardId);
+          hiccups = 0;
+          break;
+        }
+        const jd = r.data?.jobDetails, job = jd?.job;
+        run.checked++;
+        if (!job) { note('no job data ' + cardId); return; }
+        const ins = (jd.insights || []).filter(x => x.__typename === 'ApplicantCount');
+        const insight = ins.length === 1 ? ins[0] : null;
+        const count = insight?.count ?? null;
+        const label = insight?.volumeLabel ?? null;
+        const rec = {
+          schemaVersion: 1, id, seekUrl: 'https://au.seek.com/job/' + cardId, title: job.title,
+          employer: job.advertiser?.name ?? null, location: job.location?.label ?? null, salary: job.salary ?? null,
+          listedAt: job.listedAt?.dateTimeUtc ?? null, expiresAt: job.expiresAt?.dateTimeUtc ?? null, status: job.status ?? null,
+          active: job.isExpired === false && job.status === 'Active' ? true : job.isExpired === true ? false : null,
+          workType: job.workTypes?.label ?? null, classifications: (job.classifications || []).map(x => x.label),
+          descriptionText: text(job.content2 || job.content), abstract: job.abstract ?? null,
+          bootstrapJobId: job.id, bootstrapTitle: job.title, postedAge: job.listedAt?.label ?? null,
+          count, volumeLabel: label, visibleVolume: null, checkedAt: new Date().toISOString(), evidence: insight,
+          jobDataKeys: Object.keys(jd), isLinkOut: job.isLinkOut ?? null,
+          applyType: job.isLinkOut === true ? 'external' : job.isLinkOut === false ? 'seek' : null,
+          valid: String(job.id) === String(cardId) && Number.isInteger(count) && count >= 0 && /application volume/i.test(label || ''),
+          source: 'SEEK jobDetails GraphQL, queried from the signed-in tab (same query the job page uses) → ApplicantCount insight',
+          ...meta,
+        };
+        if (!rec.valid) {
+          rec.error = count !== null ? 'count/label check failed'
+            : job.isLinkOut ? "Apply on the employer's site: SEEK shows no applicant count"
+            : 'SEEK showed no applicant count yet';
+          run.noCount++;
+        }
+        const pr = await fetch(RECEIVER + '/capture', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(rec) });
+        if (pr.status !== 200) throw new Error('receiver HTTP ' + pr.status + ': is scripts/seek_receiver.py running?');
+        if (rec.valid) { run.saved++; note(`${meta.refresh ? 'rechecked' : 'saved'} ${cardId} ${count} ${job.title.slice(0, 40)}`); }
+      };
+
+      // Refresh mode: re-check counts of jobs already saved (for applicants/day) instead of
+      // searching. The receiver picks active jobs not checked for refresh.minHours, the
+      // owner's fields (ICT, Engineering) first, oldest check first.
+      if (opts.refresh) {
+        const { minHours = 6, limit = 2000 } = opts.refresh === true ? {} : opts.refresh;
+        const due = await (await fetch(`${RECEIVER}/due?hours=${minHours}&limit=${limit}`)).json();
+        note(`refresh: ${due.length} jobs due`);
+        run.keyword = 'refresh';
+        for (const jid of due) {
+          if (run.stop || run.saved >= opts.target) break;
+          run.idsFound++;
+          await checkJob(jid.slice(5), { refresh: true });
+        }
+        opts.searches = [];
+      }
+
       for (let ki = 0; ki < opts.searches.length; ki++) {
         const { label: kw, q } = opts.searches[ki];
         if (run.stop || run.saved >= opts.target) break;
@@ -226,60 +298,13 @@
             run.idsFound++;
             if (known.has(id)) { run.skippedKnown++; continue; }
             known.add(id);
-            let r;
-            for (;;) {
-              await pace();
-              const t1 = Date.now();
-              try {
-                r = await client.query({ query: doc, variables: { ...vars, jobId: String(card.id), jobDetailsViewedCorrelationId: crypto.randomUUID() }, fetchPolicy: 'network-only' });
-              } catch (e) {
-                if (isTooMany(e)) { await cooldown('job ' + card.id); continue; }
-                // Apollo puts the HTTP code in networkError.statusCode or only in the message text.
-                const code = e.networkError?.statusCode ?? Number(String(e.message).match(/status code (\d{3})/)?.[1] || 0);
-                if (code >= 500 && await serverHiccup(`job ${card.id} HTTP ${code}`)) continue;
-                throw new Error(`jobDetails ${card.id} failed${code ? ' HTTP ' + code : ''}: ${String(e.message).slice(0, 120)}: stopping`);
-              }
-              slowCheck(t1, 'job ' + card.id);
-              hiccups = 0;
-              break;
-            }
-            const jd = r.data?.jobDetails, job = jd?.job;
-            run.checked++;
-            if (!job) { note('no job data ' + card.id); continue; }
-            const ins = (jd.insights || []).filter(x => x.__typename === 'ApplicantCount');
-            const insight = ins.length === 1 ? ins[0] : null;
-            const count = insight?.count ?? null;
-            const label = insight?.volumeLabel ?? null;
-            const rec = {
-              schemaVersion: 1, id, seekUrl: 'https://au.seek.com/job/' + card.id, title: job.title,
-              employer: job.advertiser?.name ?? null, location: job.location?.label ?? null, salary: job.salary ?? null,
-              listedAt: job.listedAt?.dateTimeUtc ?? null, expiresAt: job.expiresAt?.dateTimeUtc ?? null, status: job.status ?? null,
-              active: job.isExpired === false && job.status === 'Active' ? true : job.isExpired === true ? false : null,
-              workType: job.workTypes?.label ?? null, classifications: (job.classifications || []).map(x => x.label),
-              descriptionText: text(job.content2 || job.content), abstract: job.abstract ?? null,
-              bootstrapJobId: job.id, bootstrapTitle: job.title, postedAge: job.listedAt?.label ?? null,
-              count, volumeLabel: label, visibleVolume: null, checkedAt: new Date().toISOString(), evidence: insight,
-              jobDataKeys: Object.keys(jd), isLinkOut: job.isLinkOut ?? null,
-              applyType: job.isLinkOut === true ? 'external' : job.isLinkOut === false ? 'seek' : null,
-              valid: String(job.id) === String(card.id) && Number.isInteger(count) && count >= 0 && /application volume/i.test(label || ''),
-              source: 'SEEK jobDetails GraphQL, queried from the signed-in tab (same query the job page uses) → ApplicantCount insight',
-              discoveryUrl: `https://au.seek.com/jobs?${q}`, searchKeyword: kw, searchPage: page,
-            };
-            if (!rec.valid) {
-              rec.error = count !== null ? 'count/label check failed'
-                : job.isLinkOut ? "Apply on the employer's site: SEEK shows no applicant count"
-                : 'SEEK showed no applicant count yet';
-              run.noCount++;
-            }
-            const pr = await fetch(RECEIVER + '/capture', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(rec) });
-            if (pr.status !== 200) throw new Error('receiver HTTP ' + pr.status + ': is scripts/seek_receiver.py running?');
-            if (rec.valid) { run.saved++; note(`saved ${card.id} ${count} ${job.title.slice(0, 40)}`); }
+            await checkJob(card.id, { discoveryUrl: `https://au.seek.com/jobs?${q}`, searchKeyword: kw, searchPage: page });
           }
           if (page * PAGE >= (sj.totalCount || 0)) break;
         }
       }
       run.status = run.stop ? 'stopped' : 'done';
-      if (run.status === 'done') store.set('searchesLeft', []);
+      if (run.status === 'done' && !opts.refresh) store.set('searchesLeft', []);  // a refresh leaves a paused sweep's place alone
     } catch (e) {
       run.status = run.stop ? 'stopped' : 'error';
       run.lastError = String(e.message || e);
