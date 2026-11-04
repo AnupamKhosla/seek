@@ -24,6 +24,10 @@ The job text never passes through your context, so you can collect hundreds of j
   a second one stops it. On 403, a security check or a login page it stops at once. When it has
   stopped, report it and wait for the user; never restart it within an hour of a 429. The gap
   also grows by itself when SEEK answers slowly; never reset it during a run.
+- Owner's note (2026-11-04): "looks like 2690ish is limit of rate". The collector froze at 2,698 requests and SEEK
+  then showed "Technical error" on every job page. Not proven, but treat about 2,700 requests in one run as a
+  possible ceiling: after about 2,000, pause an hour or more. On "Technical error" pages wait 20+ minutes, open a
+  different job page, then resume with `{resume: true}` (see DECISIONS.md).
 - Never put cookies, tokens or request headers in files or in chat.
 - Never edit `data/seek_collection.json` by hand. The builder writes it.
 

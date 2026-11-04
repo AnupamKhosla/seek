@@ -102,3 +102,15 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
   train/tram driver, crane and plant operator, FIFO). Known jobs are skipped, so overlap is cheap.
 - When that sweep is done, collection stops. Daily `{newOnly: true}` top-ups and refresh mode run only
   when the owner asks.
+
+## Owner's note: the limit may be about 2,690 requests (owner, 2026-11-04)
+
+- Owner: "looks like 2690ish is limit of rate". Evidence: the 2026-11-02 429 came at about 2,750 requests in an
+  hour, and on 2026-11-04 the collector froze at 2,698 requests (08:46 UTC, since its restart that morning, in
+  "Mining, Resources & Energy: all" page 3). The tab then showed SEEK's "Technical error" page on every job page,
+  and the collector could not restart (it needs a working job page for the jobDetails query).
+- Not proven: the earlier 504 stops came at 1,264 and 1,091 requests, and the 2,698 were spread over about
+  7 hours, so it is not an hourly count. Treat about 2,700 requests per run/session as a possible ceiling and
+  stay well under it: after about 2,000 requests, pause and let SEEK settle (an hour or more) before resuming.
+- When the job pages show "Technical error", do not retry quickly: wait 20+ minutes, then open a job page
+  (try a different job ID) and resume with `{resume: true}`.
