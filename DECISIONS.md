@@ -60,4 +60,12 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
   2, 5, 10 min and then every 30 min, about 3 hours in all, instead of stopping.
 - Ruled out: proxies, changing IP, extra accounts, faked headers or anything else that gets around SEEK's
   controls. The evidence does not show a block, and those would put the owner's SEEK account at risk.
-- Pace unchanged for now (900/hour). Offered to the owner: 1,500/hour with a 6,000/day cap; not decided.
+- Pace: superseded the same day, see "Rate limits" below.
+
+## Rate limits raised: 1,500/hour, 6,000/day (owner, 2026-11-04)
+
+- Supersedes the 2026-11-03 pace (4 s, 900/hour). The owner asked "how many would you do per hour" and then
+  "ok continue work" to the proposal: about one request every 2.4 s, at most 1,500 in any hour (about half the
+  ~2,750/hour where SEEK sent a 429) and at most 6,000 in any 24 hours (the long outage came after a
+  ~8,800-request day). The collector keeps 24 hours of request times in the browser's localStorage; when it is
+  started in a new browser, pass earlier requests as `priorRequests` (times in ms), e.g. from `jobs.first_seen`.

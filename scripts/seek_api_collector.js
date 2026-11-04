@@ -1,7 +1,7 @@
 // SEEK collector that runs INSIDE a signed-in au.seek.com tab.
 // It uses SEEK's own search API and the page's own jobDetails GraphQL query
-// (the same request the job page makes), about one request every 4 seconds
-// with a random gap and at most 900 in any hour, and POSTs each job to
+// (the same request the job page makes), about one request every 2.4 seconds
+// with a random gap, at most 1500 in any hour and 6000 in any 24 hours, and POSTs each job to
 // scripts/seek_receiver.py (127.0.0.1:8977),
 // which saves it in data/seek_jobs.db. Nothing is applied for, saved on SEEK or
 // changed in the profile.
@@ -19,15 +19,16 @@
 // the hourly limit always counts requests made by earlier runs in this browser.
 //
 // Options (set BEFORE pasting, or leave the defaults):
-//   window.__seekOpts = {target: 500, keywords: [...], pageLimit: 5, delayMs: 4000, maxPerHour: 900}
+//   window.__seekOpts = {target: 500, keywords: [...], pageLimit: 5, delayMs: 2400, maxPerHour: 1500, maxPerDay: 6000}
 // With no keywords it runs SWEEP below: every software and ECE job on SEEK, by priority.
 // delayMs is the average gap; each gap is random between 0.75x and 1.25x of it.
 // It never goes below 500 ms, and it grows by itself when SEEK answers slowly.
 // Why these numbers: on 2026-11-02 SEEK answered "Too many requests" when about
 // 2750 requests had been sent in the previous 60 minutes. 2400 an hour (the
 // owner's choice) left room for the user's own browsing. SEEK was down/blocked
-// afterwards and on 2026-11-03 the owner said its limits are now stricter, so the
-// defaults are 4 s and 900 an hour. Raise them only after a long run with no 429.
+// afterwards and on 2026-11-03 the owner said its limits are now stricter (4 s, 900/hour).
+// 2026-11-04: no 429 in ~2,400 requests at that pace; the long outage followed a
+// ~8,800-request day, so now 2.4 s, 1500/hour and at most 6000 per 24 hours (owner's OK).
 // If SEEK still says "too many requests", the run pauses cooldownMin minutes
 // ONCE, doubles the gap and goes on; a second time it stops for good.
 // A SEEK server error (5xx, e.g. 504 on 2026-11-03) is retried for about 3 hours.
@@ -66,8 +67,9 @@
   const opts = Object.assign({
     target: Infinity,     // stop after this many NEW jobs with a valid count
     pageLimit: 30,        // search pages per search (100 jobs each); 30 covers any subclassification
-    delayMs: 4000,        // average wait between any two SEEK requests (min 500)
-    maxPerHour: 900,      // never more SEEK requests than this in any 60 minutes
+    delayMs: 2400,        // average wait between any two SEEK requests (min 500)
+    maxPerHour: 1500,     // never more SEEK requests than this in any 60 minutes
+    maxPerDay: 6000,      // never more SEEK requests than this in any 24 hours
     cooldownMin: 60,      // pause after one "too many requests", then go on slower
     searches: SWEEP,      // or pass keywords: [...] to search plain keywords instead
   }, window.__seekOpts || {});
@@ -106,16 +108,24 @@
     if (run.stop) throw new Error('stopped by user');
   };
   let lastReq = 0;
-  // Start times of SEEK requests in the last hour, including earlier runs.
+  // Start times of SEEK requests in the last 24 hours, including earlier runs.
+  const DAY = 24 * 3600e3;
   const recent = (store.get('recent') || []).concat(opts.priorRequests || [])
-    .filter(t => typeof t === 'number' && t > Date.now() - 3600e3).sort((a, b) => a - b);
+    .filter(t => typeof t === 'number' && t > Date.now() - DAY).sort((a, b) => a - b);
   const pace = async () => {
     const gap = run.gapMs * (0.75 + Math.random() * 0.5);
     const wait = lastReq + gap - Date.now(); if (wait > 0) await sleep(wait);
     for (;;) {
-      while (recent.length && recent[0] < Date.now() - 3600e3) recent.shift();
-      if (recent.length < opts.maxPerHour) break;
-      const ms = recent[0] + 3600e3 - Date.now() + 1000;
+      const now = Date.now();
+      while (recent.length && recent[0] < now - DAY) recent.shift();
+      if (recent.length >= opts.maxPerDay) {
+        const ms = recent[0] + DAY - now + 1000;
+        note(`daily limit ${opts.maxPerDay} reached: waiting ${Math.ceil(ms / 60000)} min`);
+        await nap(ms, 'daily limit'); continue;
+      }
+      const hour = recent.filter(t => t > now - 3600e3);
+      if (hour.length < opts.maxPerHour) break;
+      const ms = hour[0] + 3600e3 - now + 1000;
       note(`hourly limit ${opts.maxPerHour} reached: waiting ${Math.ceil(ms / 60000)} min`);
       await nap(ms, 'hourly limit');
     }
