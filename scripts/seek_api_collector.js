@@ -72,6 +72,26 @@
     ['Eng: all', 'classification=1209'],
     ['Trades: Technicians', 'classification=1225&subclassification=6243'],
     ['Trades: Electricians', 'classification=1225&subclassification=6230'],
+    // Software/ECE jobs filed under OTHER categories (owner, 2026-11-04: "get every job that fits software
+    // or ECE, whatever its category ... mining fifo has ece jobs too. train driver crane operator may be too").
+    // Whole categories where they cluster:
+    ['Mining, Resources & Energy: all', 'classification=6058'],
+    ['Science & Technology: all', 'classification=1223'],
+    // Then job types across every category (plain keyword search, all of Australia):
+    ...[
+      'software engineer', 'software developer', 'developer', 'programmer', 'embedded', 'firmware',
+      'electronics', 'electronic', 'electrical engineer', 'electrical technician', 'instrumentation',
+      'instrument technician', 'automation', 'control systems', 'controls', 'mechatronics', 'robotics',
+      'bms', 'building management', 'cctv', 'security technician', 'access control', 'fire technician',
+      'field service technician', 'service technician', 'test engineer', 'test technician',
+      'calibration', 'telecommunications', 'communications technician', 'rf', 'radio technician',
+      'network engineer', 'it technician', 'data centre', 'audio visual', 'solar', 'battery',
+      'renewable', 'power systems', 'substation', 'high voltage', 'protection engineer', 'metering',
+      'avionics', 'aircraft electrical', 'signalling', 'rail electrical', 'drone',
+      // technical operating roles (control rooms, rail, cranes, plant):
+      'control room operator', 'train driver', 'tram driver', 'network controller', 'crane operator',
+      'plant operator', 'process technician', 'fifo technician', 'fifo electrical',
+    ].map(k => [k, 'keywords=' + encodeURIComponent(k)]),
   ].map(([label, q]) => ({ label, q }));
   const opts = Object.assign({
     target: Infinity,     // stop after this many NEW jobs with a valid count

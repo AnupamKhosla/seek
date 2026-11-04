@@ -76,7 +76,7 @@ The job text never passes through your context, so you can collect hundreds of j
   the older `data/seek_*.json` batch files.
 - **New jobs first (owner, 2026-11-04).** The collector only fetches jobs that are not saved yet. Do not
   run refresh mode until the owner asks for it: the goal now is as many different jobs as possible.
-- **Daily top-up of new jobs:** once the full sweep has finished, run `window.__seekOpts = {newOnly: true}`
+- **Daily top-up of new jobs (only when the owner asks; after the full sweep, collection stops):** run `window.__seekOpts = {newOnly: true}`
   and the start line. Each search stops at the first page whose jobs are all saved already (results are
   newest first), so a top-up costs only a few hundred requests a day.
 - **Refresh mode (applicants/day), only when the owner asks:** after a sweep has finished (never alongside one: they share the

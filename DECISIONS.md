@@ -86,3 +86,18 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
   until the owner asks for it. After the software/ECE sweep the default list goes on to all of Engineering,
   then Trades technicians and electricians. After the full sweep, daily top-ups use `{newOnly: true}`, which
   stops each search at the first page that is all saved already.
+
+## Software/ECE jobs in every category, then stop (owner, 2026-11-04)
+
+- SEEK had 152,688 live jobs on 2026-11-04; collecting all of them would take 24+ days at 6,000/day while ads
+  expire (~30 days) and ~5,000 new ones appear daily. The owner chose instead: "get every job that fits
+  software or ECE, whatever its category", including mining/FIFO and technical operating roles (their
+  examples: train driver, crane operator).
+- Evidence it matters: already-saved software/ECE titles sat under Trades (1,443), Mining (136),
+  Manufacturing (81), Government & Defence (48), Construction (41), Healthcare and Science (19 each).
+- So the default sweep ends with: all of Mining, Resources & Energy (6058) and Science & Technology (1223),
+  then ~58 keyword searches across all categories (software, embedded, electronics, electrical,
+  instrumentation, automation, BMS, CCTV, telecoms, power, rail signalling, avionics, drones, control room,
+  train/tram driver, crane and plant operator, FIFO). Known jobs are skipped, so overlap is cheap.
+- When that sweep is done, collection stops. Daily `{newOnly: true}` top-ups and refresh mode run only
+  when the owner asks.
