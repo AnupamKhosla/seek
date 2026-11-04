@@ -114,3 +114,7 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
   stay well under it: after about 2,000 requests, pause and let SEEK settle (an hour or more) before resuming.
 - When the job pages show "Technical error", do not retry quickly: wait 20+ minutes, then open a job page
   (try a different job ID) and resume with `{resume: true}`.
+- Update 2026-11-04 09:34 UTC: after SEEK's "Technical error" outage cleared, the resumed collector got a real
+  429 on its 2nd request (job-details of a new job), which fits the owner's guess of a limit around 2,700
+  requests over a longer window (not the hourly count, which was low). It paused 60 minutes (until 10:34 UTC)
+  and then continues at double the gap (4.8 s); a second 429 stops it. Do not restart it by hand before then.
