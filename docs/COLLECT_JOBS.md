@@ -74,7 +74,12 @@ The job text never passes through your context, so you can collect hundreds of j
   on the page or in any API. They are kept in the database with `valid = 0`. Normal, not a bug.
 - The receiver's `/known` list makes the script skip jobs already in the database or in
   the older `data/seek_*.json` batch files.
-- **Refresh mode (applicants/day):** after a sweep has finished (never alongside one: they share the
+- **New jobs first (owner, 2026-11-04).** The collector only fetches jobs that are not saved yet. Do not
+  run refresh mode until the owner asks for it: the goal now is as many different jobs as possible.
+- **Daily top-up of new jobs:** once the full sweep has finished, run `window.__seekOpts = {newOnly: true}`
+  and the start line. Each search stops at the first page whose jobs are all saved already (results are
+  newest first), so a top-up costs only a few hundred requests a day.
+- **Refresh mode (applicants/day), only when the owner asks:** after a sweep has finished (never alongside one: they share the
   hourly and daily limits), run `window.__seekOpts = {refresh: {minHours: 6, limit: 2000}}` and then the
   start line from step 5. It re-checks saved jobs that are still active and were last checked at least
   6 hours ago, ICT and Engineering first (receiver `GET /due`). Each check adds a row to `snapshots`, so

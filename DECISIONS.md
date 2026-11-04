@@ -77,3 +77,12 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
   were last checked at least 6 hours ago, ICT and Engineering first, oldest first. Each check adds a snapshot.
 - Run it only after a sweep, never alongside one: both count against the same 1,500/hour and 6,000/day.
   About 7,000 jobs have counts, so one full refresh takes more than a day at the daily cap.
+
+## New jobs first; refresh later (owner, 2026-11-04)
+
+- Owner: "only do new jobs. i dont want you to repeat same jobs everyday ... we first need as many jobs data
+  as many we can", and the count updates for applicants/day come later.
+- So: the collector only fetches jobs not saved yet (it always skipped known jobs). Refresh mode stays off
+  until the owner asks for it. After the software/ECE sweep the default list goes on to all of Engineering,
+  then Trades technicians and electricians. After the full sweep, daily top-ups use `{newOnly: true}`, which
+  stops each search at the first page that is all saved already.

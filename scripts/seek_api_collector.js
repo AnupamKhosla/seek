@@ -18,7 +18,9 @@
 //   window.__seekOpts = {resume: true}   carries on with the saved searches, and
 // the hourly limit always counts requests made by earlier runs in this browser.
 //
-// Refresh counts of saved jobs instead (for applicants/day; run it after a sweep, not with one):
+// New jobs come first (owner, 2026-11-04): never run refresh until the owner asks for it.
+// Daily top-up of new jobs only, after the full sweep is done:  window.__seekOpts = {newOnly: true}
+// Refresh counts of saved jobs instead (for applicants/day; only when the owner asks):
 //   window.__seekOpts = {refresh: {minHours: 6, limit: 2000}}
 // Options (set BEFORE pasting, or leave the defaults):
 //   window.__seekOpts = {target: 500, keywords: [...], pageLimit: 5, delayMs: 2400, maxPerHour: 1500, maxPerDay: 6000}
@@ -65,6 +67,11 @@
     // Everything else in ICT (architects, analysts, consultants, telecoms, management…):
     // already-saved jobs are skipped, so this only fetches what the lines above missed.
     ['ICT: all', 'classification=6281'],
+    // Then more new jobs near the owner's fields (owner, 2026-11-04: "we first need as many jobs data
+    // as we can"): the rest of Engineering, then electricians and technicians.
+    ['Eng: all', 'classification=1209'],
+    ['Trades: Technicians', 'classification=1225&subclassification=6243'],
+    ['Trades: Electricians', 'classification=1225&subclassification=6230'],
   ].map(([label, q]) => ({ label, q }));
   const opts = Object.assign({
     target: Infinity,     // stop after this many NEW jobs with a valid count
@@ -74,6 +81,8 @@
     maxPerDay: 6000,      // never more SEEK requests than this in any 24 hours
     cooldownMin: 60,      // pause after one "too many requests", then go on slower
     searches: SWEEP,      // or pass keywords: [...] to search plain keywords instead
+    newOnly: false,       // true: stop a search at the first page whose jobs are all saved already
+                          // (newest first, so older pages were seen). For daily top-ups after a full sweep.
   }, window.__seekOpts || {});
 
   // Memory across runs in this browser (timestamps and keyword names only).
@@ -292,6 +301,10 @@
           const sj = await sr.json();
           const jobs = sj.data || [];
           if (!jobs.length) break;
+          if (opts.newOnly && jobs.every(card => known.has('seek-' + card.id))) {
+            note(`${kw}: page ${page} all saved already, next search`);
+            break;
+          }
           for (const card of jobs) {
             if (run.stop || run.saved >= opts.target) break;
             const id = 'seek-' + card.id;
