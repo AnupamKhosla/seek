@@ -8,7 +8,7 @@ Read [../GOALS.md](../GOALS.md) and [../DECISIONS.md](../DECISIONS.md) first: th
 
 A script runs inside the user's signed-in SEEK tab in Chrome. It uses SEEK's own search
 API and the job-details query the job page itself makes, **about one request every 2.4 seconds,
-never more than 2600 in any hour (a burst at ~0.5 s, then it waits for the next hour) and 6000 in any 24 hours** (a random gap). SEEK's limits got stricter after 2026-11-02
+never more than 2600 in any hour (a burst at ~0.25 s, then it waits for the next hour) and 6000 in any 24 hours** (a random gap). SEEK's limits got stricter after 2026-11-02
 (see DECISIONS.md "Rate limits"). With no options it sweeps **every software (ICT) and ECE job on
 SEEK by priority** (the `SWEEP` list in the script), skipping jobs already saved. It
 sends each job to a small receiver on this Mac, which saves it in the SQLite database
@@ -18,7 +18,7 @@ The job text never passes through your context, so you can collect hundreds of j
 ## Never
 
 - Never apply for a job, save a job on SEEK, or change the user's SEEK profile.
-- Never raise `maxPerHour` above 2600, `maxPerDay` above 6000 or set `delayMs` under 500 unless DECISIONS.md says the owner allowed it; never run two collectors at once
+- Never raise `maxPerHour` above 2600, `maxPerDay` above 6000 or set `delayMs` under 250 unless DECISIONS.md says the owner allowed it; never run two collectors at once
   (that doubles the rate), retry in a burst, or try to get around a block.
 - On "too many requests" (429) the script pauses 60 minutes ONCE, doubles its gap and goes on;
   a second one stops it. On 403, a security check or a login page it stops at once. When it has

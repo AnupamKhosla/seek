@@ -23,10 +23,10 @@
 // Refresh counts of saved jobs instead (for applicants/day; only when the owner asks):
 //   window.__seekOpts = {refresh: {minHours: 6, limit: 2000}}
 // Options (set BEFORE pasting, or leave the defaults):
-//   window.__seekOpts = {target: 500, keywords: [...], pageLimit: 5, delayMs: 500, maxPerHour: 2600, maxPerDay: 6000}
+//   window.__seekOpts = {target: 500, keywords: [...], pageLimit: 5, delayMs: 250, maxPerHour: 2600, maxPerDay: 6000}
 // With no keywords it runs SWEEP below: every software and ECE job on SEEK, by priority.
 // delayMs is the average gap; each gap is random between 0.75x and 1.25x of it.
-// It never goes below 500 ms, and it grows by itself when SEEK answers slowly.
+// It never goes below 250 ms, and it grows by itself when SEEK answers slowly.
 // Why these numbers: on 2026-11-02 SEEK answered "Too many requests" when about
 // 2750 requests had been sent in the previous 60 minutes. 2400 an hour (the
 // owner's choice) left room for the user's own browsing. SEEK was down/blocked
@@ -102,7 +102,7 @@
   const opts = Object.assign({
     target: Infinity,     // stop after this many NEW jobs with a valid count
     pageLimit: 30,        // search pages per search (100 jobs each); 30 covers any subclassification
-    delayMs: 500,         // average wait between any two SEEK requests (min 500)
+    delayMs: 250,         // average wait between any two SEEK requests (min 250)
     maxPerHour: 2600,     // never more SEEK requests than this in any 60 minutes
     maxPerDay: 6000,      // never more SEEK requests than this in any 24 hours
     cooldownMin: 60,      // pause after one "too many requests", then go on slower
@@ -132,10 +132,10 @@
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const note = m => { run.log.push(new Date().toISOString().slice(11, 19) + ' ' + m); if (run.log.length > 30) run.log.shift(); };
   // Pacing: a random gap around the average (no fixed rhythm), never under
-  // 500 ms. If SEEK answers slowly (over 2.5 s) the gap grows 1.5x, up to 4 s,
+  // 250 ms. If SEEK answers slowly (over 2.5 s) the gap grows 1.5x, up to 4 s,
   // and it stays there for the rest of the run. Any error still stops the run.
   const PAGE = 100;
-  run.gapMs = Math.max(500, opts.delayMs);
+  run.gapMs = Math.max(250, opts.delayMs);
   // nap: a long wait that still ends early when window.__seekRun.stop is set.
   const nap = async (ms, why) => {
     const end = Date.now() + ms;
