@@ -96,7 +96,8 @@ of contradicting it. Goals are in [GOALS.md](GOALS.md).
 - Evidence it matters: already-saved software/ECE titles sat under Trades (1,443), Mining (136),
   Manufacturing (81), Government & Defence (48), Construction (41), Healthcare and Science (19 each).
 - So the default sweep ends with: all of Mining, Resources & Energy (6058) and Science & Technology (1223),
-  then ~58 keyword searches across all categories (software, embedded, electronics, electrical,
+  then research jobs (owner: "I want research etc jobs too": Education > Research & Fellowships 6129 and 11
+  research keyword searches), then ~58 keyword searches across all categories (software, embedded, electronics, electrical,
   instrumentation, automation, BMS, CCTV, telecoms, power, rail signalling, avionics, drones, control room,
   train/tram driver, crane and plant operator, FIFO). Known jobs are skipped, so overlap is cheap.
 - When that sweep is done, collection stops. Daily `{newOnly: true}` top-ups and refresh mode run only

@@ -77,6 +77,12 @@
     // Whole categories where they cluster:
     ['Mining, Resources & Energy: all', 'classification=6058'],
     ['Science & Technology: all', 'classification=1223'],
+    // Research jobs (owner, 2026-11-04: "I want research etc jobs too"): SEEK's Research & Fellowships
+    // (under Education & Training) and research titles in any category.
+    ['Education: Research & Fellowships', 'classification=6123&subclassification=6129'],
+    ...['research engineer', 'research assistant', 'research associate', 'research fellow', 'research scientist',
+      'research officer', 'postdoctoral', 'phd scholarship', 'r&d engineer', 'scientist', 'laboratory technician',
+    ].map(k => [k, 'keywords=' + encodeURIComponent(k)]),
     // Then job types across every category (plain keyword search, all of Australia):
     ...[
       'software engineer', 'software developer', 'developer', 'programmer', 'embedded', 'firmware',
